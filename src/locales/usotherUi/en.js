@@ -167,7 +167,7 @@ export default {
   "Snake River Valley 內的子 AVA。": "A sub-AVA within the Snake River Valley.",
   "1984 年 1 月 23 日核准，是 Virginia 第四個產區；位於 Blue Ridge 東坡，冷空氣經山口排走；Jefferson 曾支持 Filippo Mazzei 於 1774 年種葡萄。": "Approved 23 January 1984 as Virginia's fourth appellation; on the Blue Ridge east slope where cold air drains through gaps; Jefferson backed Filippo Mazzei, who planted vines in 1774.",
   "1993 年 3 月 2 日核准；約 800 萬英畝，種植超過 3,700 英畝；海拔多在 3,000 至 4,000 英尺；全州近半商業釀酒葡萄產自此處。": "Approved 2 March 1993; about 8 million acres with over 3,700 planted; mostly 3,000–4,000 feet; nearly half the state's commercial wine grapes come from here.",
-  "1991 年核准；超過 900 萬英畝，是全美第二大 AVA，但種植不到 800 英畝。": "Approved 1991; over 9 million acres, the second-largest AVA in the US, with fewer than 800 acres planted.",
+  "1991 年核准；超過 900 萬英畝，是全美面積最大的 AVA 之一，但種植不到 800 英畝。": "Approved 1991; over 9 million acres, one of the largest AVAs in the US, with fewer than 800 acres planted.",
   "Texas Hill Country 內的 AVA，1989 年核准。": "An AVA within the Texas Hill Country, approved in 1989.",
   "1986 年核准，是第一個完全位於 Texas 的 AVA。": "Approved in 1986 as the first AVA entirely within Texas.",
   "1992 年核准的 Texas AVA。": "A Texas AVA approved in 1992.",

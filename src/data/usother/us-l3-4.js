@@ -33,7 +33,7 @@ export const lessonContent = [
     title: "Texas：High Plains 與 Hill Country",
     highlights: [
       { id: 1, icon: "🌵", title: "Texas High Plains", content: "1993 年 3 月 2 日核准；約 800 萬英畝，種植超過 3,700 英畝；海拔多在 3,000–4,000 英尺；全州近半商業釀酒葡萄產自此處" },
-      { id: 2, icon: "⛰️", title: "Texas Hill Country", content: "1991 年核准；超過 900 萬英畝，是全美第二大 AVA，但種植不到 800 英畝" },
+      { id: 2, icon: "⛰️", title: "Texas Hill Country", content: "1991 年核准；超過 900 萬英畝，是全美面積最大的 AVA 之一，但種植不到 800 英畝" },
       { id: 3, icon: "🍷", title: "品種", content: "Tempranillo 與 Cabernet Sauvignon 種植最多；Texas 共有 8 個 AVA，Bell Mountain（1986）是第一個完全位於 Texas 的 AVA" }
     ],
     content: "<div class=\"content-overview\"><p class=\"lead-text\">Texas 面積大、種植少：AVA 面積不等於葡萄園面積。</p></div>"

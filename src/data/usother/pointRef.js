@@ -1616,7 +1616,7 @@ export const POINT_REF = [
    "Tempranillo",
    "Cabernet Sauvignon"
   ],
-  notes: "1991 年核准；超過 900 萬英畝，是全美第二大 AVA，但種植不到 800 英畝。",
+  notes: "1991 年核准；超過 900 萬英畝，是全美面積最大的 AVA 之一，但種植不到 800 英畝。",
   lngLat: [
    -98.9408,
    30.2391
