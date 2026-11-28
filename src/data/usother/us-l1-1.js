@@ -24,7 +24,7 @@ export const lessonContent = [
     title: "Washington：從 Columbia Valley 到 Walla Walla",
     highlights: [
       { id: 1, icon: "🏛️", title: "Ste. Michelle 的前身", content: "American Wine Growers 於 1934 年成立，後來發展為 Chateau Ste. Michelle，1967 年更名" },
-      { id: 2, icon: "🍷", title: "Walla Walla 的先驅", content: "Leonetti（1977）、Quilceda Creek（1979）、Woodward Canyon（1981）、L'Ecole No. 41（1983）" },
+      { id: 2, icon: "🍷", title: "Walla Walla 的先驅", content: "Leonetti（1977）、Woodward Canyon（1981）、L'Ecole No. 41（1983）" },
       { id: 3, icon: "🗺️", title: "AVA 的出現", content: "Yakima Valley 於 1983 年成為 Washington 第一個 AVA；Walla Walla Valley 與 Columbia Valley 都在 1984 年核准" }
     ],
     content: "<div class=\"content-overview\"><p class=\"lead-text\">Washington 從大型生產者起步，1980 年代 AVA 出現，Walla Walla 的小型酒莊帶動精品形象。</p></div>"
