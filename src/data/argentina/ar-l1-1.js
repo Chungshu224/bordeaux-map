@@ -32,9 +32,9 @@ export const lessonContent = [
   {
     title: "今天的阿根廷",
     highlights: [
-      { id: 1, icon: "📊", title: "規模", content: "葡萄園約 22 萬公頃（Wine With Seth，未標年份）；紅酒約占產量的六成" },
+      { id: 1, icon: "📊", title: "規模", content: "葡萄園約 20.5 萬公頃（INV，2023 年 204,847 公頃）；紅酒約占產量的六成" },
       { id: 2, icon: "🌎", title: "主要產省", content: "Mendoza 占全國產量一半以上（各來源寫法為「超過六成」或「三分之二以上」）；其次是 San Juan" },
-      { id: 3, icon: "🥃", title: "國飲", content: "葡萄酒於 2010 年被宣布為阿根廷的國民酒（Wikipedia 引用的法律標為 2013 年）" }
+      { id: 3, icon: "🥃", title: "國飲", content: "葡萄酒於 2010 年 11 月 24 日以第 1800 號行政命令宣布為國民酒，2013 年再由第 26.870 號法律確認" }
     ],
     content: "<div class=\"content-overview\"><p class=\"lead-text\">今天的阿根廷以 Mendoza 為中心，紅酒為主，Malbec 是代表。</p></div>"
   },

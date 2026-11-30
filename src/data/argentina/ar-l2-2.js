@@ -25,7 +25,7 @@ export const lessonContent = [
     highlights: [
       { id: 1, icon: "🧭", title: "Tupungato（北）", content: "Gualtallary、Tupungato Alto 等，約 1,100 至 1,600 公尺" },
       { id: 2, icon: "🧭", title: "Tunuyán（中）", content: "Vista Flores、San Pablo、Los Chacayes" },
-      { id: 3, icon: "🧭", title: "San Carlos（南）", content: "Paraje Altamira、Pampa El Cepillo、Eugenio Bustos 與 La Consulta（GI 身分仍在評估）" }
+      { id: 3, icon: "🧭", title: "San Carlos（南）", content: "Paraje Altamira、Pampa El Cepillo、Eugenio Bustos 與 La Consulta（La Consulta 已於 2014 年獲 INV 認可為 IG，Res. C.19/2014）" }
     ],
     content: "<div class=\"content-overview\"><p class=\"lead-text\">記住由北到南的順序：Tupungato、Tunuyán、San Carlos。</p></div>"
   },
@@ -34,7 +34,7 @@ export const lessonContent = [
     highlights: [
       { id: 1, icon: "🪨", title: "石灰質土壤", content: "沖積土含石與砂，表層富含碳酸鈣；Gualtallary 部分區塊的石灰質 caliche 最高可達 40%" },
       { id: 2, icon: "🍇", title: "品種與風格", content: "Malbec 為主，清新紅紫色水果、鮮明酸度與粉質礦物感；Cabernet Franc 居次；Gualtallary 的石灰質區塊出色的 Chardonnay" },
-      { id: 3, icon: "🏷️", title: "地理標示", content: "Paraje Altamira（2013）被稱為阿根廷第一個以風土界定的 GI；San Pablo、Pampa El Cepillo、Los Chacayes（各 2019）；Gualtallary 仍在審議（Wine With Seth）" }
+      { id: 3, icon: "🏷️", title: "地理標示", content: "Paraje Altamira（2013）被稱為阿根廷第一個以風土界定的 GI；Los Chacayes（2017）、San Pablo 與 Pampa El Cepillo（各 2019）；Gualtallary 未列於 INV 2024 年 4 月的 IG 清單（Wine With Seth 稱審議中）" }
     ],
     content: "<div class=\"content-overview\"><p class=\"lead-text\">Uco Valley 的特色是高海拔加石灰質：清新、礦物感、結構緊。</p></div>"
   },
