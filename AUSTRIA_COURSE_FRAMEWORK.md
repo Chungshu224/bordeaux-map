@@ -11,7 +11,7 @@
   1. **分級制度的獨特性**：不是 AOC 式的村莊／園區分級，而是 **DAC（以產區風格為單位）＋ Ried（單一園）＋ ÖTW Erste／Große Lage** 三層；與德國 Prädikat 制度的相似與差異（Kabinett 在奧地利為糖度下限而非德國的風格）。
   2. **Wachau 的自訂制度**：Vinea Wachau 的 Steinfeder／Federspiel／Smaragd 三級（以酒精／採收糖度分級）；Wachau 另自 2020 年份起成為 DAC（Wikipedia、wein.plus 彙整，階段 C 再以官方規章確認兩套制度如何並存）。
   3. **風土多樣**：Danube 氣候（冷夜、暖日）、Pannonian 氣候（Burgenland，Neusiedler See 影響）、東南部火山與石灰岩（Steiermark）。
-  4. **歷史與品質革命**：1985 乙二醇醜聞 → 1985 年酒法大幅收緊 → 今日的高品質與低產量。
+  4. **歷史與品質革命**：1985 二甘醇醜聞 → 1985 年酒法大幅收緊 → 今日的高品質與低產量。
 - **與既有課程的關係**：連結德國（Prädikat、Riesling）、匈牙利（Tokaj／Neusiedler See 兩岸的貴腐）、香檳（Sekt 傳統法）；不複製大段文字。
 
 ## 2. 課程結構（3 階段 21 課）
@@ -47,7 +47,7 @@
 
 | 課 | 重點 | ⚠ 必須查證 |
 |---|---|---|
-| at-l1-1 | 羅馬起源、中世紀修道院、Maria Theresia、1985 乙二醇事件與 1985 新酒法 | 事件年份、處置細節 |
+| at-l1-1 | 羅馬起源、中世紀修道院、Maria Theresia、1985 二甘醇事件與 1985 新酒法 | 事件年份、處置細節 |
 | at-l1-2 | 位置（北緯 46–49°）、Danube 與 Pannonian 氣候、四大區域 | 產區數量與名稱、種植面積 |
 | at-l1-3/4 | 品種比例（白約 2/3）、各品種特徵、雜交種（Zweigelt＝Blaufränkisch×St. Laurent） | 最新品種面積比例（Grüner Veltliner 約三成？） |
 | at-l2-1 | DAC 區域數與各區許可品種、Klassik／Reserve 差異、Ried 標示規定 | **DAC 總數（2023 年後可能為 17 或更多）**、各 DAC 年份 |

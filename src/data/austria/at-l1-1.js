@@ -31,10 +31,10 @@ export const lessonContent = [
     content: "<div class=\"content-overview\"><p class=\"lead-text\">壓力來自「合約要求的甜度」與「實際的成熟度」之間的落差。</p></div>"
   },
   {
-    title: "1985 年乙二醇事件",
+    title: "1985 年二甘醇事件",
     highlights: [
       { id: 1, icon: "🔬", title: "如何被發現", content: "西德實驗室在例行品質檢驗中發現：1985 年 6 月 27 日分析了一瓶 1983 Ruster Auslese，7 月 9 日德國衛生部發出警告" },
-      { id: 2, icon: "🧪", title: "添加了什麼", content: "生產者添加工業用的乙二醇（diethylene glycol），讓酒嚐起來更甜、更飽滿，模仿晚收甜酒" },
+      { id: 2, icon: "🧪", title: "添加了什麼", content: "生產者添加工業用的二甘醇（diethylene glycol），讓酒嚐起來更甜、更飽滿，模仿晚收甜酒" },
       { id: 3, icon: "📉", title: "對出口的衝擊", content: "出口量從事件前每年約 4,500 萬公升，跌至 1986 年約 440 萬公升；直到 2001 年才回到事件前水準（數字來自 Wikipedia 彙整）" },
       { id: 4, icon: "⚖️", title: "立法回應", content: "奧地利國會於 1985 年 8 月 29 日通過更嚴格的酒法，趕在當年採收前生效" }
     ],
@@ -59,10 +59,10 @@ export const lessonContent = [
         questions: [
           {
             type: 'single',
-            question: "1985 年事件中，生產者添加乙二醇的主要目的是？",
+            question: "1985 年事件中，生產者添加二甘醇的主要目的是？",
             options: ["A. 防止氧化","B. 讓酒嚐起來更甜、更飽滿","C. 提高酒精度","D. 增加顏色"],
             correct: 1,
-            explanation: "乙二醇用來模仿晚收甜酒的甜度與酒體。"
+            explanation: "二甘醇用來模仿晚收甜酒的甜度與酒體。"
           },
           {
             type: 'single',

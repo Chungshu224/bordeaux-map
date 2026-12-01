@@ -14,7 +14,7 @@ export const lessonContent = [
   {
     title: "Level 1 重點回顧",
     highlights: [
-      { id: 1, icon: "📜", title: "歷史", content: "古老的葡萄酒文化 → 1784 詔令與 Heuriger → 1872 根瘤芽蟲 → 1985 乙二醇事件與嚴格酒法 → 轉向乾型與品質 → 2002 第一個 DAC" },
+      { id: 1, icon: "📜", title: "歷史", content: "古老的葡萄酒文化 → 1784 詔令與 Heuriger → 1872 根瘤芽蟲 → 1985 二甘醇事件與嚴格酒法 → 轉向乾型與品質 → 2002 第一個 DAC" },
       { id: 2, icon: "🗺️", title: "地理與氣候", content: "東部集中、北緯 47–48°；大陸性—Pannonian 氣候；Danube 與 Neusiedler See 的影響" },
       { id: 3, icon: "🍇", title: "品種", content: "白：Grüner Veltliner（約三分之一）、Riesling、Welschriesling；紅：Zweigelt、Blaufränkisch、St. Laurent" },
       { id: 4, icon: "🏷️", title: "分級", content: "Wein → Landwein → Qualitätswein（含 Kabinett）→ Prädikat（Spätlese 起）；DAC 以產區風格定義" }
@@ -46,7 +46,7 @@ export const lessonContent = [
           {
             type: 'single',
             question: "1985 年事件中，生產者添加的物質是？",
-            options: ["A. 甲醇","B. 乙二醇（diethylene glycol）","C. 過量二氧化硫","D. 鉛"],
+            options: ["A. 甲醇","B. 二甘醇（diethylene glycol）","C. 過量二氧化硫","D. 鉛"],
             correct: 1,
             explanation: "用來讓酒嚐起來更甜、更飽滿。"
           },
