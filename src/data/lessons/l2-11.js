@@ -434,7 +434,7 @@ export const l211Content = [
         <p><strong>Pape Clément：</strong>歷史可追溯至13世紀，因曾屬於後來成為教宗克勉五世的Bertrand de Goth而得名，是波爾多歷史最悠久的酒莊之一，酒體豐滿濃郁。</p>
         <p><strong>Smith Haut Lafitte：</strong>結合現代科技與傳統工藝，近年在新業主的投資下，成為佩薩克-雷奧良最具代表性、獲評價最高的頂級莊之一。</p>
         <p><strong>Haut-Bailly：</strong>位處優越高地，出產結構嚴謹、極度優雅的紅酒，被公認為格拉夫地區的極品名莊之一。</p>
-        <p><strong>de Fieuzal：</strong>紅酒名列格拉夫列級，表現不俗；未被列入白酒名單的白酒同樣品質超群、風格豐富醇厚，是16家列級莊裡目前唯一沒有官方授權酒莊照片的酒莊。</p>
+        <p><strong>de Fieuzal：</strong>紅酒名列格拉夫列級，表現不俗；未被列入白酒名單的白酒同樣品質超群、風格豐富醇厚。</p>
       </div>
     </div>`,
     hasMap: true,
