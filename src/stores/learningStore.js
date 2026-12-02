@@ -328,7 +328,7 @@ export const learningLevels = {
         description: '把名字借給礫石的產區，1987年分家出 Pessac-Léognan 的母產區深度探索',
         mapFocus: { group: 'LeftBank-Graves', aoc: 'Graves_AOC.geojson' },
         objectives: [
-          '了解 Graves 橫跨38個村莊、波爾多最古老產區的地理範圍',
+          '了解 Graves 橫跨42個村莊、波爾多最古老產區的地理範圍',
           '掌握1987年 Pessac-Léognan 從 Graves 獨立的世系脈絡',
           '理解礫石台地如何同時孕育頂級紅酒與白酒',
           '分辨 Graves 與 Graves Supérieures「同一塊地、兩種宣告」的關係'

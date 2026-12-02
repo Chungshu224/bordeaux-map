@@ -13,7 +13,7 @@ export const l212Content = [
         </p>
 
         <p class="intro-context">
-          本課程將帶您認識 Graves 這個橫跨波爾多城南緣、一路延伸到 Langon 的長型產區。我們將學習它 38 個村莊的地理範圍、1987 年北端精華如何劃出成立獨立的 Pessac-Léognan、礫石土壤如何同時孕育紅白兩種風格、Graves 與 Graves Supérieures 這對「同一塊地、兩種宣告」的雙胞胎，以及南部鄉間那些沒有列級光環、卻撐起 Graves 日常面貌的家族酒莊。
+          本課程將帶您認識 Graves 這個橫跨波爾多城南緣、一路延伸到 Langon 的長型產區。我們將學習它 42 個村莊的地理範圍、1987 年北端精華如何劃出成立獨立的 Pessac-Léognan、礫石土壤如何同時孕育紅白兩種風格、Graves 與 Graves Supérieures 這對「同一塊地、兩種宣告」的雙胞胎，以及南部鄉間那些沒有列級光環、卻撐起 Graves 日常面貌的家族酒莊。
         </p>
 
         <h3 class="section-title">本課程學習目標</h3>
@@ -21,7 +21,7 @@ export const l212Content = [
         <div class="learning-points">
           <div class="point-item">
             <h4>🗺️ 理解 Graves 的地理身世</h4>
-            <p>掌握 38 個村莊的範圍，以及它作為波爾多最古老產區的歷史定位</p>
+            <p>掌握 42 個村莊的範圍，以及它作為波爾多最古老產區的歷史定位</p>
           </div>
 
           <div class="point-item">
@@ -69,7 +69,7 @@ export const l212Content = [
     level: '中級',
     courseIntro: 'Graves 橫跨波爾多城南緣一路延伸到 Langon，是波爾多所有產區裡，唯一把自己的名字借給腳下土壤的產區——也是整個波爾多最古老的葡萄酒產區。',
     highlights: [
-      { id: 1, icon: '📍', title: '38 個村莊', content: '波爾多左岸最長的產區，一路延伸至 Langon' },
+      { id: 1, icon: '📍', title: '42個村莊', content: '波爾多左岸最長的產區，一路延伸至 Langon' },
       { id: 2, icon: '⏳', title: '最古老的身世', content: '在 Médoc 沼澤被排乾之前，Graves 就已經是波爾多的葡萄酒產區' },
       { id: 3, icon: '🪨', title: '名字即土壤', content: '「Graves」在法文裡就是「礫石」，是波爾多唯一以土壤命名的產區' }
     ],
@@ -81,7 +81,7 @@ export const l212Content = [
           <div class="geography-overview">
             <div class="location-details">
               <div class="location-card position">
-                <h5>🎯 38 個村莊</h5>
+                <h5>🎯 42個村莊</h5>
                 <div class="location-content">
                   <p><strong>地理範圍：</strong>從波爾多城邊緣一路延伸到南邊的 Langon，是波爾多左岸最長的一個產區。</p>
                   <p><strong>歷史地位：</strong>在 Médoc 半島的沼澤地在17世紀被荷蘭工程師排乾之前，Graves 就已經是波爾多的核心葡萄酒產區——比 Médoc 眾多名莊的歷史都更早。</p>
@@ -128,7 +128,7 @@ export const l212Content = [
       <p class="lead-text">1987年，Graves 經歷了一場重要的行政分家——北端最靠近波爾多市區、也是品質最精華的10個村莊，被劃出來成立了獨立的 Pessac-Léognan AOC。</p>
       <div class="history-details">
         <p><strong>分家背景：</strong>北端這10個村莊，是1959年格拉夫分級（Cru Classé de Graves）幾乎全數列級酒莊的所在地，包括五大一級莊裡唯一不在 Médoc 的 Château Haut-Brion。為了讓這片精華區有更明確的身分識別，1987年正式獨立成立 Pessac-Léognan AOC。</p>
-        <p><strong>母子關係：</strong>在1987年之前，Haut-Brion 這些名莊都是以「Graves」之名為人所知。即使獨立之後，Pessac-Léognan 的地理範圍仍完整包含在 Graves 的38個村莊名單之內——母產區與新產區，共用同一片起源。</p>
+        <p><strong>母子關係：</strong>在1987年之前，Haut-Brion 這些名莊都是以「Graves」之名為人所知。即使獨立之後，Pessac-Léognan 的地理範圍仍完整包含在 Graves 的42個村莊名單之內——母產區與新產區，共用同一片起源。</p>
       </div>
     </div>`,
     hasMap: true,
@@ -215,7 +215,7 @@ export const l212Content = [
     content: `<div class="graves-superieures">
       <p class="lead-text">Graves 還有一個雙胞胎——Graves Supérieures。它不是地理上另一塊地，而是同一片土地上，另一種更嚴格的法定宣告。</p>
       <div class="superieures-details">
-        <p><strong>邊界完全重合：</strong>Graves Supérieures 的 AOC 邊界，與 Graves 的38個村莊完全一致——同一片土地，兩種宣告等級。</p>
+        <p><strong>邊界完全重合：</strong>Graves Supérieures 的 AOC 邊界，與 Graves 的42個村莊完全一致——同一片土地，兩種宣告等級。</p>
         <p><strong>宣告差異：</strong>Graves Supérieures 的產量限制更低，傳統上用於更濃郁、甚至半甜型的白酒，是一種風格與品質上的選擇，而非地理位置的區隔。</p>
       </div>
     </div>`,
@@ -456,9 +456,9 @@ l212Content.push({
   type: 'end',
   title: '課程完成',
   achievement: 'L2-12 Graves - 波爾多最古老的身世',
-  description: '恭喜您完成 Graves 產區的深度學習！您已全面掌握這個把名字借給「礫石」的產區——從38個村莊的地理範圍、1987年與 Pessac-Léognan 的分家，到礫石風土如何紅白雙修，再到南部日常餐酒明星的真實面貌。',
+  description: '恭喜您完成 Graves 產區的深度學習！您已全面掌握這個把名字借給「礫石」的產區——從42個村莊的地理範圍、1987年與 Pessac-Léognan 的分家，到礫石風土如何紅白雙修，再到南部日常餐酒明星的真實面貌。',
   skills: [
-    '理解 Graves 橫跨38個村莊、波爾多最古老產區的地理與歷史定位',
+    '理解 Graves 橫跨42個村莊、波爾多最古老產區的地理與歷史定位',
     '掌握1987年 Pessac-Léognan 從 Graves 獨立的世系脈絡',
     '認識礫石台地如何同時孕育頂級紅酒與白酒',
     '分辨 Graves 與 Graves Supérieures「同一塊地、兩種宣告」的關係',
