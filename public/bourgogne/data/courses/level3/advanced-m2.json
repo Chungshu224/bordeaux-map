@@ -989,13 +989,13 @@
         {
           "type": "content",
           "title": "Musigny最大地主",
-          "content": "Domaine Comte Georges de Vogüé擁有Musigny特級園7.2公頃中的7.12公頃（約70%），是Musigny的代名詞。酒莊歷史可追溯至15世紀，現由François Millet擔任釀酒師，釀造出Chambolle-Musigny最優雅精緻的酒款。"
+          "content": "Domaine Comte Georges de Vogüé擁有Musigny特級園約 7.2 公頃（約佔 70%），是Musigny的代名詞。酒莊歷史可追溯至15世紀，現由François Millet擔任釀酒師，釀造出Chambolle-Musigny最優雅精緻的酒款。"
         },
         {
           "type": "list",
           "title": "🏰 Vogüé的核心園藏",
           "points": [
-            "Musigny Grand Cru（7.12ha）- 擁有70%的Musigny",
+            "Musigny Grand Cru（7.2ha）- 擁有70%的Musigny",
             "Musigny Blanc（0.65ha）- 極稀有的白Musigny",
             "Bonnes-Mares（2.7ha）- 擁有26%的Bonnes-Mares",
             "Chambolle-Musigny Les Amoureuses（0.56ha）- 最佳一級園",
@@ -1614,7 +1614,7 @@
           "100%（獨佔園）"
         ],
         "correctAnswer": 2,
-        "explanation": "Vogüé擁有Musigny 7.2公頃中的7.12公頃，約佔70%，是Musigny最大的地主。"
+        "explanation": "Vogüé擁有Musigny 約 7.2 公頃，約佔 70%，是Musigny最大的地主。"
       },
       {
         "id": "q6",
