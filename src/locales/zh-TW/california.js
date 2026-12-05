@@ -87,6 +87,7 @@ export default {
     CA1M2: '1.2 加州產區地理與氣候',
     CA1M3: '1.3 Napa Valley 深度探索',
     CA1M4: '1.4 Sonoma County 深度探索',
+    CA1M9: "1.9 California 101 官方簡報補充",
     CA2M1: '2.1 土壤與氣候：海洋的影響',
     CA2M2: '2.2 北海岸：Napa & Sonoma 深度剖析',
     CA2M3: '2.3 中海岸：Santa Barbara & Paso Robles',
@@ -114,6 +115,10 @@ export default {
     'ca-l1-4': {
       title: 'Sonoma County：19 個 AVA 的多元王國',
       description: 'Russian River Valley 的 Pinot Noir、Dry Creek Valley 的 Zinfandel、Alexander Valley 的 Cabernet,以及 99% 可持續農業認證的環保故事',
+    },
+    'ca-l1-9': {
+      title: "California 101 官方簡報補充",
+      description: "Wine Institute 入門簡報的重點：加州關鍵數字、五個歷史時期、山脈與加州洋流、六大產區與酒標補充、Napa／Sonoma／Lodi／Monterey 快照、六大品種的 2020 年各郡面積，以及永續認證",
     },
     'ca-l2-1': {
       title: '土壤與氣候：太平洋迷霧的力量',
