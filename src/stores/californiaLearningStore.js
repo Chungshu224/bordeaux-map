@@ -9,8 +9,8 @@ export const californiaLearningState = reactive({
   completedLessons: [],
   testMode: false,
   userProgress: {
-    level1: { completed: 0, total: 8 },
-    level2: { completed: 0, total: 4 },
+    level1: { completed: 0, total: 9 },
+    level2: { completed: 0, total: 5 },
     level3: { completed: 0, total: 4 }
   },
   achievements: []
@@ -22,6 +22,8 @@ export const californiaLearningLevels = {
     title: 'Level 1 — 加州入門：陽光與多樣性',
     description: '建立對加州葡萄酒的基礎認知，掌握核心品種、五大地理區域與 AVA 系統，以及基本釀造工藝與餐酒搭配。',
     color: '#8B1A1A',
+    // 解鎖 Level 2 的條件：完成綜合評量 ca-l1-8（之後加的補充課不影響解鎖）
+    gateLessonId: 'ca-l1-8',
     modules: [
       { id: 'CA1M1', title: '1.1 認識加州葡萄酒：歷史與全球地位', lessonIds: ['ca-l1-1'] },
       { id: 'CA1M2', title: '1.2 加州產區地理與氣候', lessonIds: ['ca-l1-2'] },
@@ -30,7 +32,8 @@ export const californiaLearningLevels = {
       { id: 'CA1M5', title: '1.5 Central Coast 深度探索', lessonIds: ['ca-l1-5'] },
       { id: 'CA1M6', title: '1.6 其他產區全覽', lessonIds: ['ca-l1-6'] },
       { id: 'CA1M7', title: '1.7 加州主要葡萄品種', lessonIds: ['ca-l1-7'] },
-      { id: 'CA1M8', title: '1.8 Level 1 品飲與綜合評量', lessonIds: ['ca-l1-8'] }
+      { id: 'CA1M8', title: '1.8 Level 1 品飲與綜合評量', lessonIds: ['ca-l1-8'] },
+      { id: 'CA1M9', title: "1.9 California 101 官方簡報補充", lessonIds: ['ca-l1-9'] }
     ],
     lessons: [
       {
@@ -80,6 +83,12 @@ export const californiaLearningLevels = {
         title: 'Level 1 品飲指南與綜合評量',
         description: '加州葡萄酒品飲技巧、餐酒搭配矩陣（Chardonnay × 奶油龍蝦、Zinfandel × BBQ），以及 Level 1 知識總複習測驗',
         duration: 25
+      },
+      {
+        id: 'ca-l1-9',
+        title: "California 101 官方簡報補充",
+        description: "Wine Institute 入門簡報的重點：加州關鍵數字、五個歷史時期、山脈與加州洋流、六大產區與酒標補充、Napa／Sonoma／Lodi／Monterey 快照、六大品種的 2020 年各郡面積，以及永續認證",
+        duration: 25
       }
     ]
   },
@@ -88,6 +97,8 @@ export const californiaLearningLevels = {
     title: 'Level 2 — 風土深度遊：霧氣、海洋與山脈',
     description: '深入探討太平洋氣候、多元土壤如何塑造不同 AVA 特色，精細剖析納帕、索諾瑪、聖巴巴拉與帕索等核心產區。',
     color: '#1a4a7a',
+    // 解鎖 Level 3 的條件：完成 ca-l2-4（ca-l2-5 是之後加的補充課，不影響解鎖）
+    gateLessonId: 'ca-l2-4',
     modules: [
       { id: 'CA2M1', title: '2.1 土壤與氣候：海洋的影響', lessonIds: ['ca-l2-1'] },
       { id: 'CA2M2', title: '2.2 北海岸：Napa & Sonoma 深度剖析', lessonIds: ['ca-l2-2'] },
@@ -233,11 +244,11 @@ watch(() => authState.user?.id, (userId, prevUserId) => {
 
 // 加州學習操作
 export const californiaLearningActions = {
-  // 取得指定 Level 最後一課 ID
+  // 取得解鎖下一個 Level 所需完成的課（有 gateLessonId 時用它，否則用最後一課）
   getFinalLessonId(level) {
     const levelData = californiaLearningLevels[`level${level}`]
     if (!levelData?.lessons?.length) return null
-    return levelData.lessons[levelData.lessons.length - 1].id
+    return levelData.gateLessonId || levelData.lessons[levelData.lessons.length - 1].id
   },
 
   // 切換學習等級

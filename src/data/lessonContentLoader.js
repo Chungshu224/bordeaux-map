@@ -239,6 +239,7 @@ export const lessonModuleLoaders = {
   'ca-l1-6': () => import('./california/ca-l1-6.js'),
   'ca-l1-7': () => import('./california/ca-l1-7.js'),
   'ca-l1-8': () => import('./california/ca-l1-8.js'),
+  'ca-l1-9': () => import('./california/ca-l1-9.js'),
   // California Level 2
   'ca-l2-1': () => import('./california/ca-l2-1.js'),
   'ca-l2-2': () => import('./california/ca-l2-2.js'),

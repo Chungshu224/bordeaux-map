@@ -82,6 +82,7 @@ export default {
     CA1M2: '1.2 California Regions: Geography & Climate',
     CA1M3: '1.3 Napa Valley Deep Dive',
     CA1M4: '1.4 Sonoma County Deep Dive',
+    CA1M9: "1.9 California 101 Official Deck Supplement",
     CA2M1: '2.1 Soil & Climate: The Ocean Influence',
     CA2M2: '2.2 North Coast: Napa & Sonoma In-Depth',
     CA2M3: '2.3 Central Coast: Santa Barbara & Paso Robles',
@@ -125,6 +126,10 @@ export default {
     'ca-l1-8': {
       title: 'California Wine Tasting, Food Pairing & Level 1 Comprehensive Review',
       description: 'Master California wine tasting techniques, learn region-based food pairing strategies, then consolidate all Level 1 knowledge with a comprehensive assessment covering history, regions, and varieties.',
+    },
+    'ca-l1-9': {
+      title: "California 101 Official Deck Supplement",
+      description: "Highlights of the Wine Institute's introductory deck: key facts, five historical periods, mountain ranges and the California Current, six regions and more on labels, snapshots of Napa, Sonoma, Lodi and Monterey, 2020 county acreage for six main grapes, and sustainability certification.",
     },
     'ca-l2-1': {
       title: 'Soil & Climate: The Power of Pacific Fog',
