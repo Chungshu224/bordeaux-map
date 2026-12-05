@@ -16,7 +16,7 @@ export const lessonContent = [
     highlights: [
       { id: 1, icon: "🌀", title: "Solera 系統", content: "以 criaderas y soleras 逐級調配熟成；使用曾裝雪莉酒的 500 公升美國橡木桶，雪莉類型影響風味（Wikipedia）" },
       { id: 2, icon: "📊", title: "三個等級", content: "Solera 平均至少 6 個月；Solera Reserva 至少 1 年；Solera Gran Reserva 至少 3 年（Wikipedia 引 Consejo Regulador）" },
-      { id: 3, icon: "⚗️", title: "Holandas", content: "壺式蒸餾的低度酒（較高品質），須占成品至少 50%；柱式蒸餾的高度酒最多 50%" }
+      { id: 3, icon: "⚗️", title: "Holandas", content: "低度（holandas，低於 70% vol）與中度（70% 至低於 86% vol）蒸餾酒合計須超過成品酒精的 50%；其餘可用高度（86% 至低於 94.8% vol）蒸餾酒（Brandy de Jerez 規格書）" }
     ],
     content: "<div class=\"content-overview\"><p class=\"lead-text\">Jerez 的甜潤口感來自雪莉桶與 solera 的長期混合。</p></div>"
   },

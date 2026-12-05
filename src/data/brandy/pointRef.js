@@ -48,7 +48,7 @@ export const POINT_REF = [
   // ── 歐洲其他產區 ──
   P('JEREZ', 'Jerez（Brandy de Jerez）', 'aoc', 'europe', [-6.14, 36.69], {
     parent: 'Andalucía', styles: ['白蘭地'], grapes: ['Airén', 'Palomino'],
-    notes: 'solera 系統；曾裝雪莉酒的 500 公升美國橡木桶；Solera 平均至少 6 個月、Reserva 1 年、Gran Reserva 3 年；holandas 須占至少 50%。' }),
+    notes: 'solera 系統；曾裝雪莉酒的 500 公升美國橡木桶；Solera 平均至少 6 個月、Reserva 1 年、Gran Reserva 3 年；低、中度蒸餾酒合計須超過 50%。' }),
   P('PENEDES', 'Penedès', 'aoc', 'europe', [1.7, 41.35], {
     parent: 'Catalunya', styles: ['白蘭地'], grapes: ['Parellada', 'Folle Blanche', 'Ugni Blanc'],
     notes: 'Brandy del Penedès 的基酒品種有 Parellada、Folle Blanche 與 Ugni Blanc（vinetur）。' }),
