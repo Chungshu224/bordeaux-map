@@ -10,62 +10,10 @@
  * 環境變數同 ecpay-checkout.js
  */
 
-import crypto from 'crypto'
-import { createClient } from '@supabase/supabase-js'
+import { getAdminClient } from './_lib/auth.js'
+import { verifyCheckMacValue } from './_lib/ecpay.js'
 import { maskId } from './_lib/security.js'
-import { couponBonusDays, isCouponActiveNow } from './_lib/coupon.js'
-
-async function consumeCouponUse(admin, code) {
-  const { data, error } = await admin.rpc('consume_coupon_use', { p_code: code })
-  if (!error) return { ok: data === true, mode: 'atomic' }
-
-  const msg = String(error?.message || '')
-  const rpcMissing = msg.includes('consume_coupon_use') || msg.includes('42883')
-  if (!rpcMissing) {
-    console.error('[ecpay-callback] consume_coupon_use RPC error:', error)
-    return { ok: false, mode: 'atomic_error' }
-  }
-
-  console.warn('[ecpay-callback] consume_coupon_use not found; fallback to increment_coupon_used')
-  const { error: incErr } = await admin.rpc('increment_coupon_used', { p_code: code })
-  if (incErr) {
-    console.error('[ecpay-callback] increment_coupon_used fallback error:', incErr)
-    return { ok: false, mode: 'fallback_error' }
-  }
-  return { ok: true, mode: 'fallback' }
-}
-
-// ─── ECPay CheckMacValue 驗證 ─────────────────────────────────────────────────
-
-function verifyCheckMacValue(params, hashKey, hashIV) {
-  // 排除 CheckMacValue 本身後重新計算
-  const { CheckMacValue, ...rest } = params
-
-  const sorted = Object.keys(rest)
-    .sort()
-    .reduce((acc, k) => { acc[k] = rest[k]; return acc }, {})
-
-  let raw = `HashKey=${hashKey}`
-  for (const [k, v] of Object.entries(sorted)) {
-    raw += `&${k}=${v}`
-  }
-  raw += `&HashIV=${hashIV}`
-
-  const encoded = encodeURIComponent(raw)
-    .toLowerCase()
-    .replace(/%20/g, '+')
-    .replace(/%21/g, '!')
-    .replace(/%28/g, '(')
-    .replace(/%29/g, ')')
-    .replace(/%2a/g, '*')
-    .replace(/%7e/g, '~')
-    .replace(/%27/g, "'")
-
-  const computed = crypto.createHash('sha256').update(encoded).digest('hex').toUpperCase()
-  const a = Buffer.from(computed)
-  const b = Buffer.from(String(CheckMacValue || '').toUpperCase())
-  return a.length === b.length && crypto.timingSafeEqual(a, b)
-}
+import { consumeCouponUse, couponBonusDays, isCouponActiveNow } from './_lib/coupon.js'
 
 // ─── Tier 權重：取最高等級 ──────────────────────────────────────────────────────
 
@@ -105,9 +53,12 @@ function pickLaterDate(a, b) {
 
 function parseFormBody(raw) {
   const result = {}
+  const dec = (x) => {
+    try { return decodeURIComponent(x.replace(/\+/g, ' ')) } catch { return x }
+  }
   for (const pair of raw.split('&')) {
     const [k, ...rest] = pair.split('=')
-    if (k) result[decodeURIComponent(k)] = decodeURIComponent(rest.join('=').replace(/\+/g, ' '))
+    if (k) result[dec(k)] = dec(rest.join('='))
   }
   return result
 }
@@ -153,16 +104,14 @@ export default async function handler(req, res) {
   if (RtnCode === '2') {
     const { BankCode = '', vAccount = '', ExpireDate = '', TradeAmt = '' } = body
     try {
-      const supabaseAdmin = createClient(
-        process.env.SUPABASE_URL,
-        process.env.SUPABASE_SERVICE_ROLE_KEY
-      )
+      const supabaseAdmin = getAdminClient()
       await supabaseAdmin.from('purchases')
         .update({
           status: 'awaiting_payment',
           payment_info: { type: 'ATM', bankCode: BankCode, vAccount, expireDate: ExpireDate, amount: TradeAmt }
         })
         .eq('merchant_trade_no', MerchantTradeNo)
+        .in('status', ['pending', 'awaiting_payment']) // 不可把已付款訂單倒退回待付款
       console.log(`[ecpay-callback] ATM 虛擬帳號產生 trade=${MerchantTradeNo} bank=${BankCode} account=${vAccount}`)
     } catch (err) {
       console.error('[ecpay-callback] 儲存 ATM info 失敗:', err)
@@ -175,16 +124,14 @@ export default async function handler(req, res) {
   if (paymentTypeVal.startsWith('CVS_') && RtnCode !== '1') {
     const { PaymentNo = '', ExpireDate = '', TradeAmt = '' } = body
     try {
-      const supabaseAdmin = createClient(
-        process.env.SUPABASE_URL,
-        process.env.SUPABASE_SERVICE_ROLE_KEY
-      )
+      const supabaseAdmin = getAdminClient()
       await supabaseAdmin.from('purchases')
         .update({
           status: 'awaiting_payment',
           payment_info: { type: 'CVS', paymentNo: PaymentNo, expireDate: ExpireDate, amount: TradeAmt, paymentType: paymentTypeVal }
         })
         .eq('merchant_trade_no', MerchantTradeNo)
+        .in('status', ['pending', 'awaiting_payment']) // 不可把已付款訂單倒退回待付款
       console.log(`[ecpay-callback] CVS 繳費代碼產生 trade=${MerchantTradeNo} code=${PaymentNo}`)
     } catch (err) {
       console.error('[ecpay-callback] 儲存 CVS info 失敗:', err)
@@ -198,10 +145,11 @@ export default async function handler(req, res) {
     return res.status(200).send('1|OK') // 仍回傳 OK，表示已收到通知
   }
 
-  const supabaseAdmin = createClient(
-    process.env.SUPABASE_URL,
-    process.env.SUPABASE_SERVICE_ROLE_KEY
-  )
+  const supabaseAdmin = getAdminClient()
+  if (!supabaseAdmin) {
+    console.error('[ecpay-callback] Supabase 未設定')
+    return res.status(500).send('0|ERR')
+  }
 
   // 1. 查出訂單資訊（以取得 user_id 與 tier）
   const { data: purchase, error: fetchErr } = await supabaseAdmin
@@ -225,6 +173,7 @@ export default async function handler(req, res) {
     await supabaseAdmin.from('purchases')
       .update({ status: 'amount_mismatch', payment_ref: TradeNo })
       .eq('id', purchase.id)
+      .in('status', ['pending', 'awaiting_payment']) // 已付款訂單不因重送通知被改狀態
     return res.status(200).send('1|OK')
   }
 
@@ -311,7 +260,7 @@ export default async function handler(req, res) {
     } else if (claimErr) {
       console.error('[ecpay-callback] coupon_redemptions insert error:', claimErr)
     } else {
-      const consumeResult = await consumeCouponUse(supabaseAdmin, purchase.coupon_code)
+      const consumeResult = await consumeCouponUse(supabaseAdmin, purchase.coupon_code, 'ecpay-callback')
       if (!consumeResult.ok) {
         console.warn(
           `[ecpay-callback] coupon consume failed trade=${MerchantTradeNo} code=${purchase.coupon_code} mode=${consumeResult.mode}`
