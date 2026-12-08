@@ -8,7 +8,7 @@
     <div class="content-wrapper">
       <div class="pyramid-visual">
         <div
-          v-for="tier in tiers"
+          v-for="tier in displayTiers"
           :key="tier.key"
           class="tier"
           :class="['tier-' + tier.key, { active: activeKey === tier.key }]"
@@ -97,7 +97,7 @@ const defaultTiers = [
     abbr: 'IGT',
     name: 'IGT（典型地理標示）',
     fullName: 'Indicazione Geografica Tipica',
-    width: 75,
+    width: 80,
     color: '#C7B299',
     borderColor: '#A38E78',
     count: '118 個 IGT',
@@ -121,10 +121,10 @@ const defaultTiers = [
     abbr: 'DOC',
     name: 'DOC（管制原產地命名）',
     fullName: 'Denominazione di Origine Controllata',
-    width: 50,
+    width: 60,
     color: '#D4A574',
     borderColor: '#A87A48',
-    count: '332 個 DOC',
+    count: '334 個 DOC',
     summary: '1963 年建立，相當於法國 AOC。對產區、品種、產量、釀造法、最低酒精度有嚴格規定。是義大利中堅級別，許多經典酒款（Soave、Valpolicella、Chianti 部分）屬此等級。',
     rules: [
       '葡萄須 100% 來自指定 DOC 產區',
@@ -147,13 +147,14 @@ const defaultTiers = [
     abbr: 'DOCG',
     name: 'DOCG（保證管制原產地命名）',
     fullName: 'Denominazione di Origine Controllata e Garantita',
-    width: 28,
+    width: 40,
     color: '#B8860B',
     borderColor: '#7B5C00',
-    count: '76 個 DOCG（持續增加中）',
+    count: '74 個 DOCG',
     summary: '義大利最高等級，1980 年首批建立。每瓶酒頸需貼政府認證封條（粉紅色紅酒、淺綠色白酒）。每批次需經兩次官方品評。包括 Barolo、Brunello di Montalcino、Amarone、Chianti Classico 等所有義大利最知名酒款。',
     rules: [
       '所有 DOC 規範 + 更嚴格產量限制',
+      '限定品種與比例（以本土品種為主）',
       '必須通過化學分析 + 官方盲品審核',
       '每瓶須貼政府編號封條（fascetta）',
       '通常規定更長的法定陳年',
@@ -172,6 +173,8 @@ const defaultTiers = [
 ]
 
 const tiers = computed(() => props.slide.tiers || defaultTiers)
+// 資料由低到高排列（VdT → DOCG）；畫面上 DOCG 在最上方、最窄，形成正立金字塔
+const displayTiers = computed(() => [...tiers.value].reverse())
 const activeKey = ref(tiers.value[tiers.value.length - 1]?.key || 'docg')
 const activeTier = computed(
   () => tiers.value.find((t) => t.key === activeKey.value) || tiers.value[0]
@@ -217,7 +220,9 @@ const activeTier = computed(
 }
 
 .tier {
-  height: 64px;
+  min-height: 64px;
+  padding: 0.4rem 0.8rem;
+  box-sizing: border-box;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -249,6 +254,8 @@ const activeTier = computed(
   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
   flex-wrap: wrap;
   justify-content: center;
+  row-gap: 0.3rem;
+  text-align: center;
 }
 
 .tier-abbr {
