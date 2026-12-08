@@ -10,7 +10,7 @@
       :tagline="gt('法國氣泡酒・Diploma 備考')"
       :title="gt('法國香檳產區')"
       subtitle="Champagne · Traditional Method · Chalk Terroir · Échelle des Crus"
-      :description="gt('從白堊土壤與北方邊緣氣候，到傳統法釀造、調配與儲備酒，三階段系統化掌握香檳產區、釀造與法規，並以 WSET Diploma D3／D5 與 MW 為備考目標。')"
+      :description="gt('從白堊土壤與北方邊緣氣候，到傳統法釀造、調配與儲備酒，三階段系統化掌握香檳產區、釀造與法規，並以 WSET Diploma D3／D4 與 MW 為備考目標。')"
       :stats="heroStats"
     />
 
@@ -216,7 +216,7 @@ const levelData = computed(() => [
 
 const overviewItems = [
   { icon: '🪨', title: gt('白堊土壤與北方邊緣氣候'), desc: gt('香檳位於葡萄栽培的北界，白堊提供排水、蓄水與礦物感，是酸度與細緻度的來源。') },
-  { icon: '🍾', title: gt('釀造與風土並重'), desc: gt('調配、儲備酒、酒渣陳年與 dosage 決定風格，是 Diploma D5 與 MW 論述的核心。') },
+  { icon: '🍾', title: gt('釀造與風土並重'), desc: gt('調配、儲備酒、酒渣陳年與 dosage 決定風格，是 Diploma D4 與 MW 論述的核心。') },
   { icon: '🏘️', title: gt('以村莊為單位的分級'), desc: gt('319 個 cru 村莊、Grand Cru 與 Premier Cru，Échelle des Crus 的歷史與現況是法規重點。') },
   { icon: '📈', title: gt('產業結構與氣候變遷'), desc: gt('Grandes Marques、種植者與合作社的分工、產量上限與採收提早，是 MW 常見的論述素材。') }
 ]

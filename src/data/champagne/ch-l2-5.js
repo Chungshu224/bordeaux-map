@@ -39,7 +39,7 @@ export const lessonContent = [
       { id: 3, icon: "📆", title: "Vintage 的限制", content: "Vintage 只能用當年葡萄（不含儲備酒），且每位業者的年份酒不得超過該年度所得酒量的 80%" },
       { id: 4, icon: "🌸", title: "Rosé 的三種做法", content: "直接壓榨、浸皮或放血（saignée），或在裝瓶前把白酒與紅酒調配；紅酒比例常見 5–20%（Comité Champagne）" }
     ],
-    content: "<div class=\"content-overview\"><p class=\"lead-text\">D5 常考：調配為何能同時兼顧一致性、複雜度與成本。</p></div>"
+    content: "<div class=\"content-overview\"><p class=\"lead-text\">D4 常考：調配為何能同時兼顧一致性、複雜度與成本。</p></div>"
   },
   {
     title: "儲備酒 Réserve",

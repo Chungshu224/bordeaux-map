@@ -20,7 +20,7 @@ VALUES (
   1200, 2400,
   290, 1800,
   590, 3600,
-  '以 WSET Diploma（D3、D5）與 MW 為導向的香檳課程：白堊風土、三大品種、傳統法釀造、Échelle des Crus 與產業結構，共 3 階段 21 課',
+  '以 WSET Diploma（D3、D4）與 MW 為導向的香檳課程：白堊風土、三大品種、傳統法釀造、Échelle des Crus 與產業結構，共 3 階段 21 課',
   false,
   false
 )

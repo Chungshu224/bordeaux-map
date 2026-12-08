@@ -14,7 +14,7 @@ export const lessonContent = [
   {
     title: "為什麼要學香檳？",
     highlights: [
-      { id: 1, icon: "🍾", title: "同時是 D3 與 D5 的考點", content: "WSET Diploma 中，香檳既是 D3（法國產區）也是 D5（氣泡酒）的核心，要同時掌握「產區」與「傳統法釀造」" },
+      { id: 1, icon: "🍾", title: "同時是 D3 與 D4 的考點", content: "WSET Diploma 中，香檳既是 D3（法國產區）也是 D4（氣泡酒）的核心，要同時掌握「產區」與「傳統法釀造」" },
       { id: 2, icon: "📐", title: "34,200 公頃、319 個 cru、5 個 département", content: "Comité Champagne 的關鍵數字：葡萄園約 34,200 公頃，分布在 5 個 département、319 個村莊（cru）" },
       { id: 3, icon: "🧊", title: "北方邊緣的氣泡酒產地", content: "涼爽氣候帶來高酸、低糖的基酒，這正是氣泡酒需要的原料" },
       { id: 4, icon: "📦", title: "2025 年出貨約 2.66 億瓶", content: "Comité Champagne 2025 關鍵數字：出貨約 2.661 億瓶；2024 年為 2.717 億瓶（見下方出入說明）" }

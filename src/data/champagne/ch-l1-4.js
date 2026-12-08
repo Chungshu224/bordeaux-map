@@ -49,7 +49,7 @@ export const lessonContent = [
       { id: 3, icon: "🌾", title: "祖傳法 Ancestral", content: "一次發酵未完成就裝瓶，在瓶中續發酵，不另加糖與酵母；常為略混濁、微甜（pét-nat）" },
       { id: 4, icon: "🌍", title: "同樣用傳統法的產地", content: "Crémant（法國八個 AOC）、Cava、Franciacorta、Trentodoc、英國氣泡酒等；羅亞爾 Crémant 的陳年期與香檳的比較見羅亞爾課程，全球比較見 Level 3" }
     ],
-    content: "<div class=\"content-overview\"><p class=\"lead-text\">D5 常考：說出各方法「二次發酵在哪裡」「是否過濾轉瓶」以及風格後果。</p></div>"
+    content: "<div class=\"content-overview\"><p class=\"lead-text\">D4 常考：說出各方法「二次發酵在哪裡」「是否過濾轉瓶」以及風格後果。</p></div>"
   },
   {
     component: 'QuizSlide',

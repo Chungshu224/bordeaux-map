@@ -178,7 +178,7 @@ export const champagneLearningLevels = {
   },
   "level3": {
     "title": "Level 3 - 香檳 Diploma／MW 精修",
-    "description": "以 WSET Diploma（D3、D5）與 MW 為目標：栽培與氣候變遷、風格深度、比較、法規、產業與論述",
+    "description": "以 WSET Diploma（D3、D4）與 MW 為目標：栽培與氣候變遷、風格深度、比較、法規、產業與論述",
     "color": "#6B500F",
     "modules": [
       {
