@@ -37,7 +37,7 @@ export const lessonContent = [
           },
           {
             type: 'single',
-            question: "「沒有根瘤蚜」代表什麼？",
+            question: "「沒有根瘤蚜」不代表什麼？",
             options: ["A. 沒有其他病害","B. 沒有根瘤蚜","C. 可用自根苗","D. 不必嫁接（多數）"],
             correct: 0,
             explanation: "露菌病、白粉病仍存在。"
@@ -87,7 +87,7 @@ export const lessonContent = [
           {
             type: 'single',
             question: "Parra 說沖積階地最適合？",
-            options: ["A. Carmenere","B. Riesling","C. Pinot Noir","D. Torrontés"],
+            options: ["A. Carmenère","B. Riesling","C. Pinot Noir","D. Torrontés"],
             correct: 0,
             explanation: "「對其他品種很糟」。"
           },
