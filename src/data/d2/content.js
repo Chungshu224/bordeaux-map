@@ -1,4 +1,4 @@
-// 葡萄酒生產（D2）專論：各課課文總表（依課程 id 查）
+// 葡萄酒商業（D2）專論：各課課文總表（依課程 id 查）
 import { D2_LEVEL1_CONTENT } from './level1Content.js'
 import { D2_LEVEL2_CONTENT } from './level2Content.js'
 import { D2_LEVEL3_CONTENT } from './level3Content.js'
