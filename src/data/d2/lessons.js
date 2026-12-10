@@ -63,7 +63,7 @@ export const d2Levels = {
     lessons: [
       { id: 'd2-l3-1', title: '行銷流程：產品、市場與目標消費者', description: '辨識產品或品牌、分析現有市場、辨識目標消費者', duration: 22,
         keyPoints: ['行銷流程的先後次序', '區隔與目標市場'] },
-      { id: 'd2-l3-2', title: '目標、策略與行銷組合', description: '設定目標、擬定策略、行銷組合（5Ps，具體五項 ❓ 待確認）', duration: 24,
+      { id: 'd2-l3-2', title: '目標、策略與行銷組合', description: '設定目標、擬定策略、行銷組合（5Ps）', duration: 24,
         keyPoints: ['目標要能衡量', '價格、產品、通路、推廣如何互相牽動'] },
       { id: 'd2-l3-3', title: '實施、監控與行銷選項', description: '貿易組織、產區協會、品牌與評分如何參與行銷', duration: 22,
         keyPoints: ['實施後要監控與調整', '行銷選項的主辦者與適用情境'] },
