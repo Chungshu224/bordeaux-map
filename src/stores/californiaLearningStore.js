@@ -9,8 +9,8 @@ export const californiaLearningState = reactive({
   completedLessons: [],
   testMode: false,
   userProgress: {
-    level1: { completed: 0, total: 9 },
-    level2: { completed: 0, total: 5 },
+    level1: { completed: 0, total: 10 },
+    level2: { completed: 0, total: 6 },
     level3: { completed: 0, total: 4 }
   },
   achievements: []
@@ -33,7 +33,8 @@ export const californiaLearningLevels = {
       { id: 'CA1M6', title: '1.6 其他產區全覽', lessonIds: ['ca-l1-6'] },
       { id: 'CA1M7', title: '1.7 加州主要葡萄品種', lessonIds: ['ca-l1-7'] },
       { id: 'CA1M8', title: '1.8 Level 1 品飲與綜合評量', lessonIds: ['ca-l1-8'] },
-      { id: 'CA1M9', title: "1.9 California 101 官方簡報補充", lessonIds: ['ca-l1-9'] }
+      { id: 'CA1M9', title: "1.9 California 101 官方簡報補充", lessonIds: ['ca-l1-9'] },
+      { id: 'CA1M10', title: '1.10 Capstone Level 1 講義補充', lessonIds: ['ca-l1-10'] }
     ],
     lessons: [
       {
@@ -89,6 +90,12 @@ export const californiaLearningLevels = {
         title: "California 101 官方簡報補充",
         description: "Wine Institute 入門簡報的重點：加州關鍵數字、五個歷史時期、山脈與加州洋流、六大產區與酒標補充、Napa／Sonoma／Lodi／Monterey 快照、六大品種的 2020 年各郡面積，以及永續認證",
         duration: 25
+      },
+      {
+        id: 'ca-l1-10',
+        title: 'Capstone Level 1 講義補充',
+        description: '葡萄栽培與成熟條件、釀造流程與葡萄樹的一年、陳年容器與橡木風味、酒法與酒標用語、AVA 事實與五家歷史酒廠、年份與關鍵統計',
+        duration: 25
       }
     ]
   },
@@ -104,7 +111,8 @@ export const californiaLearningLevels = {
       { id: 'CA2M2', title: '2.2 北海岸：Napa & Sonoma 深度剖析', lessonIds: ['ca-l2-2'] },
       { id: 'CA2M3', title: '2.3 中海岸：Santa Barbara & Paso Robles', lessonIds: ['ca-l2-3'] },
       { id: 'CA2M4', title: '2.4 釀造工藝與品種融合', lessonIds: ['ca-l2-4'] },
-      { id: 'CA2M5', title: '2.5 內陸谷地與南加州補充', lessonIds: ['ca-l2-5'] }
+      { id: 'CA2M5', title: '2.5 內陸谷地與南加州補充', lessonIds: ['ca-l2-5'] },
+      { id: 'CA2M6', title: '2.6 Capstone Level 2 講義補充', lessonIds: ['ca-l2-6'] }
     ],
     lessons: [
       {
@@ -140,6 +148,13 @@ export const californiaLearningLevels = {
         title: '內陸谷地與南加州補充',
         description: 'Lodi 的 7 個子 AVA、Sacramento Valley 與 San Joaquin Valley 的邊緣 AVA，以及南加州 South Coast、Temecula、Ramona 的海風與花崗岩風土',
         duration: 20,
+        locked: true
+      },
+      {
+        id: 'ca-l2-6',
+        title: 'Capstone Level 2 講義補充',
+        description: '歷史時間軸與五位重要人物、山脈與河流、氣候層級與土壤成因，以及各主要品種的標竿產區與酒廠',
+        duration: 30,
         locked: true
       }
     ]

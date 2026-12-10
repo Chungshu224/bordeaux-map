@@ -83,11 +83,13 @@ export default {
     CA1M3: '1.3 Napa Valley Deep Dive',
     CA1M4: '1.4 Sonoma County Deep Dive',
     CA1M9: "1.9 California 101 Official Deck Supplement",
+    CA1M10: "1.10 Capstone Level 1 Handout Supplement",
     CA2M1: '2.1 Soil & Climate: The Ocean Influence',
     CA2M2: '2.2 North Coast: Napa & Sonoma In-Depth',
     CA2M3: '2.3 Central Coast: Santa Barbara & Paso Robles',
     CA2M4: '2.4 Winemaking & Variety Integration',
     CA2M5: '2.5 Inland Valleys & Southern California Supplement',
+    CA2M6: "2.6 Capstone Level 2 Handout Supplement",
     CA3M1: '3.1 Mapping & Microclimate Masterclass',
     CA3M2: '3.2 Advanced Winemaking & Sustainability',
     CA3M3: '3.3 Business Practice & Market Strategy',
@@ -131,6 +133,10 @@ export default {
       title: "California 101 Official Deck Supplement",
       description: "Highlights of the Wine Institute's introductory deck: key facts, five historical periods, mountain ranges and the California Current, six regions and more on labels, snapshots of Napa, Sonoma, Lodi and Monterey, 2020 county acreage for six main grapes, and sustainability certification.",
     },
+    'ca-l1-10': {
+      title: "Capstone Level 1 Handout Supplement",
+      description: "Grapegrowing and ripening conditions, the winemaking sequence and the vine's year, ageing vessels and oak flavour, wine law and label terms, AVA facts and five historic wineries, vintage and key statistics.",
+    },
     'ca-l2-1': {
       title: 'Soil & Climate: The Power of Pacific Fog',
       description: 'How the Pacific Fog regulates temperatures and cools Napa & Sonoma; alluvial plains vs volcanic soils and their imprint on grape flavor.',
@@ -150,6 +156,10 @@ export default {
     'ca-l2-5': {
       title: 'Inland Valleys & Southern California Supplement',
       description: "Lodi's 7 sub-AVAs, the fringe AVAs of the Sacramento and San Joaquin Valleys, and the sea-breeze and granite terroir of South Coast, Temecula and Ramona.",
+    },
+    'ca-l2-6': {
+      title: "Capstone Level 2 Handout Supplement",
+      description: "History timeline and five key figures, mountains and rivers, climate scales and soil origins, and benchmark regions and producers for the main varieties.",
     },
     'ca-l3-1': {
       title: 'Microclimate Masterclass: Hillsides, Valleys & Fine AVA Analysis',
