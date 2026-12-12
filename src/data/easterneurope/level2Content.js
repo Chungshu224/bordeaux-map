@@ -1,5 +1,5 @@
 // 東歐與巴爾幹課程 Level 2 課文
-// 官方來源：Uradni list RS（斯洛維尼亞三區）與 gov.si 現行九分區；克羅埃西亞 Pravilnik o zemljopisnim područjima uzgoja vinove loze（NN 76/2019）；
+// 官方來源：Uradni list RS（斯洛維尼亞三區）與 gov.si 現行九分區；克羅埃西亞 Pravilnik o vinogradarstvu（NN 81/2022，取代 NN 76/2019）；
 // 羅馬尼亞法律 164/2015（第 34 條 CMD／CT／CIB 定義、第 53(5) 條八個栽培區名稱）；保加利亞 PGI「Дунавска равнина」產品規格（歐盟 eAmbrosia）；
 // 摩爾多瓦農業部 2016 年第 12 號命令（三個葡萄酒 PGI）。
 // 「其他國家」一課只做概況，未逐項對官方出處，題庫不出細節。不寫：面積、PDO 總數、糖度 g/L、出口比例。
@@ -52,7 +52,7 @@ export const EE_LEVEL2_CONTENT = {
           ['Središnja bregovita Hrvatska', 'Moslavina；Prigorje–Bilogora；Zagorje–Međimurje；Plešivica；Pokuplje', 'Međimurje、Varaždin、Zagreb、Samobor、Plešivica–Okić、Karlovac 等']
         ]
       ),
-      info('來源與版本', '以上依 Pravilnik o zemljopisnim područjima uzgoja vinove loze（NN 76/2019），它取代 2012 年舊規則。本課無法確認其後是否又有修訂，引用時以最新公報為準。'),
+      info('來源與版本', '以上依 Pravilnik o vinogradarstvu（NN 81/2022，2022 年 7 月公布），它取代 Pravilnik o zemljopisnim područjima uzgoja vinove loze（NN 76/2019）；四個大區與次區、分區結構沿用。引用時仍以最新公報為準。'),
       info('與先前說法的差異', '先前二手來源常把克羅埃西亞寫成「三大區」；官方規則列的是上述四大區，本課程以官方為準。'),
       mis('「Plešivica 在沿海。」不對：Plešivica 是 Središnja bregovita Hrvatska（中部丘陵）下的次區，在內陸。')
     ],
