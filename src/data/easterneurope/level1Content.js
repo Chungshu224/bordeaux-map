@@ -147,7 +147,7 @@ export const EE_LEVEL1_CONTENT = {
         ['國家', '歐盟？', '本課要記的產區輪廓（官方已核對）'],
         [
           ['斯洛維尼亞', '是（2004）', '三區：Podravje、Posavje、Primorska（細分為九個分區，Level 2 詳述）'],
-          ['克羅埃西亞', '是（2013）', '大陸區與沿海區兩大塊（細分方式 Level 2 詳述）'],
+          ['克羅埃西亞', '是（2013）', '官方規則列四大區：內陸兩個、沿海兩個（Level 2 詳述）'],
           ['羅馬尼亞', '是（2007）', '法律列出八個葡萄栽培區（Level 2 詳述名稱）'],
           ['保加利亞', '是（2007）', '兩大 PGI 區：Thracian Lowlands（南）與 Danubian Plain（北）'],
           ['摩爾多瓦', '否', '三個葡萄酒 PGI：Valul lui Traian、Ștefan-Vodă、Codru（農業部 2016 年命令劃定）']

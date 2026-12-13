@@ -177,11 +177,11 @@ export const EE_LEVEL2_CONTENT = {
     blocks: [
       info('一句話', '摩爾多瓦<b>不是歐盟成員</b>，但有三個葡萄酒 PGI：<b>Valul lui Traian、Ștefan-Vodă、Codru</b>。它們由農業部 2016 年第 12 號命令劃定葡萄種植區，依據 2006 年葡萄與葡萄酒法。'),
       compare(
-        ['PGI', '位置感（二手說明）', '備註'],
+        ['PGI', '位置感（二手說明，未核對）', '備註'],
         [
-          ['Codru', '中部', '以白酒與傳統法氣泡酒見稱'],
-          ['Ștefan-Vodă', '東南部', '位於 Dniester 一側，常與紅酒連結'],
-          ['Valul lui Traian', '西南部', '偏南，受黑海影響；常與紅酒及較甜型連結']
+          ['Codru', '中部', '風格連結未核對'],
+          ['Ștefan-Vodă', '東南部', '風格連結未核對'],
+          ['Valul lui Traian', '西南部', '風格連結未核對']
         ]
       ),
       info('Divin', 'Divin 是葡萄白蘭地的地理標示，涵蓋全國，不是葡萄酒產區。'),
