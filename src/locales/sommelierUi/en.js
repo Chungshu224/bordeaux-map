@@ -27,6 +27,8 @@ export default {
   "蘭姆的原料與風格、龍舌蘭的原料、分類與熟成等級，以及梅斯卡爾的煙燻特色": "Rum’s raw materials and styles, tequila’s raw material, categories and age grades, and mezcal’s smoky character",
   "琴酒、伏特加與利口酒": "Gin, vodka and liqueurs",
   "琴酒與 London Dry 的規定、伏特加的定義，以及利口酒的含糖要求與主要類型": "Rules for gin and London Dry, the definition of vodka, and sugar requirements and main types of liqueur",
+  "雞尾酒": "Cocktails",
+  "33 款經典雞尾酒的基酒、調味材料與裝飾（依 IBA 官方配方）": "Base spirit, mixers and garnish of 33 classic cocktails (per the official IBA recipes)",
   "Level 2 綜合評量": "Level 2 final assessment",
   "回顧蒸餾原理與主要烈酒，完成綜合測驗": "Review distillation and the main spirits and take the final test",
   "Level 3 - 清酒與啤酒": "Level 3 - Sake and beer",

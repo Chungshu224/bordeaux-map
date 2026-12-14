@@ -362,7 +362,7 @@ export default {
       s2label: "Spirits",
       s3label: "Sake<br>& Beer",
       s4label: "CMS<br>Mock",
-      f1: "17 lessons · four independent levels",
+      f1: "18 lessons · four independent levels",
       f2: "Short-answer oral and scenario drills",
       f3: "Final assessment for each level",
     },
