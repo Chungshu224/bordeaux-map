@@ -174,7 +174,7 @@ export const LEVEL1_CONTENT = {
       { term: 'Solera', def: '分層混調系統中最底層、最老的一層，也泛指整套系統。' },
       { term: 'Criadera', def: 'Solera 上面的各層，存放較年輕的酒，逐層補入下一層。' },
       { term: '平均年齡 (average age)', def: '混調系統中各種年齡的酒合計的平均陳年時間。' },
-      { term: 'Colheita／Frasqueira', def: '標示單一年份的陳年酒（分別為 Port 與 Madeira 的用語）。' }
+      { term: 'Colheita／Frasqueira', def: '標示單一年份的陳年酒（Port 稱 Colheita，Madeira 稱 Frasqueira；Madeira 另有較低一級的 Colheita／Harvest）。' }
     ],
     practice: {
       prompt: '比較 solera 混調與單一年份（如 Colheita）在一致性與標示上的差異。',

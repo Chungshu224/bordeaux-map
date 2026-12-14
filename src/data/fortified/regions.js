@@ -13,10 +13,10 @@ export const TYPES = [
 export const REGIONS = [
   { id: 'jerez', country: '西班牙', name: 'Jerez-Xérès-Sherry', type: 'sherry', ll: [-6.14, 36.68],
     grapes: ['Palomino', 'Pedro Ximénez', 'Moscatel'], styles: ['Fino', 'Amontillado', 'Palo Cortado', 'Oloroso', '甜型'],
-    note: '白堊質 albariza 土壤；陳年於 Jerez、El Puerto de Santa María、Sanlúcar 三城（陳年三角的限制已取消）。' },
+    note: '白堊質 albariza 土壤；過去陳年限於 Jerez、El Puerto de Santa María、Sanlúcar 三城；陳年三角限制已取消，其他 DO 市鎮的酒窖亦可陳年。' },
   { id: 'sanlucar', country: '西班牙', name: 'Manzanilla-Sanlúcar de Barrameda', type: 'sherry', ll: [-6.35, 36.78],
     grapes: ['Palomino'], styles: ['Manzanilla', 'Manzanilla Pasada'],
-    note: 'Manzanilla 僅能在 Sanlúcar 陳年；沿海濕潤，flor 風格更清淡鹹鮮。' },
+    note: 'Manzanilla 僅能在 Sanlúcar 陳年（新規下 Sanlúcar 的生物陳年酒歸 Manzanilla）；沿海濕潤，flor 風格更清淡鹹鮮。' },
   { id: 'montilla', country: '西班牙', name: 'Montilla-Moriles', type: 'sherry', ll: [-4.64, 37.59],
     grapes: ['Pedro Ximénez'], styles: ['類 Sherry 風格', '甜型 PX'],
     note: '❓ 以 Pedro Ximénez 為主的內陸產區；與 Sherry 的製法差異待查證。' },

@@ -40,3 +40,8 @@
 1. F1／F2：是否授權依官方說法改寫 l2-1／regions／l3-3（需同時提供 en、ja）？
 2. F3：Colheita 題幹是否加「Port」限定？
 3. F4：fortified 三語在地化的時程。
+
+## 後續處理（使用者回覆後）
+- F1／F2：已依 Consejo Regulador 官網改寫 `fo-l2-1`（陳年三角、Fino Viejo 7 年、Fino／Sanlúcar 新規與 10 年過渡，註明歐盟核准狀態以最終公告為準）與 regions.js 兩處備註。
+- F3：兩題 Colheita 題幹加上「Port」；`fo-l1-5` 術語補述 Madeira 的 Colheita。
+- F4：使用者表示專論僅自用，不需 en／ja，維持僅繁中。

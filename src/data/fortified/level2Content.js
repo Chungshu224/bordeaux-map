@@ -11,8 +11,8 @@ export const LEVEL2_CONTENT = {
   // ───────────────────────── fo-l2-1 ─────────────────────────
   'fo-l2-1': {
     blocks: [
-      info('產區與規則', 'Sherry 產自西班牙 Cádiz 省，法規名稱為 Jerez-Xérès-Sherry；鄰近的 Manzanilla-Sanlúcar de Barrameda 是另一個 DO，兩者共用同一個管理機構。陳年必須在 Jerez de la Frontera、El Puerto de Santa María、Sanlúcar de Barrameda 三城之一進行；Manzanilla 則只能在 Sanlúcar。'),
-      info('近年法規變動', '舊制所謂的「陳年三角」限制已被取消，葡萄園與壓榨的範圍擴及更多市鎮，並新增 Fino Viejo／Manzanilla Pasada 兩個高陳年類別。最低陳年等具體數字來源不一（⚠），本課不要求背。'),
+      info('產區與規則', 'Sherry 產自西班牙 Cádiz 省，法規名稱為 Jerez-Xérès-Sherry；鄰近的 Manzanilla-Sanlúcar de Barrameda 是另一個 DO，兩者共用同一個管理機構。過去陳年限於 Jerez de la Frontera、El Puerto de Santa María、Sanlúcar de Barrameda 三城（所謂「陳年三角」）；現行規則已放寬，Trebujena、Lebrija、Chipiona、Rota、Chiclana、Puerto Real 的酒窖也可完成陳年並保有 DO。Manzanilla 屬 Manzanilla-Sanlúcar DO，仍只能在 Sanlúcar 陳年。'),
+      info('近年法規變動', '舊制「陳年三角」限制已被取消，葡萄園與壓榨的範圍擴及更多市鎮，並新增 Fino Viejo／Manzanilla Pasada 兩個高陳年類別（最低平均陳年 7 年，Consejo Regulador 官網）。另依官方公告的新規，Fino 改為產自 DO 內 Sanlúcar 以外的市鎮；Sanlúcar 的生物陳年酒一律歸 Manzanilla，現有 Sanlúcar Fino 有 10 年過渡期（該規定官網註明尚待歐盟核准，以最終公告為準）。其他最低陳年、酒精度數字來源不一（⚠），本課不要求背。'),
       compare(
         ['項目', '內容'],
         [
@@ -37,7 +37,7 @@ export const LEVEL2_CONTENT = {
     ],
     practice: {
       prompt: '說明 Manzanilla 與 Fino 的法定差別。',
-      points: ['Fino 在 Jerez 或 El Puerto 陳年，Manzanilla 僅在 Sanlúcar 陳年', '兩者同為 flor 生物陳年，沿海濕潤使 Manzanilla 更清淡鹹鮮', '分屬兩個 DO，但共用管理機構']
+      points: ['Manzanilla 僅在 Sanlúcar 陳年；依新規，Fino 產自 Sanlúcar 以外的 DO 市鎮（Sanlúcar 現有 Fino 有過渡期）', '兩者同為 flor 生物陳年，沿海濕潤使 Manzanilla 更清淡鹹鮮', '分屬兩個 DO，但共用管理機構']
     },
     quiz: [
       { q: 'Sherry 乾型酒最主要的品種是？', options: ['Pedro Ximénez', 'Palomino', 'Moscatel', 'Verdelho'], answer: 1, explain: 'Palomino 是乾型 Sherry 的基礎。' },

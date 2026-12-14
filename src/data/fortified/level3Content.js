@@ -149,7 +149,7 @@ export const LEVEL3_CONTENT = {
       points: ['Colheita：單一年份（1998）的 Tawny', '20 年：混調後的平均風格年齡', '前者重年份稀有性，後者重一致性', '兩者都需經官方認可']
     },
     quiz: [
-      { q: '“Colheita” 代表？', options: ['多年份混調的 Ruby', '單一年份的 Tawny Port', '白葡萄 Port', 'Madeira 的等級'], answer: 1, explain: 'Colheita 是單一年份的 Tawny。' },
+      { q: 'Port 酒標上的 “Colheita” 代表？', options: ['多年份混調的 Ruby', '單一年份的 Tawny Port', '白葡萄 Port', 'Madeira 的等級'], answer: 1, explain: 'Colheita 是單一年份的 Tawny。' },
       { q: '標籤上的年齡聲明（如 20 年）通常指？', options: ['每滴酒皆剛好 20 年', '混調後的平均風格年齡', '裝瓶年數', '葡萄樹齡'], answer: 1, explain: '年齡聲明是平均風格年齡。' }
     ]
   },
@@ -249,7 +249,7 @@ export const LEVEL3_CONTENT = {
       { q: 'Manzanilla 與 Fino 的差別是？', options: ['品種', '陳年地', '甜度', '年份'], answer: 1, explain: 'Manzanilla 僅在 Sanlúcar 陳年。' },
       { q: 'Tawny 與 Madeira 在盲品中較易區分的線索是？', options: ['Madeira 酸度明顯較高', 'Tawny 酸度較高', '顏色', '氣泡'], answer: 0, explain: 'Madeira 高酸。' },
       { q: 'Solera 的主要效果？', options: ['變甜', '風格長期一致', '增加酒精', '降低成本'], answer: 1, explain: '多年份混調使風格一致。' },
-      { q: '標籤 “Colheita” 代表？', options: ['單一年份 Tawny', '多年份 Ruby', 'White Port', 'Madeira 等級'], answer: 0, explain: 'Colheita 是單一年份的 Tawny。' },
+      { q: 'Port 標籤上的 “Colheita” 代表？', options: ['單一年份 Tawny', '多年份 Ruby', 'White Port', 'Madeira 等級'], answer: 0, explain: 'Colheita 是單一年份的 Tawny。' },
       { q: '氧化陳年的 Oloroso 與 Tawny Port 最關鍵的差異？', options: ['甜度', '顏色', '都相同', '氣味'], answer: 0, explain: '加烈時機不同導致乾與甜。' },
       { q: 'Rutherglen 四級由年輕到古老？', options: ['Rare→Grand→Classic→Rutherglen', 'Rutherglen→Classic→Grand→Rare', 'Grand→Rare→Classic→Rutherglen', 'Classic→Grand→Rutherglen→Rare'], answer: 1, explain: 'Rutherglen、Classic、Grand、Rare。' },
       { q: '高年份強化酒價格高的核心原因？', options: ['瓶子大', '時間、損耗與資金占用', '酒精度高', '顏色深'], answer: 1, explain: '時間與損耗。' },
