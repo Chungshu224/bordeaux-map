@@ -48,15 +48,15 @@ export const GE_LEVEL3_CONTENT = {
         ['PDO', '位置描述（規格原文重點）', '海拔'],
         [
           ['Tsinandali', 'Telavi 市鎮內，Alazani 右岸微型區（含 15 個村）', '（規格未載明）'],
-          ['Mukuzani', 'Alazani 右岸微型區（含 10 個村）', '（規格未載明）'],
+          ['Mukuzani', 'Inner Kakheti，Alazani 右岸、Tsiv-Gombori 山脈山坡的微型區（含 10 個村）', '350–700 m'],
           ['Teliani', 'Alazani 中游，Tsiv-Gombori 山脈東北坡', '350–600 m'],
           ['Kindzmarauli', 'Kvareli 市鎮，高加索支脈南坡', '250–550 m'],
           ['Atenuri', 'Inner Kartli，Mtkvari 河右岸、Trialeti 山脈北麓', '580–750 m'],
-          ['Sviri', 'Outer Imereti，Kvirila 河左岸', '（規格未載明）'],
+          ['Sviri', 'Outer Imereti，Kvirila 河左岸', '約 220 m'],
           ['Khvanchkara', 'Racha，Lechkhumi 與 Racha 山脊之間，Rioni 兩岸', '（規格未載明）']
         ]
       ),
-      info('怎麼用這張表', '先找「東西」：東部（Alazani 河谷）與西部（Imereti、Racha）；再找「海拔」：Atenuri 的 580–750 m 比 Kakheti 的 250–600 m 更高（較高海拔，規格本身未說明對風格的影響）；最後找「坡向與河岸」。這是風土分析的三個軸。'),
+      info('怎麼用這張表', '先找「東西」：東部（Alazani 河谷）與西部（Imereti、Racha）；再找「海拔」：Atenuri 的 580–750 m 高於 Kindzmarauli（250–550 m）與 Teliani（350–600 m），但 Kakheti 並非都比較低：Manavi 規格為 450–800 m（規格本身未說明海拔對風格的影響）；最後找「坡向與河岸」。這是風土分析的三個軸。'),
       mis('「喬治亞的風土只有東西之分。」不對：同樣在東部，Kindzmarauli 在南坡的 Kvareli，Teliani 在 Tsiv-Gombori 的東北坡，坡向與海拔都不同。')
     ],
     terms: [
@@ -146,7 +146,7 @@ export const GE_LEVEL3_CONTENT = {
       compare(
         ['軸向', '喬治亞（本課已核對）', '比較時要問的問題'],
         [
-          ['制度', '註冊制；微型區用村莊清單或市鎮界定；非歐盟成員；Level 1 所列 18 個名稱受歐盟保護', '其他產區的 PDO 是怎麼界定範圍？'],
+          ['制度', '註冊制；微型區用村莊清單或市鎮界定；非歐盟成員；Level 2 所列 18 個名稱受歐盟保護', '其他產區的 PDO 是怎麼界定範圍？'],
           ['品種', '本土品種為主，但也有 Cabernet Sauvignon 的 Teliani 與可用 Aligoté 的 Atenuri', '國際品種占多大比例？有沒有專屬 PDO？'],
           ['釀造', '規格多不規定容器；陳年選擇性；qvevri 是傳統而非強制', '傳統釀法是文化象徵還是制度要求？'],
           ['市場', '出口高度集中於俄羅斯，歐盟僅約 13.4%（2025）', '市場結構與價格定位如何？']
