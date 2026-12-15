@@ -74,14 +74,14 @@ export const GE_LEVEL1_CONTENT = {
   // ───────────────────────── ge-l1-3 ─────────────────────────
   'ge-l1-3': {
     blocks: [
-      info('先抓大方向', '喬治亞有大量本土品種，但入門只要先認得<b>東部三個</b>（Rkatsiteli、Kakhuri Mtsvane、Kisi）與<b>西部三個</b>（Tsolikouri、Tsitska、Krakhuna），再加上 Kardenakhi 用的 Khikhvi 與 Atenuri 用的 Chinuri。'),
+      info('先抓大方向', '喬治亞有大量本土品種，但入門只要先認得<b>東部三個</b>（Rkatsiteli、Kakhuri Mtsvane、Kisi）與<b>西部三個</b>（Tsolikouri、Tsitska、Krakhuna），再加上 Atenuri 用的 Chinuri 與少量使用的 Khikhvi。'),
       compare(
         ['品種', '特徵與主要產區', '對應的 PDO 例子'],
         [
           ['Rkatsiteli', '最廣泛種植的白品種，酸度明亮，Kakheti 為主；也用於皮渣接觸的琥珀酒', 'Tsinandali、Gurjaani、Kakheti'],
           ['Kakhuri Mtsvane', 'Kakheti 的白品種，常與 Rkatsiteli 混調', 'Tsinandali、Manavi、Akhmeta'],
           ['Kisi', 'Kakheti 的白品種，列於 Kakheti PDO 的許可品種', 'Kisi magrani（Magriaani）'],
-          ['Khikhvi', '白品種，用於強化酒', 'Kardenakhi'],
+          ['Khikhvi', '白品種；Kardenakhi 規格以 Rkatsiteli 為主，Khikhvi 只可與 Kakhuri Mtsvane 合計約 15% 以內搭配（Kardenakhi 為乾型琥珀酒或白色強化酒）', 'Kardenakhi（少量搭配）'],
           ['Tsolikouri、Tsitska、Krakhuna', '西部 Imereti 的白品種；Sviri 規格列出這三個品種（可任選，未規定比例）', 'Sviri；Tsolikouri 單一品種的 Tvishi'],
           ['Chinuri、Goruli Mtsvane', 'Kartli 白品種；Atenuri 規格另允許 Aligoté', 'Atenuri（乾白與氣泡酒）']
         ]
