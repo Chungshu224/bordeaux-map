@@ -12,6 +12,8 @@ export default {
   "酒單的結構、杯賣的經濟學、定價策略與庫存管理": "The structure of a wine list, the economics of wine by the glass, pricing strategy and inventory management",
   "餐酒搭配原則": "Principles of food and wine pairing",
   "甜、鮮、鹹、酸、苦、辣與油脂對葡萄酒的影響，以及經典搭配的理由": "How sweetness, umami, salt, acid, bitterness, chilli heat and fat affect wine, and the reasons behind classic pairings",
+  "酒類成本與容量計算": "Beverage costing and volume maths",
+  "瓶型與酒箱、杯量與每瓶杯數、成本率與定價公式、庫存與損耗，附計算練習": "Bottle sizes and cases, pours and glasses per bottle, cost percentage and pricing formulas, inventory and losses, with worked practice problems",
   "評量": "Assessment",
   "Level 1 綜合評量": "Level 1 final assessment",
   "回顧侍酒服務、溫度與醒酒、酒單與餐酒搭配，完成綜合測驗": "Review service, temperature and decanting, wine lists and pairing, and take the final test",

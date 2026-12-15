@@ -9,7 +9,7 @@ export const sommelierLearningState = reactive({
   completedLessons: [],
   testMode: false,
   userProgress: {
-    level1: { completed: 0, total: 5 },
+    level1: { completed: 0, total: 6 },
     level2: { completed: 0, total: 5 },
     level3: { completed: 0, total: 4 },
     level4: { completed: 0, total: 3 }
@@ -37,7 +37,8 @@ export const sommelierLearningLevels = {
         "title": "酒單與搭配",
         "lessonIds": [
           "sm-l1-3",
-          "sm-l1-4"
+          "sm-l1-4",
+          "sm-l1-6"
         ]
       },
       {
@@ -72,6 +73,12 @@ export const sommelierLearningLevels = {
         "title": "餐酒搭配原則",
         "description": "甜、鮮、鹹、酸、苦、辣與油脂對葡萄酒的影響，以及經典搭配的理由",
         "duration": 22
+      },
+      {
+        "id": "sm-l1-6",
+        "title": "酒類成本與容量計算",
+        "description": "瓶型與酒箱、杯量與每瓶杯數、成本率與定價公式、庫存與損耗，附計算練習",
+        "duration": 24
       },
       {
         "id": "sm-l1-5",

@@ -403,6 +403,7 @@ export const lessonModuleLoaders = {
   'sm-l1-3': () => import('./sommelier/sm-l1-3.js'),
   'sm-l1-4': () => import('./sommelier/sm-l1-4.js'),
   'sm-l1-5': () => import('./sommelier/sm-l1-5.js'),
+  'sm-l1-6': () => import('./sommelier/sm-l1-6.js'),
   'sm-l2-1': () => import('./sommelier/sm-l2-1.js'),
   'sm-l2-2': () => import('./sommelier/sm-l2-2.js'),
   'sm-l2-3': () => import('./sommelier/sm-l2-3.js'),
