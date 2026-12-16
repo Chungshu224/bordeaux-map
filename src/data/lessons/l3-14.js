@@ -524,7 +524,7 @@ export const lessonContent = [
             '只種植傳統品種，拒絕改變'
           ],
           correct: 1,
-          explanation: '為應對氣候變暖，INRAE批准了7個耐熱、抗旱的新品種試驗，如Touriga Nacional、Marselan、Arinarnoa等，占比限制在10%以內。'
+          explanation: '為應對氣候變暖，INAO 於 2021 年核准 6 個新品種（紅：Arinarnoa、Castets、Marselan、Touriga Nacional；白：Alvarinho、Liliorila）用於波爾多 AOC，限制為酒莊種植面積不超過 5%、混調比例不超過 10%。'
         },
         {
           question: 'Sauternes甜白酒的"貴腐菌"(Botrytis cinerea)需要什麼特殊氣候條件？',

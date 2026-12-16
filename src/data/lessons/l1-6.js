@@ -737,7 +737,7 @@ export const lessonContent = [
                 <div class="premier-grand-cru-b">
                   <h6>一級特等酒莊B級 (Premier Grand Cru Classé B)</h6>
                   <ul>
-                    <li><strong>酒莊數量：</strong>14家（2022年分級）</li>
+                    <li><strong>酒莊數量：</strong>12家（2022年分級）</li>
                     <li><strong>代表酒莊：</strong>嘉年堡（Canon）、博賽居‑貝考堡（Beau‑Séjour Bécot）、卓龍夢多堡（Troplong Mondot）等</li>
                     <li><strong>品質水準：</strong>極高品質，各具特色</li>
                     <li><strong>市場地位：</strong>國際知名的頂級酒款</li>
@@ -746,7 +746,7 @@ export const lessonContent = [
                 <div class="grand-cru-classe">
                   <h6>特等酒莊 (Grand Cru Classé)</h6>
                   <ul>
-                    <li><strong>酒莊數量：</strong>64家（2022年分級）</li>
+                    <li><strong>酒莊數量：</strong>71家（2022年分級）</li>
                     <li><strong>品質範圍：</strong>從優質到接近頂級的廣泛範圍</li>
                     <li><strong>風格多樣：</strong>展現聖愛美濃風土的多樣性</li>
                     <li><strong>投資價值：</strong>具有良好的投資和收藏潛力</li>
