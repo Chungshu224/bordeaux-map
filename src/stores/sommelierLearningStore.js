@@ -10,7 +10,7 @@ export const sommelierLearningState = reactive({
   testMode: false,
   userProgress: {
     level1: { completed: 0, total: 5 },
-    level2: { completed: 0, total: 5 },
+    level2: { completed: 0, total: 6 },
     level3: { completed: 0, total: 4 },
     level4: { completed: 0, total: 3 }
   },
@@ -103,6 +103,13 @@ export const sommelierLearningLevels = {
         ]
       },
       {
+        "id": "SM2M4",
+        "title": "雞尾酒",
+        "lessonIds": [
+          "sm-l2-6"
+        ]
+      },
+      {
         "id": "SM2M3",
         "title": "評量",
         "lessonIds": [
@@ -134,6 +141,12 @@ export const sommelierLearningLevels = {
         "title": "琴酒、伏特加與利口酒",
         "description": "琴酒與 London Dry 的規定、伏特加的定義，以及利口酒的含糖要求與主要類型",
         "duration": 20
+      },
+      {
+        "id": "sm-l2-6",
+        "title": "雞尾酒：基酒、調味材料與裝飾",
+        "description": "33 款經典雞尾酒的基酒、調味材料（mixer）與裝飾，依 IBA 官方配方整理",
+        "duration": 30
       },
       {
         "id": "sm-l2-5",
