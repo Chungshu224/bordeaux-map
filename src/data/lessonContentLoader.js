@@ -398,6 +398,7 @@ export const lessonModuleLoaders = {
   'uy-l2-3': () => import('./uruguay/uy-l2-3.js'),
   'uy-l2-4': () => import('./uruguay/uy-l2-4.js'),
   'uy-l2-5': () => import('./uruguay/uy-l2-5.js'),
+  'ck-l1-1': () => import('./cocktails/ck-l1-1.js'),
   'sm-l1-1': () => import('./sommelier/sm-l1-1.js'),
   'sm-l1-2': () => import('./sommelier/sm-l1-2.js'),
   'sm-l1-3': () => import('./sommelier/sm-l1-3.js'),

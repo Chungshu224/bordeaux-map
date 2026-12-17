@@ -105,6 +105,7 @@ export default {
       brandy:         '🥃 白蘭地',
       diploma:        '🎓 Diploma 通論',
       sommelier:      '🍷 侍酒師實務',
+      cocktails:      '🍸 雞尾酒',
       morocco:        "🏜️ 摩洛哥",
       tunisia:        "🏛️ 突尼西亞",
       uruguay:        "☀️ 烏拉圭",
@@ -342,6 +343,13 @@ export default {
       f1: "10 課・兩個階段",
       f2: "各省與區域示意點地圖",
       f3: "三款互動練習",
+    },
+    cocktails: {
+      title: "雞尾酒",
+      desc: "CMS 大綱 33 款雞尾酒：依基酒、調味材料（mixer）與裝飾整理，配方依 IBA 官方，附測驗",
+      f1: "33 款經典雞尾酒",
+      f2: "基酒・調味材料・裝飾",
+      f3: "IBA 官方配方",
     },
     sommelier: {
       title: "侍酒師實務",

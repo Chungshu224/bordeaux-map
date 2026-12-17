@@ -105,6 +105,7 @@ export default {
       brandy:         '🥃 ブランデー',
       diploma:        '🎓 Diploma総論',
       sommelier:      '🍷 ソムリエ実務',
+      cocktails:      '🍸 カクテル',
       morocco:        "🏜️ モロッコ",
       tunisia:        "🏛️ チュニジア",
       uruguay:        "☀️ ウルグアイ",
@@ -352,6 +353,13 @@ export default {
       f1: "10レッスン・二つのレベル",
       f2: "県と地域の目安地図",
       f3: "三つの練習ゲーム",
+    },
+    cocktails: {
+      title: "カクテル",
+      desc: "CMSの範囲にある33種のカクテルを、ベース・副材料・ガーニッシュ別に整理。レシピはIBA公式に基づき、クイズ付き",
+      f1: "33種の定番カクテル",
+      f2: "ベース・副材料・ガーニッシュ",
+      f3: "IBA公式レシピ",
     },
     sommelier: {
       title: "ソムリエ実務",

@@ -1160,6 +1160,27 @@
           </div>
 
 
+          <!-- ── 雞尾酒（獨立課程，僅管理員可見，上線前預覽）── -->
+          <div v-if="isAdmin" class="course-card cocktails">
+            <div :class="['card-status', courseStatuses.cocktails ? 'active' : 'planning']">
+              {{ $t('home.courses.common.statusAdmin') }}
+            </div>
+            <div class="card-hero">
+              <div class="card-icon">🍸</div>
+              <div class="card-region">Base · Mixers · Garnish</div>
+              <h3 class="card-title">{{ $t('home.courses.cocktails.title') }}</h3>
+              <p class="card-desc">{{ $t('home.courses.cocktails.desc') }}</p>
+            </div>
+            <div class="course-preview-features cocktails-features">
+              <span class="cpf-item cocktails-tag">{{ ck($t('home.courses.cocktails.f1')) }}</span>
+              <span class="cpf-item cocktails-tag">{{ ck($t('home.courses.cocktails.f2')) }}</span>
+              <span class="cpf-item cocktails-tag">{{ ck($t('home.courses.cocktails.f3')) }}</span>
+            </div>
+            <div class="card-enter-cta">
+              <button class="btn-enter-course" @click="router.push('/cocktails')">{{ $t('home.courses.common.enterAdmin') }} →</button>
+            </div>
+          </div>
+
           <!-- ── Austria（僅管理員可見，上線前預覽）── -->
           <div v-if="isAdmin" class="course-card austria">
             <div :class="['card-status', courseStatuses.austria ? 'active' : 'planning']">
@@ -2107,6 +2128,7 @@ const courseConfig = computed(() => [
   { id: 'brandy', label: t('home.courses.labels.brandy'), route: '/brandy', group: 'europe' },
   { id: 'diploma', label: t('home.courses.labels.diploma'), route: '/diploma', group: 'europe' },
   { id: 'sommelier', label: t('home.courses.labels.sommelier'), route: '/sommelier', group: 'europe' },
+  { id: 'cocktails', label: t('home.courses.labels.cocktails'), route: '/cocktails', group: 'europe' },
   { id: 'morocco', label: t('home.courses.labels.morocco'), route: '/morocco', group: 'newworld' },
   { id: 'tunisia', label: t('home.courses.labels.tunisia'), route: '/tunisia', group: 'newworld' },
   { id: 'uruguay', label: t('home.courses.labels.uruguay'), route: '/uruguay', group: 'newworld' },
@@ -2129,12 +2151,12 @@ const pricing = ref({
   premium: { monthly: 590,  yearly: 3600 }
 })
 // 各課程上架狀態（預設 active=true 防止加載前閃爍）
-const courseStatuses = ref({ bordeaux: true, bourgogne: true, italy: true, spain: true, germany: true, portugal: true, australia: true, newzealand: true, loire: true, california: true, hungary: false, switzerland: false, georgia: false, easterneurope: false, turkey: false, greece: false, rhone: false, champagne: false, languedoc: false, southwest: false, brandy: false, diploma: false, sommelier: false, provence: false, canada: false, usother: false, argentina: false, chile: false, southafrica: false, austria: false, alsace: true })
+const courseStatuses = ref({ bordeaux: true, bourgogne: true, italy: true, spain: true, germany: true, portugal: true, australia: true, newzealand: true, loire: true, california: true, hungary: false, switzerland: false, georgia: false, easterneurope: false, turkey: false, greece: false, rhone: false, champagne: false, languedoc: false, southwest: false, brandy: false, diploma: false, sommelier: false, cocktails: false, provence: false, canada: false, usother: false, argentina: false, chile: false, southafrica: false, austria: false, alsace: true })
 // 各課程首頁顯示狀態（保守預設：只有波爾多，其餘等 DB 載入後決定）
-const courseShowHome = ref({ bordeaux: true, bourgogne: true, italy: true, spain: false, germany: false, portugal: false, australia: false, newzealand: false, loire: false, california: false, hungary: false, switzerland: false, georgia: false, easterneurope: false, turkey: false, greece: false, rhone: false, champagne: false, languedoc: false, southwest: false, brandy: false, diploma: false, sommelier: false, provence: false, canada: false, usother: false, argentina: false, chile: false, southafrica: false, austria: false, alsace: false })
+const courseShowHome = ref({ bordeaux: true, bourgogne: true, italy: true, spain: false, germany: false, portugal: false, australia: false, newzealand: false, loire: false, california: false, hungary: false, switzerland: false, georgia: false, easterneurope: false, turkey: false, greece: false, rhone: false, champagne: false, languedoc: false, southwest: false, brandy: false, diploma: false, sommelier: false, cocktails: false, provence: false, canada: false, usother: false, argentina: false, chile: false, southafrica: false, austria: false, alsace: false })
 
 // 尚未公開、只有管理員看得到的課程（公開時從此清單移除，並把 show_on_home 設為 true）
-const ADMIN_ONLY_COURSES = ['greece', 'rhone', 'champagne', 'austria', 'southafrica', 'usother', 'argentina', 'chile', 'languedoc', 'southwest', 'brandy', 'provence', 'canada', 'diploma', 'sommelier', 'morocco', 'tunisia', 'uruguay', 'fortified', 'd1', 'd2', 'switzerland', 'georgia', 'easterneurope', 'turkey']
+const ADMIN_ONLY_COURSES = ['greece', 'rhone', 'champagne', 'austria', 'southafrica', 'usother', 'argentina', 'chile', 'languedoc', 'southwest', 'brandy', 'provence', 'canada', 'diploma', 'sommelier', 'cocktails', 'morocco', 'tunisia', 'uruguay', 'fortified', 'd1', 'd2', 'switzerland', 'georgia', 'easterneurope', 'turkey']
 
 
 async function loadCourseData() {
@@ -2872,6 +2894,8 @@ onMounted(async () => {
 .course-card.tunisia { border-color: rgba(181,18,27,0.4); background: rgba(181,18,27,0.05); }
 .course-card.uruguay { border-color: rgba(31,95,168,0.4); background: rgba(31,95,168,0.05); }
 .course-card.sommelier { border-color: rgba(107,45,60,0.4); background: rgba(107,45,60,0.05); }
+.course-card.cocktails { border-color: rgba(107,45,60,0.4); background: rgba(107,45,60,0.05); }
+.cocktails-features .cocktails-tag { color: #6B2D3C; background: rgba(107,45,60,0.06); border-color: rgba(107,45,60,0.18); }
 .course-card.provence { border-color: rgba(111,90,168,0.4); background: rgba(111,90,168,0.05); }
 .course-card.canada { border-color: rgba(200,16,46,0.4); background: rgba(200,16,46,0.05); }
 .course-card.usother { border-color: rgba(31,78,121,0.4); background: rgba(31,78,121,0.05); }

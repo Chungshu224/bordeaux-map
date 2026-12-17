@@ -349,6 +349,19 @@ const routes = [
     redirect: '/sommelier'
   },
 
+  // ─── 雞尾酒課程（獨立課程，僅管理員可見）──────────────────────────────────────────
+  {
+    path: '/cocktails',
+    name: 'Cocktails',
+    component: () => import('../components/cocktails/CocktailsPage.vue'),
+    // 公開時移除 requiresAdmin（並從 PlatformHome 的 ADMIN_ONLY_COURSES 移除 'cocktails'）
+    meta: { requiresAuth: true, requiresAdmin: true, minimumTier: 'free', title: '🍸 雞尾酒 · 侍酒師的筆記本' }
+  },
+  {
+    path: '/cocktails/course',
+    redirect: '/cocktails'
+  },
+
   // ─── 普羅旺斯與科西嘉課程（框架版，僅管理員可見）──────────────────────────────────────────
   {
     path: '/provence',
@@ -602,6 +615,7 @@ const COURSE_ACCESS_RULES = {
   Brandy: { courseId: 'brandy', minimumTier: 'free' },
   Diploma: { courseId: 'diploma', minimumTier: 'free' },
   Sommelier: { courseId: 'sommelier', minimumTier: 'free' },
+  Cocktails: { courseId: 'cocktails', minimumTier: 'free' },
   Morocco: { courseId: 'morocco', minimumTier: 'free' },
   Tunisia: { courseId: 'tunisia', minimumTier: 'free' },
   Uruguay: { courseId: 'uruguay', minimumTier: 'free' },

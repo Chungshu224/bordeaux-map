@@ -16,6 +16,7 @@ export const REGION_THEMES = {
   champagne:  { primary: '#A8801C', accent: '#E8D48B', icon: '🥂', surface: '#fdf9ee' },
   brandy:     { primary: '#8A4B14', accent: '#F0DABE', icon: '🥃', surface: '#fbf4ea' },
   diploma:    { primary: '#2F4858', accent: '#D6E2EA', icon: '🎓', surface: '#f3f6f8' },
+  cocktails:  { primary: '#6B2D3C', accent: '#EBD3D8', icon: '🍸', surface: '#faf3f4' },
   sommelier:  { primary: '#6B2D3C', accent: '#EBD3D8', icon: '🍷', surface: '#faf3f4' },
   morocco:    { primary: '#C1272D', accent: '#F4D6D0', icon: '🏜️', surface: '#fbf5f2' },
   tunisia:    { primary: '#B5121B', accent: '#F3D5D2', icon: '🏛️', surface: '#fbf5f3' },

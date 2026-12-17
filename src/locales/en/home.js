@@ -105,6 +105,7 @@ export default {
       brandy:         '🥃 Brandy',
       diploma:        '🎓 Diploma Foundations',
       sommelier:      '🍷 Sommelier Practice',
+      cocktails:      '🍸 Cocktails',
       morocco:        "🏜️ Morocco",
       tunisia:        "🏛️ Tunisia",
       uruguay:        "☀️ Uruguay",
@@ -354,6 +355,13 @@ export default {
       f1: "10 lessons · two levels",
       f2: "Map of departments and regions",
       f3: "Three practice games",
+    },
+    cocktails: {
+      title: "Cocktails",
+      desc: "The 33 cocktails in the CMS outline, organised by base spirit, mixers and garnish, with recipes from the official IBA, plus a quiz",
+      f1: "33 classic cocktails",
+      f2: "Base · mixers · garnish",
+      f3: "Official IBA recipes",
     },
     sommelier: {
       title: "Sommelier Practice",

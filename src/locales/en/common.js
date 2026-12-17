@@ -93,6 +93,7 @@ export default {
     brandy:         'Brandy',
     diploma:        'Diploma Foundations',
     sommelier:      'Sommelier Practice',
+    cocktails:      'Cocktails',
     morocco:        "Morocco",
     tunisia:        "Tunisia",
     uruguay:        "Uruguay",

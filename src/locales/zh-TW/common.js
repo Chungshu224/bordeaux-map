@@ -111,6 +111,7 @@ export default {
     brandy:         '白蘭地',
     diploma:        'Diploma 通論',
     sommelier:      '侍酒師實務',
+    cocktails:      '雞尾酒',
     morocco:        "摩洛哥",
     tunisia:        "突尼西亞",
     uruguay:        "烏拉圭",
