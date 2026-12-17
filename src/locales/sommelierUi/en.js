@@ -37,7 +37,7 @@ export default {
   "清酒的分級、風格與侍飲": "Sake grades, styles and service",
   "特定名稱酒的分級、純米與本釀造、常見風格，以及溫度與搭配": "The special-designation grades, junmai versus honjozo, common styles, and serving temperature and pairing",
   "啤酒": "Beer",
-  "原料、Ale 與 Lager 的差別、主要風格，以及侍飲溫度與杯具": "Ingredients, ale versus lager, the main styles, and serving temperature and glassware",
+  "原料與製程、酵母與啤酒花、主要風格與生產者、杯型與餐搭、桶裝與成本估算": "Ingredients and process, yeast and hops, main styles and producers, glassware and pairing, kegs and cost estimates",
   "Level 3 綜合評量": "Level 3 final assessment",
   "回顧清酒與啤酒，完成綜合測驗": "Review sake and beer and take the final test",
   "Level 4 - CMS 模擬": "Level 4 - CMS mock",

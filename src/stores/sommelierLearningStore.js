@@ -187,8 +187,8 @@ export const sommelierLearningLevels = {
       {
         "id": "sm-l3-3",
         "title": "啤酒",
-        "description": "原料、Ale 與 Lager 的差別、主要風格，以及侍飲溫度與杯具",
-        "duration": 22
+        "description": "原料與製程、酵母與啤酒花、主要風格與生產者、杯型與餐搭、桶裝與成本估算",
+        "duration": 30
       },
       {
         "id": "sm-l3-4",
