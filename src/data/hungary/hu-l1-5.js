@@ -66,7 +66,7 @@ export const lessonContent = [
     title: '第二站：北匈牙利——公牛血與親民白酒',
     highlights: [
       { id: 1, icon: '🐂', title: 'Eger 的個性', content: '辛香料感十足的紅酒混釀，紅色漿果、丁香胡椒、菸草，中等酒體卻有結構感，是匈牙利辨識度最高的紅酒風格' },
-      { id: 2, icon: '🌾', title: 'Mátra 的個性', content: '匈牙利面積最大的產區，走的是完全不同的路線——大量、親民、清爽的日常白酒，Olaszrizling 與 Muscat 是主力' },
+      { id: 2, icon: '🌾', title: 'Mátra 的個性', content: '北匈牙利三個產區中面積最大的一個（約 5,470 公頃，Eger 約 5,160 公頃），走的是完全不同的路線——大量、親民、清爽的日常白酒，Olaszrizling 與 Muscat 是主力' },
       { id: 3, icon: '🏔️', title: 'Bükk 的個性', content: '三兄弟中最小最涼，高酸清爽的白酒風格，近年以原生品種保育計畫受到關注' },
       { id: 4, icon: '🎭', title: '一區三種表情', content: '同一產區群內，Eger 主打紅酒個性、Mátra 主打日常實惠、Bükk 主打小眾精緻——這正是「產區群」概念的意義' }
     ],
@@ -79,7 +79,7 @@ export const lessonContent = [
         </div>
         <div class="sub-region">
           <h4>🌾 馬特拉（Mátra）</h4>
-          <p>全國面積最大的葡萄酒產區，以量產親民的芳香系白酒（Irsai Olivér、Cserszegi Fűszeres）供應日常市場，近年也開始有精品酒莊嘗試有機農法與單一園表現。</p>
+          <p>北匈牙利三個產區中面積最大的產區（全國面積最大的單一產區是多瑙河產區群的 Kunság），以量產親民的芳香系白酒（Irsai Olivér、Cserszegi Fűszeres）供應日常市場，近年也開始有精品酒莊嘗試有機農法與單一園表現。</p>
         </div>
         <div class="sub-region">
           <h4>🏔️ 比科（Bükk）</h4>

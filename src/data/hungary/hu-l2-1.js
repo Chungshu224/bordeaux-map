@@ -149,7 +149,7 @@ export const lessonContent = [
     highlights: [
       { id: 1, icon: '🗺️', title: '世界最早的葡萄園分級之一', content: '1641 年已有文獻記載葡萄園差異，1700 年代初起逐步建立一至三級分級（常見說法：1700 年起，1737 年皇家詔書確立），比 1855 年波爾多評級早約 118–155 年，並早於 1756 年杜羅河產區劃界' },
       { id: 2, icon: '📜', title: '1737 年皇家詔書', content: 'Dűlő（單一葡萄園）命名制度由皇家詔書正式確立，是歐洲最早的官方單一葡萄園規範之一' },
-      { id: 3, icon: '⭐', title: '歷史頂級園代表', content: 'Tarcal 村的 Mézes Mály 與 Szent Tamás 自 18 世紀起即被視為「一級中的一級」；Mád 村則有 7 塊歷史特級園，包括 Nyulászó、Betsek 等' },
+      { id: 3, icon: '⭐', title: '歷史頂級園代表', content: 'Tarcal 村的 Mézes Mály 與 Mád 村的 Szent Tamás 自 18 世紀起即被視為「一級中的一級」；Mád 村另有 Nyulászó、Betsek 等歷史特級園' },
       { id: 4, icon: '🏷️', title: '現況：傳統而非現代法定分級', content: '現行分級並無統一的現代歐盟法定地位，而是產區公會與個別酒莊依循歷史傳統自主標示；酒標若標示葡萄園名稱，即代表 Single Vineyard（單一葡萄園）裝瓶' }
     ],
     content: `<div class="classification-history">
