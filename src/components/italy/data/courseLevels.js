@@ -316,7 +316,7 @@ export const courseLevels = {
     difficulty: '專家',
     icon: '🏆',
     color: '#9C27B0',
-    totalLessons: 31,
+    totalLessons: 29,
     prerequisites: ['完成 Level 1', '完成 Level 2'],
     modules: [
       {
