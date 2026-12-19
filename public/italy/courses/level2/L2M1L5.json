@@ -5,21 +5,21 @@
     {
       "question": "Valle d'Aosta 有幾個 DOC？",
       "options": [
-        "1 個",
-        "3 個",
         "7 個",
-        "沒有 DOC，只有 IGT"
+        "沒有 DOC，只有 IGT",
+        "1 個",
+        "3 個"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "全區只有一個 DOC：Valle d'Aosta／Vallée d'Aoste，下分 7 個子產區，另有多款單一品種酒。"
     },
     {
       "question": "Valle d'Aosta 的葡萄園位於哪座山的雨影之下？",
       "options": [
-        "Monte Rosa",
-        "Monte Bianco",
         "Gran Paradiso",
-        "Etna"
+        "Monte Bianco",
+        "Etna",
+        "Monte Rosa"
       ],
       "answer": 1,
       "explanation": "葡萄園位於 Monte Bianco（白朗峰）的雨影下，因此相對乾燥、日照充足。"
@@ -27,34 +27,34 @@
     {
       "question": "哪裡可以找到未嫁接的 Prié Blanc 葡萄藤？",
       "options": [
-        "Blanc de Morgex et de La Salle",
-        "Donnas",
         "Chambave",
-        "Torrette"
+        "Blanc de Morgex et de La Salle",
+        "Torrette",
+        "Donnas"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "上河谷的 Blanc de Morgex et de La Salle 海拔極高，寒冷與砂質土壤讓根瘤蚜難以存活，因此常見未嫁接的 Prié Blanc。"
     },
     {
       "question": "Nebbiolo 在 Valle d'Aosta 的當地名稱是？",
       "options": [
+        "Prugnolo",
         "Chiavennasca",
         "Spanna",
-        "Picotendro",
-        "Prugnolo"
+        "Picotendro"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Nebbiolo 在 Valle d'Aosta 稱 Picotendro，在 Lombardia 的 Valtellina 稱 Chiavennasca，在 Piemonte 北部稱 Spanna。"
     },
     {
       "question": "「flétri」與「vendemmia tardiva」的差別是？",
       "options": [
         "兩者相同",
-        "Flétri 是採收後風乾；vendemmia tardiva 是留在藤上延後採收",
+        "Flétri 是氣泡酒",
         "Flétri 是貴腐甜酒；vendemmia tardiva 是冰酒",
-        "Flétri 是氣泡酒"
+        "Flétri 是採收後風乾；vendemmia tardiva 是留在藤上延後採收"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Vendemmia tardiva（晚摘）讓葡萄留在藤上過熟；flétri 是 Valle d'Aosta 對 passito 的稱呼，葡萄採收後再風乾。"
     }
   ],
@@ -144,48 +144,48 @@
           "type": "single",
           "question": "Valle d'Aosta 有幾個 DOC？",
           "options": [
-            "A. 1 個",
-            "B. 3 個",
-            "C. 7 個",
-            "D. 沒有 DOC，只有 IGT"
+            "A. 3 個",
+            "B. 沒有 DOC，只有 IGT",
+            "C. 1 個",
+            "D. 7 個"
           ],
-          "correct": 0,
+          "correct": 2,
           "explanation": "全區只有一個 DOC：Valle d'Aosta／Vallée d'Aoste，下分 7 個子產區，另有多款單一品種酒。"
         },
         {
           "type": "single",
           "question": "Valle d'Aosta 的葡萄園位於哪座山的雨影之下？",
           "options": [
-            "A. Monte Rosa",
-            "B. Monte Bianco",
+            "A. Etna",
+            "B. Monte Rosa",
             "C. Gran Paradiso",
-            "D. Etna"
+            "D. Monte Bianco"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "葡萄園位於 Monte Bianco（白朗峰）的雨影下，因此相對乾燥、日照充足。"
         },
         {
           "type": "single",
           "question": "哪裡可以找到未嫁接的 Prié Blanc 葡萄藤？",
           "options": [
-            "A. Blanc de Morgex et de La Salle",
+            "A. Torrette",
             "B. Donnas",
-            "C. Chambave",
-            "D. Torrette"
+            "C. Blanc de Morgex et de La Salle",
+            "D. Chambave"
           ],
-          "correct": 0,
+          "correct": 2,
           "explanation": "上河谷的 Blanc de Morgex et de La Salle 海拔極高，寒冷與砂質土壤讓根瘤蚜難以存活，因此常見未嫁接的 Prié Blanc。"
         },
         {
           "type": "single",
           "question": "Nebbiolo 在 Valle d'Aosta 的當地名稱是？",
           "options": [
-            "A. Chiavennasca",
+            "A. Prugnolo",
             "B. Spanna",
-            "C. Picotendro",
-            "D. Prugnolo"
+            "C. Chiavennasca",
+            "D. Picotendro"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "Nebbiolo 在 Valle d'Aosta 稱 Picotendro，在 Lombardia 的 Valtellina 稱 Chiavennasca，在 Piemonte 北部稱 Spanna。"
         },
         {
@@ -193,13 +193,13 @@
           "question": "以 Nebbiolo 為主的子產區有哪些？（多選）",
           "options": [
             "A. Donnas",
-            "B. Arnad-Montjovet",
-            "C. Torrette",
-            "D. Enfer d'Arvier"
+            "B. Enfer d'Arvier",
+            "C. Arnad-Montjovet",
+            "D. Torrette"
           ],
           "correct": [
             0,
-            1
+            2
           ],
           "explanation": "下河谷的 Donnas 與 Arnad-Montjovet 以 Nebbiolo 為主；中河谷的 Torrette 與 Enfer d'Arvier 以 Petit Rouge 為主。"
         },
@@ -207,24 +207,24 @@
           "type": "single",
           "question": "Valle d'Aosta 種植最廣的品種是？",
           "options": [
-            "A. Petit Rouge",
-            "B. Nebbiolo",
+            "A. Chardonnay",
+            "B. Petit Rouge",
             "C. Fumin",
-            "D. Chardonnay"
+            "D. Nebbiolo"
           ],
-          "correct": 0,
+          "correct": 1,
           "explanation": "原生的 Petit Rouge 是種植最廣的品種，中河谷 Torrette 與 Enfer d'Arvier 的主力。"
         },
         {
           "type": "single",
           "question": "Chambave 子產區以哪個品種的甜酒聞名？",
           "options": [
-            "A. Prié Blanc",
-            "B. Moscato",
-            "C. Petite Arvine",
-            "D. Fumin"
+            "A. Moscato",
+            "B. Prié Blanc",
+            "C. Fumin",
+            "D. Petite Arvine"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Chambave 以 Moscato 釀造不甜白酒與 flétri（passito）甜酒聞名。"
         },
         {
@@ -232,11 +232,11 @@
           "question": "「flétri」與「vendemmia tardiva」的差別是？",
           "options": [
             "A. 兩者相同",
-            "B. Flétri 是採收後風乾；vendemmia tardiva 是留在藤上延後採收",
-            "C. Flétri 是貴腐甜酒；vendemmia tardiva 是冰酒",
+            "B. Flétri 是貴腐甜酒；vendemmia tardiva 是冰酒",
+            "C. Flétri 是採收後風乾；vendemmia tardiva 是留在藤上延後採收",
             "D. Flétri 是氣泡酒"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Vendemmia tardiva（晚摘）讓葡萄留在藤上過熟；flétri 是 Valle d'Aosta 對 passito 的稱呼，葡萄採收後再風乾。"
         },
         {
@@ -244,11 +244,11 @@
           "question": "下列哪個是正確的 Valle d'Aosta 單一品種酒標寫法？",
           "options": [
             "A. Fumin di Valle d'Aosta DOCG",
-            "B. Valle d'Aosta Fumin DOC",
-            "C. Fumin Superiore DOCG",
+            "B. Fumin Superiore DOCG",
+            "C. Valle d'Aosta Fumin DOC",
             "D. Aosta Fumin IGT"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "單一品種酒款以 DOC 名稱加品種名標示，例如 Valle d'Aosta Fumin DOC、Valle d'Aosta Petite Arvine DOC。"
         },
         {
@@ -256,11 +256,11 @@
           "question": "Valle d'Aosta 葡萄園分布在哪條河的河谷？",
           "options": [
             "A. Adige",
-            "B. Adda",
-            "C. Dora Baltea",
-            "D. Tanaro"
+            "B. Dora Baltea",
+            "C. Tanaro",
+            "D. Adda"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "Dora Baltea 源自 Monte Bianco 一帶，向東流經 Aosta 後轉向東南進入 Piemonte，葡萄園沿著這條河谷分布。"
         }
       ]

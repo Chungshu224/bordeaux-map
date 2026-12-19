@@ -5,9 +5,9 @@
     {
       "question": "Prosecco 主要使用哪個葡萄品種釀造？",
       "options": [
-        "Chardonnay",
-        "Glera",
         "Pinot Grigio",
+        "Glera",
+        "Chardonnay",
         "Garganega"
       ],
       "answer": 1,
@@ -16,21 +16,21 @@
     {
       "question": "Amarone 的 Appassimento 工藝是指？",
       "options": [
-        "冰凍葡萄",
-        "風乾葡萄",
+        "晚摘葡萄",
         "貴腐葡萄",
-        "晚摘葡萄"
+        "風乾葡萄",
+        "冰凍葡萄"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Appassimento 是把整串葡萄單層擺在通風棚舍的架上，風乾至少 3-4 個月，以濃縮糖分與浸出物。"
     },
     {
       "question": "Amarone della Valpolicella 的最低酒精濃度是？",
       "options": [
-        "10%",
+        "18%",
         "12%",
         "14%",
-        "18%"
+        "10%"
       ],
       "answer": 2,
       "explanation": "Amarone 法規最低酒精 14%，實際酒款常達 15-16% 以上；至少陳年 2 年，Riserva 4 年。"
@@ -39,9 +39,9 @@
       "question": "Soave 主要使用哪個白葡萄品種？",
       "options": [
         "Garganega",
-        "Trebbiano",
+        "Cortese",
         "Verdicchio",
-        "Cortese"
+        "Trebbiano"
       ],
       "answer": 0,
       "explanation": "Soave 必須使用至少 70% 的 Garganega 葡萄釀造。"
@@ -218,34 +218,34 @@
           "type": "single",
           "question": "Amarone della Valpolicella 採用的特殊工藝是？",
           "options": [
-            "A. 橡木桶中二次發酵",
-            "B. 風乾葡萄釀造（Appassimento）",
+            "A. 風乾葡萄釀造（Appassimento）",
+            "B. 橡木桶中二次發酵",
             "C. 加入白蘭地加強酒精",
             "D. 冷凍濃縮葡萄汁"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Amarone 以 appassimento 風乾葡萄釀造：整串葡萄在通風的 fruttai 中單層擺放至少 3-4 個月，採收後隔年 12 月 1 日前不得釀造；發酵到幾乎沒有殘糖，最低酒精 14%。"
         },
         {
           "type": "single",
           "question": "Prosecco 的核心葡萄品種是？",
           "options": [
-            "A. Pinot Grigio",
-            "B. Glera",
-            "C. Garganega",
-            "D. Chardonnay"
+            "A. Chardonnay",
+            "B. Garganega",
+            "C. Glera",
+            "D. Pinot Grigio"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Glera 是 Prosecco 的主要品種，原名即為 Prosecco，主要種在 Treviso 省；Prosecco 以罐中二次發酵保留清新果香。"
         },
         {
           "type": "multiple",
           "question": "關於 Prosecco，以下哪些描述是正確的？（多選）",
           "options": [
-            "A. 採用 Charmat 法（大罐二次發酵）",
-            "B. 主要來自 Veneto 和 Friuli 地區",
+            "A. 主要來自 Veneto 和 Friuli 地區",
+            "B. 主要品種是 Glera",
             "C. 和香檳一樣採用傳統法（瓶中二次發酵）",
-            "D. 主要品種是 Glera"
+            "D. 採用 Charmat 法（大罐二次發酵）"
           ],
           "correct": [
             0,
@@ -258,22 +258,22 @@
           "type": "single",
           "question": "Soave DOC 的核心葡萄品種是？",
           "options": [
-            "A. Pinot Grigio",
-            "B. Trebbiano",
-            "C. Garganega",
+            "A. Garganega",
+            "B. Pinot Grigio",
+            "C. Trebbiano",
             "D. Chardonnay"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "Soave 的核心品種是 Garganega（至少 70%），可搭配 Trebbiano di Soave 及/或 Chardonnay；它與西西里的 Grecanico Dorato 為同一品種。"
         },
         {
           "type": "multiple",
           "question": "Valpolicella 產區有哪些不同等級的酒款？（多選）",
           "options": [
-            "A. Amarone della Valpolicella DOCG（全風乾）",
+            "A. Valpolicella DOC（普通輕盈款）",
             "B. Ripasso（半 Appassimento 風格）",
             "C. Barolo（全 Nebbiolo）",
-            "D. Valpolicella DOC（普通輕盈款）"
+            "D. Amarone della Valpolicella DOCG（全風乾）"
           ],
           "correct": [
             0,
@@ -286,12 +286,12 @@
           "type": "single",
           "question": "Soave Classico 屬於哪個等級？",
           "options": [
-            "A. DOCG",
-            "B. DOC",
-            "C. IGT",
-            "D. Vino"
+            "A. DOC",
+            "B. DOCG",
+            "C. Vino",
+            "D. IGT"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Soave Classico 是 Soave DOC 的歷史核心次產區；更嚴格的 Soave Superiore 與甜型 Recioto di Soave 才是 DOCG。"
         },
         {
@@ -299,20 +299,20 @@
           "question": "Amarone della Valpolicella 的最低陳年要求是？",
           "options": [
             "A. 1 年",
-            "B. 2 年（Riserva 4 年）",
-            "C. 3 年（Riserva 5 年）",
-            "D. 5 年"
+            "B. 3 年（Riserva 5 年）",
+            "C. 5 年",
+            "D. 2 年（Riserva 4 年）"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Amarone 最低酒精 14%、至少陳年 2 年，Riserva 至少 4 年。"
         },
         {
           "type": "single",
           "question": "Garganega 經 DNA 證實與哪個品種相同？",
           "options": [
-            "A. Trebbiano Toscano",
+            "A. Verdicchio",
             "B. Grecanico Dorato",
-            "C. Verdicchio",
+            "C. Trebbiano Toscano",
             "D. Glera"
           ],
           "correct": 1,
@@ -322,22 +322,22 @@
           "type": "single",
           "question": "Bardolino Chiaretto 是什麼酒？",
           "options": [
-            "A. 甜型紅酒",
-            "B. 短時間浸皮的粉紅酒",
-            "C. 傳統法氣泡白酒",
-            "D. 風乾葡萄紅酒"
+            "A. 傳統法氣泡白酒",
+            "B. 風乾葡萄紅酒",
+            "C. 甜型紅酒",
+            "D. 短時間浸皮的粉紅酒"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Bardolino Chiaretto 是短時間浸皮製成的粉紅酒，被視為義大利最好的 rosato 之一。"
         },
         {
           "type": "single",
           "question": "Ripasso 工法是由哪家酒莊在 1960 年代重新推廣？",
           "options": [
-            "A. Quintarelli",
+            "A. Bertani",
             "B. Masi",
-            "C. Bertani",
-            "D. Pieropan"
+            "C. Pieropan",
+            "D. Quintarelli"
           ],
           "correct": 1,
           "explanation": "Ripasso 是 Valpolicella 的古老工藝，1960 年代由 Masi 重新推廣；新鮮 Valpolicella 倒入 Amarone/Recioto 果渣浸漬 1-2 週，引發短暫二次發酵。"

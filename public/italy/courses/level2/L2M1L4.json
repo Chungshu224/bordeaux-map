@@ -16,34 +16,34 @@
     {
       "question": "Lambrusco di Sorbara、Grasparossa、Salamino 三款風格排序，由最輕盈到最飽滿是？",
       "options": [
-        "Grasparossa → Salamino → Sorbara",
         "Sorbara → Salamino → Grasparossa",
         "Salamino → Sorbara → Grasparossa",
-        "三者風格相同"
+        "三者風格相同",
+        "Grasparossa → Salamino → Sorbara"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Sorbara 是顏色、酒體、酒精與結構最輕的經典版本；Salamino 常被形容為最平衡、居中；Grasparossa 最飽滿、最濃縮、單寧最明顯。"
     },
     {
       "question": "Lambrusco 的「metodo ancestrale」又被稱為什麼？",
       "options": [
         "Charmat 法",
-        "rifermentazione naturale in bottiglia（瓶中自然再發酵）",
         "Solera 系統",
+        "rifermentazione naturale in bottiglia（瓶中自然再發酵）",
         "Appassimento"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "古法（metodo ancestrale）也常被稱為 rifermentazione naturale in bottiglia；它與傳統法一樣只佔一小部分，通常留給品質最好、層次更多的酒款。絕大多數 Lambrusco 以槽式法釀造。"
     },
     {
       "question": "Aceto Balsamico Tradizionale di Modena 或 di Reggio Emilia 依法最少需要陳年多久？",
       "options": [
-        "3 年",
-        "5 年",
+        "50 年",
         "12 年",
-        "50 年"
+        "3 年",
+        "5 年"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Tradizionale 依法至少陳年 12 年，在越來越小、不同木材的木桶中以類似 Solera 的方式管理；正宗產品有 DOP 標誌。"
     }
   ],
@@ -163,34 +163,34 @@
           "type": "single",
           "question": "優質 Lambrusco 的主流現代風格是？",
           "options": [
-            "甜型（Dolce）",
-            "不甜（Secco）",
+            "橘酒",
             "加烈酒",
-            "橘酒"
+            "甜型（Dolce）",
+            "不甜（Secco）"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "經典 Lambrusco 是不甜（有時微甜）的；1970-80 年代專為出口市場打造的甜型、平淡版本，與義大利人自己喝的完全不同。"
         },
         {
           "type": "single",
           "question": "Lambrusco di Sorbara、Grasparossa、Salamino 三款風格排序，由最輕盈到最飽滿是？",
           "options": [
+            "三者風格相同",
             "Grasparossa → Salamino → Sorbara",
             "Sorbara → Salamino → Grasparossa",
-            "Salamino → Sorbara → Grasparossa",
-            "三者風格相同"
+            "Salamino → Sorbara → Grasparossa"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Sorbara 是顏色、酒體、酒精與結構最輕的經典版本；Salamino 常被形容為最平衡、居中；Grasparossa 最飽滿、最濃縮、單寧最明顯。"
         },
         {
           "type": "single",
           "question": "Lambrusco 的「metodo ancestrale」又被稱為什麼？",
           "options": [
-            "Charmat 法",
-            "rifermentazione naturale in bottiglia（瓶中自然再發酵）",
             "Solera 系統",
-            "Appassimento"
+            "rifermentazione naturale in bottiglia（瓶中自然再發酵）",
+            "Appassimento",
+            "Charmat 法"
           ],
           "correct": 1,
           "explanation": "古法（metodo ancestrale）也常被稱為 rifermentazione naturale in bottiglia；它與傳統法一樣只佔一小部分，通常留給品質最好、層次更多的酒款。絕大多數 Lambrusco 以槽式法釀造。"
@@ -224,11 +224,11 @@
           "question": "Lambrusco di Sorbara DOC 的品種規定是？",
           "options": [
             "100% Lambrusco di Sorbara",
-            "至少 60% Sorbara，最多 40% Salamino",
             "至少 85% Grasparossa",
-            "Sorbara 與 Ancellotta 各半"
+            "Sorbara 與 Ancellotta 各半",
+            "至少 60% Sorbara，最多 40% Salamino"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Lambrusco di Sorbara 需要另一個 Lambrusco 品種授粉，通常混植 Salamino；因此 DOC 規定至少 60% Sorbara、最多 40% Salamino。"
         },
         {
@@ -236,11 +236,11 @@
           "question": "Romagna Cagnina 是什麼酒？",
           "options": [
             "乾型白酒",
-            "以 Terrano 釀造的甜型紅酒，採收後 10 月上市",
             "傳統法氣泡酒",
+            "以 Terrano 釀造的甜型紅酒，採收後 10 月上市",
             "Albana 的風乾甜酒"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Cagnina 是以 Terrano 釀造的甜型紅酒，採收後 10 月上市、趁新鮮飲用，當地人常配烤栗子。"
         },
         {
@@ -259,24 +259,24 @@
           "type": "single",
           "question": "Grechetto（Pignoletto）經 DNA 鑑定與哪個品種相同？",
           "options": [
-            "A. Trebbiano Romagnolo",
-            "B. Grechetto di Todi",
-            "C. Albana",
-            "D. Ortrugo"
+            "A. Ortrugo",
+            "B. Albana",
+            "C. Grechetto di Todi",
+            "D. Trebbiano Romagnolo"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Bologna 丘陵的 Grechetto（Pignoletto）與 Umbria 的傳統品種 Grechetto di Todi 相同；2014 年起品種名改為 Grechetto，Pignoletto 則用來指稱歷史產區。"
         },
         {
           "type": "single",
           "question": "Gutturnio DOC 以哪兩個品種混調？",
           "options": [
-            "A. Sangiovese 與 Merlot",
-            "B. Barbera 與 Bonarda（Croatina）",
+            "A. Malvasia 與 Ortrugo",
+            "B. Sangiovese 與 Merlot",
             "C. Lambrusco 與 Ancellotta",
-            "D. Malvasia 與 Ortrugo"
+            "D. Barbera 與 Bonarda（Croatina）"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Gutturnio 是 Barbera 與 Bonarda（Croatina）的混調，2010 年從 Colli Piacentini 獨立為 DOC；名稱來自 1878 年在 Piacenza 附近出土的古羅馬酒壺 gutturnium。"
         }
       ]

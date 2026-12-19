@@ -5,21 +5,21 @@
     {
       "question": "Vernaccia di San Gimignano 在義大利葡萄酒法規史上有什麼歷史地位？",
       "options": [
-        "第一個獲得 DOCG 認證的白葡萄酒（1993）",
-        "第一個獲得 DOC 認證的義大利葡萄酒（1966），後升格 DOCG",
         "第一個在國際拍賣會出現的義大利白酒",
-        "第一個進入美國市場的義大利葡萄酒"
+        "第一個進入美國市場的義大利葡萄酒",
+        "第一個獲得 DOC 認證的義大利葡萄酒（1966），後升格 DOCG",
+        "第一個獲得 DOCG 認證的白葡萄酒（1993）"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Vernaccia di San Gimignano 於 1966 年成為義大利第一個獲得 DOC 認證的葡萄酒，1993 年升格 DOCG，是義大利法規史上具有里程碑意義的產區。"
     },
     {
       "question": "Ciliegiolo 最主要的種植區域是哪裡？",
       "options": [
-        "Piemonte 北部丘陵",
-        "Toscana 馬雷瑪海岸（Maremma）和 Umbria",
         "Campania 南部火山丘陵",
-        "Friuli 東北邊境"
+        "Toscana 馬雷瑪海岸（Maremma）和 Umbria",
+        "Friuli 東北邊境",
+        "Piemonte 北部丘陵"
       ],
       "answer": 1,
       "explanation": "Ciliegiolo（義大利語「小櫻桃」）主要種植於 Toscana 南部馬雷瑪海岸（Maremma Toscana DOC）和 Umbria，以其鮮明的野生櫻桃和玫瑰花香著稱，傳統上作為 Chianti 的小比例混調。"
@@ -27,23 +27,23 @@
     {
       "question": "Cesanese del Piglio 是哪個城市的傳統特產？",
       "options": [
-        "佛羅倫斯（Firenze）",
         "羅馬（Roma）",
+        "佛羅倫斯（Firenze）",
         "波隆納（Bologna）",
         "那不勒斯（Napoli）"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Cesanese del Piglio DOCG 是羅馬東南 Frosinone 省的傳統紅酒，據傳深受教廷與羅馬貴族喜愛，也是羅馬傳統餐館（trattoria）最常見的地方紅酒，是拉齊奧最重要的紅品種。"
     },
     {
       "question": "Vernaccia di San Gimignano 和 Verdicchio 的最大風格差異是？",
       "options": [
         "Vernaccia 酒體更重、Verdicchio 更清爽",
-        "Vernaccia 以微苦結尾和礦物感著稱、Verdicchio 以高酸度和杏仁風味著稱",
         "Vernaccia 是紅品種、Verdicchio 是白品種",
-        "兩者風格幾乎相同"
+        "兩者風格幾乎相同",
+        "Vernaccia 以微苦結尾和礦物感著稱、Verdicchio 以高酸度和杏仁風味著稱"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Vernaccia di San Gimignano 最標誌性特徵是收尾的微苦（杏仁苦）和礦物感；Verdicchio di Matelica 則以清脆高酸度、新鮮青蘋果和特有的苦杏仁核尾韻著稱——兩個皆有苦杏仁元素，但表現方式不同。"
     },
     {
@@ -60,23 +60,23 @@
     {
       "question": "自然酒運動（Natural Wine Movement）對 Ciliegiolo 有什麼影響？",
       "options": [
-        "自然酒運動使 Ciliegiolo 被禁止商業生產",
         "自然酒生產者看到 Ciliegiolo 的個性潛力，以低干預方式讓品種特性完全展現，助推了它的復興",
         "自然酒運動讓 Ciliegiolo 轉為氣泡酒生產",
-        "自然酒運動對 Ciliegiolo 幾乎沒有影響"
+        "自然酒運動對 Ciliegiolo 幾乎沒有影響",
+        "自然酒運動使 Ciliegiolo 被禁止商業生產"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "自然酒運動提倡低干預、無添加硫，讓葡萄的個性完全展現——Ciliegiolo 的鮮豔野生漿果和玫瑰香氣在低干預釀造下表現特別突出，推動了它從「配角品種」升格為「主角品種」的身份轉變。"
     },
     {
       "question": "中義稀有品種中，哪個品種在義大利法規史上具有「第一」的地位且風格以微苦結尾著稱？",
       "options": [
-        "Ciliegiolo",
         "Cesanese",
         "Vernaccia di San Gimignano",
-        "Colorino"
+        "Colorino",
+        "Ciliegiolo"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Vernaccia di San Gimignano 是義大利 DOC 法規史上第一個獲認的酒款（1966），並以收尾的微苦杏仁感和礦物感著稱，是 Toscana 最重要的白品種之一。"
     }
   ],
@@ -151,12 +151,12 @@
           "type": "single",
           "question": "Vernaccia di San Gimignano 最標誌性的風味特徵是？",
           "options": [
+            "濃郁的橡木香草風味",
             "甜美的熱帶果香",
             "收尾的微苦（杏仁皮苦）和礦物感",
-            "濃郁的橡木香草風味",
             "強烈的醋栗和青草香"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Vernaccia di San Gimignano 最辨識的風味指紋是收尾的微苦（杏仁皮苦）和礦物感餘韻，這源自 San Gimignano 砂岩土壤的特殊礦物特性。"
         },
         {
@@ -164,32 +164,32 @@
           "question": "Ciliegiolo 名稱的意思和核心香氣是？",
           "options": [
             "「小花朵」，以白花香著稱",
+            "「小葡萄」，以甜美果香著稱",
             "「小橄欖」，以油脂感著稱",
-            "「小櫻桃」，以野生酸櫻桃和玫瑰花香著稱",
-            "「小葡萄」，以甜美果香著稱"
+            "「小櫻桃」，以野生酸櫻桃和玫瑰花香著稱"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "Ciliegiolo 在義大利語中意為「小櫻桃」，核心香氣是鮮豔的野生酸櫻桃和草莓，配合玫瑰花瓣香氣，是義大利最芳香的紅品種之一。"
         },
         {
           "type": "single",
           "question": "Cesanese del Piglio DOCG 的歷史文化地位是？",
           "options": [
-            "托斯卡納最古老的葡萄酒，佛羅倫斯共和國的代表",
             "據傳深受教廷喜愛，拉齊奧唯一的紅酒 DOCG",
+            "托斯卡納最古老的葡萄酒，佛羅倫斯共和國的代表",
             "北義最具代表性的紅品種",
             "威尼斯貿易時代的出口主力紅酒"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Cesanese del Piglio DOCG（2008）是拉齊奧唯一的紅酒 DOCG，據傳歷史上深受教廷與羅馬貴族喜愛，至今仍是羅馬 Trattoria 的靈魂紅酒。"
         },
         {
           "type": "single",
           "question": "Colorino 在 Chianti 混調中的主要功能是？",
           "options": [
-            "提供清爽酸度",
-            "賦予深色澤和豐富花青素",
             "降低酒精度",
+            "賦予深色澤和豐富花青素",
+            "提供清爽酸度",
             "增加甜感和柔順度"
           ],
           "correct": 1,
@@ -199,12 +199,12 @@
           "type": "single",
           "question": "自然酒運動為何有助於推動 Ciliegiolo 的地位提升？",
           "options": [
-            "自然酒運動規定必須使用本土品種",
             "低干預釀造讓 Ciliegiolo 的野生漿果個性完全展現，從配角升格主角",
             "自然酒運動讓 Ciliegiolo 獲得 DOCG 認證",
-            "自然酒運動使 Ciliegiolo 的價格大幅上漲"
+            "自然酒運動使 Ciliegiolo 的價格大幅上漲",
+            "自然酒運動規定必須使用本土品種"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "自然酒提倡低干預，讓葡萄個性主導風格——Ciliegiolo 的鮮豔野生漿果和玫瑰香在低干預下特別突出，推動了它從 Chianti 配角升格為單飲主角的身份轉變。"
         },
         {
@@ -213,10 +213,10 @@
           "options": [
             "Greco di Tufo",
             "Fiano di Avellino",
-            "Verdicchio di Matelica",
-            "Trebbiano Toscano"
+            "Trebbiano Toscano",
+            "Verdicchio di Matelica"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "Verdicchio di Matelica 來自 Marche 山區，以清脆高酸度、新鮮青蘋果和苦杏仁核收尾著稱，是中義最重要的白品種之一，與 Vernaccia 的微苦收尾遙相呼應但風格更緊緻。"
         }
       ]

@@ -6,20 +6,20 @@
       "question": "Sicily 西西里島上最著名的火山是？",
       "options": [
         "Vesuvius",
-        "Etna",
         "Stromboli",
+        "Etna",
         "Vulcano"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Etna 火山是歐洲最活躍的火山，其火山土壤賦予 Etna DOC 葡萄酒獨特的礦物風味。"
     },
     {
       "question": "西西里的代表性紅葡萄品種是？",
       "options": [
+        "Barbera",
         "Sangiovese",
-        "Nebbiolo",
         "Nero d'Avola",
-        "Barbera"
+        "Nebbiolo"
       ],
       "answer": 2,
       "explanation": "Nero d'Avola 是西西里最重要的紅葡萄品種，被稱為「西西里之王」。"
@@ -27,23 +27,23 @@
     {
       "question": "Etna DOC 的主要紅葡萄品種是？",
       "options": [
-        "Nero d'Avola",
         "Nerello Mascalese",
-        "Frappato",
-        "Aglianico"
+        "Nero d'Avola",
+        "Aglianico",
+        "Frappato"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Nerello Mascalese 是 Etna DOC的主要紅葡萄品種，風格優雅，常被比作義大利的黑皮諾。"
     },
     {
       "question": "西西里唯一的 DOCG 產區是？",
       "options": [
+        "Faro DOCG",
         "Etna DOCG",
         "Marsala DOCG",
-        "Cerasuolo di Vittoria DOCG",
-        "Faro DOCG"
+        "Cerasuolo di Vittoria DOCG"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Cerasuolo di Vittoria DOCG 是西西里島唯一的 DOCG 產區，使用 Nero d'Avola 和 Frappato 混釀。"
     }
   ],
@@ -179,12 +179,12 @@
           "type": "single",
           "question": "Etna 產區被稱為「義大利的布根地」的主要原因是？",
           "options": [
-            "A. 也種植 Pinot Noir",
-            "B. 強調不同山坡地塊（Contrada）差異，細膩優雅風土",
+            "A. 強調不同山坡地塊（Contrada）差異，細膩優雅風土",
+            "B. 也種植 Pinot Noir",
             "C. 氣候和布根地相同",
             "D. 酒價和布根地相當"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Etna 因獨特火山土壤、高海拔（300-1,200m）和強調 Contrada（地塊）差異的哲學，用 Nerello Mascalese 釀出細膩優雅的紅酒，因此得到「義大利布根地」美名。"
         },
         {
@@ -192,11 +192,11 @@
           "question": "Nero d'Avola 葡萄酒的風格特徵是？",
           "options": [
             "A. 清淡低酒精，果香輕盈",
-            "B. 高單寧高酸，類似 Barolo",
-            "C. 濃郁豐沛，帶成熟黑果和巧克力",
-            "D. 甜美低酸，適合年輕即飲"
+            "B. 甜美低酸，適合年輕即飲",
+            "C. 高單寧高酸，類似 Barolo",
+            "D. 濃郁豐沛，帶成熟黑果和巧克力"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "Nero d'Avola 在西西里炎熱氣候下充分成熟，釀出顏色深、口感豐沛的紅酒，帶有成熟黑莓、黑棗、巧克力和肉桂等香料味，是西西里最代表性的品種。"
         },
         {
@@ -219,12 +219,12 @@
           "type": "single",
           "question": "Marsala 是什麼類型的酒？",
           "options": [
-            "A. 干型紅酒",
+            "A. 加烈酒（Fortified Wine）",
             "B. 自然甜白酒",
-            "C. 加烈酒（Fortified Wine）",
-            "D. 微氣泡酒"
+            "C. 微氣泡酒",
+            "D. 干型紅酒"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "Marsala 是西西里著名的加烈酒，加入葡萄烈酒或酒精加烈（Fine 最低 17.5%、Superiore 與 Vergine 最低 18%）。1770 年代英國商人 John Woodhouse 改良當地的 vino perpetuo 並加烈外銷英國，使其聞名。"
         },
         {
@@ -248,47 +248,47 @@
           "question": "Grillo 是哪兩個品種的自然雜交？",
           "options": [
             "A. Carricante × Catarratto Bianco",
-            "B. Zibibbo × Carricante",
-            "C. Catarratto Bianco × Zibibbo",
+            "B. Catarratto Bianco × Zibibbo",
+            "C. Zibibbo × Carricante",
             "D. Catarratto Bianco × Grecanico Dorato"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "IWS：Grillo 是 Catarratto Bianco 與 Zibibbo（Muscat of Alexandria）的自然雜交，用於 Marsala 與現代清新的干白。"
         },
         {
           "type": "single",
           "question": "以下哪一個「不是」可用來釀造 Marsala 的葡萄？",
           "options": [
-            "A. Catarratto",
-            "B. Grillo",
-            "C. Ansonica",
-            "D. Carricante"
+            "A. Grillo",
+            "B. Ansonica",
+            "C. Carricante",
+            "D. Catarratto"
           ],
-          "correct": 3,
+          "correct": 2,
           "explanation": "經典 Marsala 使用 Grillo、Catarratto、Inzolia（Ansonica）與 Damaschino；Carricante 是 Etna Bianco 的主要品種。"
         },
         {
           "type": "single",
           "question": "Etna 酒標上的「Contrada」指的是什麼？",
           "options": [
-            "A. 傳統整枝系統",
-            "B. 小型地理分區",
+            "A. 一種 Marsala 風格",
+            "B. 傳統整枝系統",
             "C. 一種散裝酒類別",
-            "D. 一種 Marsala 風格"
+            "D. 小型地理分區"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Contrada 是類似小村落或街區的小型地理分區。2011 年 Etna DOC 正式採用 133 個歷史 contrada 作為可標示於酒標的 MGA。"
         },
         {
           "type": "single",
           "question": "Sicily 歷史上傳統使用的整枝系統是？",
           "options": [
-            "A. Pergola",
-            "B. Alberello",
-            "C. Cordone Speronato",
-            "D. Alberata"
+            "A. Alberello",
+            "B. Cordone Speronato",
+            "C. Alberata",
+            "D. Pergola"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Alberello（灌木式）適合炎熱乾燥的環境，產量低、糖分與萃取物高；但1980-90年代歐盟現代化計畫拔除大量 alberello，如今 Guyot 與 cordone speronato 佔 80%，alberello 不到 10%。"
         },
         {
@@ -296,11 +296,11 @@
           "question": "酒標上的「liquoroso」代表什麼？",
           "options": [
             "A. 一種義大利利口酒",
-            "B. 加烈葡萄酒",
-            "C. 以濃縮葡萄汁釀造的酒",
-            "D. 熟葡萄汁"
+            "B. 以濃縮葡萄汁釀造的酒",
+            "C. 熟葡萄汁",
+            "D. 加烈葡萄酒"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Liquoroso 指加烈（fortified）葡萄酒，例如 Moscato di Pantelleria Liquoroso、Passito Liquoroso。熟葡萄汁是 mosto cotto，濃縮葡萄汁是 mosto concentrato。"
         }
       ]

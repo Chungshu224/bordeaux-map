@@ -5,20 +5,20 @@
     {
       "question": "義大利配餐文化的金科玉律是？",
       "options": [
-        "價格越貴越好",
-        "當地菜配當地酒",
         "紅酒配紅肉，白酒配白肉",
-        "葡萄酒只在晚餐喝"
+        "葡萄酒只在晚餐喝",
+        "當地菜配當地酒",
+        "價格越貴越好"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "義大利人深信「當地菜配當地酒」，因為千年飲食文化已經找到了最佳的組合。"
     },
     {
       "question": "番茄義大利麵應該搭配什麼樣的酒？",
       "options": [
-        "低酸度白酒",
-        "高酸度紅酒",
         "甜酒",
+        "高酸度紅酒",
+        "低酸度白酒",
         "低酸度紅酒"
       ],
       "answer": 1,
@@ -27,23 +27,23 @@
     {
       "question": "配餐的甜度法則是？",
       "options": [
-        "食物甜度 > 酒的甜度",
         "酒的甜度 ≥ 食物甜度",
+        "甜食不能配酒",
         "甜度無關緊要",
-        "甜食不能配酒"
+        "食物甜度 > 酒的甜度"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "酒的甜度必須大於或等於食物的甜度，否則酒會顯得酸澀難喝。"
     },
     {
       "question": "為什麼高油脂料理適合搭配高酸度或高單寧的酒？",
       "options": [
-        "可以增加油膩感",
-        "可以切割油膩感",
         "可以增加甜度",
-        "只是習慣而已"
+        "只是習慣而已",
+        "可以增加油膩感",
+        "可以切割油膩感"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "高酸度和高單寧能夠切割油脂，清爽口腔，使整體用餐體驗更加平衡。"
     }
   ],
@@ -108,8 +108,8 @@
           "options": [
             "A. 貴的酒搭配貴的食材",
             "B. 當地的酒與當地的食物歷經百年共同演化，是最佳搭配",
-            "C. 氣候相同的地區食物和酒最配",
-            "D. 白酒永遠比紅酒更適合食物"
+            "C. 白酒永遠比紅酒更適合食物",
+            "D. 氣候相同的地區食物和酒最配"
           ],
           "correct": 1,
           "explanation": "這句話強調地域性配對：當地葡萄酒和當地料理在數百年間共同發展，天然契合。Chianti 配番茄醬義大利麵、Soave 配威尼托海鮮，都是典型例子。"
@@ -118,15 +118,15 @@
           "type": "multiple",
           "question": "以下哪些是正確的義式配餐原則？（多選）",
           "options": [
-            "A. 番茄醬義大利麵適合搭配高酸紅酒如 Sangiovese",
+            "A. 所有義大利菜都應配白酒",
             "B. Carbonara（蛋黃豬頰肉麵）適合搭配白酒",
             "C. 重型藍紋起司如 Gorgonzola 配甜酒",
-            "D. 所有義大利菜都應配白酒"
+            "D. 番茄醬義大利麵適合搭配高酸紅酒如 Sangiovese"
           ],
           "correct": [
-            0,
             1,
-            2
+            2,
+            3
           ],
           "explanation": "高酸 Sangiovese 能對抗番茄醬的酸度；Carbonara 的蛋黃與豬頰肉油脂適合爽口白酒；Gorgonzola 的鹹味需要甜酒平衡（如 Moscato d'Asti）。並非所有義大利菜都配白酒，紅肉料理配紅酒更佳。"
         },
@@ -134,12 +134,12 @@
           "type": "single",
           "question": "搭配 Pizza Margherita（番茄莫扎瑞拉）最經典的選擇是？",
           "options": [
-            "A. Barolo",
-            "B. Chianti",
-            "C. Prosecco",
-            "D. Brunello di Montalcino"
+            "A. Prosecco",
+            "B. Brunello di Montalcino",
+            "C. Barolo",
+            "D. Chianti"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Pizza Margherita 的番茄醬帶有酸度，Chianti 的 Sangiovese 高酸度正好呼應番茄的酸，再加上 Chianti 果香平衡莫扎瑞拉的奶味，是義大利最經典的配對。"
         },
         {
@@ -148,8 +148,8 @@
           "options": [
             "A. 干型 Chianti 紅酒",
             "B. Moscato d'Asti（甜白酒）",
-            "C. 高單寧 Barolo",
-            "D. Brut Prosecco"
+            "C. Brut Prosecco",
+            "D. 高單寧 Barolo"
           ],
           "correct": 1,
           "explanation": "藍紋起司的濃郁鹹味和複雜風味需要甜酒的甜度來平衡，Moscato d'Asti 的清甜和果香與 Gorgonzola 的鹹香形成絕妙的對比搭配，是義大利的經典組合。"
@@ -158,14 +158,14 @@
           "type": "multiple",
           "question": "以下義大利麵與葡萄酒的搭配，哪些是正確的？（多選）",
           "options": [
-            "A. Puttanesca（橄欖番茄鯷魚麵）配 Nero d'Avola",
+            "A. Carbonara（蛋黃豬頰肉麵）配 Barolo 重型紅酒",
             "B. Cacio e Pepe（起司黑胡椒麵）配 Pecorino 白酒或 Trebbiano",
-            "C. Carbonara（蛋黃豬頰肉麵）配 Barolo 重型紅酒",
-            "D. 海鮮義大利麵配 Soave 或 Vermentino"
+            "C. 海鮮義大利麵配 Soave 或 Vermentino",
+            "D. Puttanesca（橄欖番茄鯷魚麵）配 Nero d'Avola"
           ],
           "correct": [
-            0,
             1,
+            2,
             3
           ],
           "explanation": "Puttanesca 的地中海濃郁風味配南部 Nero d'Avola；Cacio e Pepe 的中性風味配 Pecorino 或 Trebbiano 白酒；海鮮麵配清爽白酒最搭。Carbonara 適合配白酒或輕紅，Barolo 過於強勁會壓過醬汁的風味。"

@@ -5,31 +5,31 @@
     {
       "question": "義大利哪款葡萄酒在國際拍賣市場最具投資價值？",
       "options": [
-        "Prosecco DOC",
         "Barolo Riserva 頂級名莊",
         "Pinot Grigio",
-        "Chianti 普通款"
+        "Chianti 普通款",
+        "Prosecco DOC"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "頂尖酒莊（如 Giacomo Conterno、Bruno Giacosa）的 Barolo Riserva 在國際拍賣場表現最佳，陳年潛力長、產量稀少，是拍賣市場最受追捧的義大利酒款之一。"
     },
     {
       "question": "傳統派 Barolo 使用的橡木桶類型是？",
       "options": [
-        "法式小橡木桶（Barriques 225L）",
+        "不使用橡木桶",
         "美式橡木桶",
-        "大型斯拉沃尼亞橡木桶（Botti）",
-        "不使用橡木桶"
+        "法式小橡木桶（Barriques 225L）",
+        "大型斯拉沃尼亞橡木桶（Botti）"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "傳統派（Tradizionalisti）使用大型斯拉沃尼亞橡木桶（Botti），讓酒緩慢演化，需要長時間陳年，是老酒收藏家的首選。"
     },
     {
       "question": "Brunello di Montalcino 的創始酒莊是？",
       "options": [
-        "Gaja",
-        "Biondi-Santi",
         "Giacomo Conterno",
+        "Biondi-Santi",
+        "Gaja",
         "Dal Forno Romano"
       ],
       "answer": 1,
@@ -38,34 +38,34 @@
     {
       "question": "入門收藏者最適合從哪種酒開始投資？",
       "options": [
-        "直接買最老年份 Barolo",
         "Chianti Classico Gran Selezione 知名酒莊",
-        "只買超市特價酒",
-        "只買 Prosecco 氣泡酒"
+        "只買 Prosecco 氣泡酒",
+        "直接買最老年份 Barolo",
+        "只買超市特價酒"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "入門收藏建議從 Chianti Classico Gran Selezione 知名酒莊開始：價格相對合理、品質穩定、具一定陳年潛力，可逐步建立鑑賞能力再升級到 Barolo/Brunello。"
     },
     {
       "question": "Giacomo Conterno Monfortino 的主要特色是？",
       "options": [
-        "只用法國小橡木桶短期陳年",
         "只在優異年份生產，長時間在大型橡木桶陳年的 Barolo Riserva",
         "以 Barbera 釀造",
+        "只用法國小橡木桶短期陳年",
         "每年固定生產相同數量"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Monfortino 是 Giacomo Conterno 的旗艦 Barolo Riserva，只在表現優異的年份生產，傳統長時間浸皮並在大型 botti 中陳年多年，被視為傳統派 Barolo 的代表。"
     },
     {
       "question": "Super Tuscans（超級托斯卡納）最早誕生的時代背景是？",
       "options": [
-        "1950 年代，義大利開始仿效法國種植國際品種",
-        "1970 年代，釀酒師不滿 DOC 規定的過時限制，自行突破創新",
+        "2000 年代，有機農法運動推動品種多樣化",
         "1990 年代，全球化帶動義大利葡萄酒國際化",
-        "2000 年代，有機農法運動推動品種多樣化"
+        "1950 年代，義大利開始仿效法國種植國際品種",
+        "1970 年代，釀酒師不滿 DOC 規定的過時限制，自行突破創新"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "超級托斯卡納誕生於 1970 年代。Antinori 的 Tignanello（1971 年首釀）不用白葡萄並加入 Cabernet Sauvignon，不符合當時的 Chianti DOC 規定，只能以 vino da tavola 上市；Sassicaia（Tenuta San Guido，1968 年首次上市）也在同期崛起。正是不滿傳統規定的釀酒師主動降格，才催生了這個改變義大利酒歷史的品類。"
     },
     {
@@ -73,8 +73,8 @@
       "options": [
         "代表酒款是義大利本土生產，非進口品",
         "記錄酒款自酒莊出廠到現在的完整儲存歷史，是拍賣行評估真偽與品質的核心依據",
-        "標示葡萄園的歷史文件，越古老越有價值",
-        "指酒款在義大利本地的銷售許可證"
+        "指酒款在義大利本地的銷售許可證",
+        "標示葡萄園的歷史文件，越古老越有價值"
       ],
       "answer": 1,
       "explanation": "Provenance（出處）指酒款的完整流通歷史：從酒莊出廠、中間經手商、儲存條件記錄，到現在持有者。缺乏清晰 Provenance 的酒款，即使是真品，拍賣行也可能拒絕接受或大幅降低估價，是防範仿冒和品質問題的核心機制。"
@@ -146,11 +146,11 @@
           "question": "義大利哪款葡萄酒在國際拍賣市場最具投資價值？",
           "options": [
             "Prosecco DOC",
-            "Barolo Riserva 頂級名莊",
             "Pinot Grigio",
+            "Barolo Riserva 頂級名莊",
             "Chianti 普通款"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "頂尖酒莊（如 Giacomo Conterno、Bruno Giacosa）的 Barolo Riserva 在國際拍賣場表現最佳，陳年潛力長、產量稀少，是拍賣市場最受追捧的義大利酒款之一。"
         },
         {
@@ -169,36 +169,36 @@
           "type": "single",
           "question": "Brunello di Montalcino 的創始酒莊是？",
           "options": [
+            "Giacomo Conterno",
             "Gaja",
             "Biondi-Santi",
-            "Giacomo Conterno",
             "Dal Forno Romano"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Biondi-Santi 是 Brunello di Montalcino 的創始者，19 世紀末由 Ferruccio Biondi-Santi 確立以 Sangiovese 釀造可長期陳年紅酒的傳統。"
         },
         {
           "type": "single",
           "question": "Masseto 被稱為「義大利的 Pétrus」，使用什麼品種釀造？",
           "options": [
-            "100% Sangiovese",
             "100% Nebbiolo",
-            "100% Merlot",
-            "Cabernet Sauvignon + Merlot"
+            "Cabernet Sauvignon + Merlot",
+            "100% Sangiovese",
+            "100% Merlot"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "Masseto 使用 100% Merlot 釀造，在 Bolgheri 黏土地塊上展現出媲美波爾多右岸（Pomerol/Pétrus）的風格，是義大利最昂貴的單一品種紅酒之一。"
         },
         {
           "type": "single",
           "question": "評估義大利頂級酒收藏時，DOCG 防偽貼紙（Fascetta）的作用是？",
           "options": [
-            "標示酒款的最佳飲用年份",
             "政府核發唯一序號，是驗證 DOCG 真偽最可靠的外部標誌",
+            "標示出口關稅已繳清",
             "標示有機農法認證",
-            "標示出口關稅已繳清"
+            "標示酒款的最佳飲用年份"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Fascetta 是每瓶 DOCG 必須貼上的官方防偽封條，印有唯一序號，通常橫跨瓶口，是辨識 DOCG 真偽最可靠的外部工具，也是拍賣行評估出處的重要依據。"
         },
         {
@@ -206,11 +206,11 @@
           "question": "Dal Forno Romano Amarone 的稀缺性主要來自？",
           "options": [
             "政府限制其出口數量",
-            "產量少、酒莊嚴格控制分配，市面流通極少",
             "葡萄樹樹齡超過 200 年，產量自然極低",
-            "只在奇數年份生產"
+            "只在奇數年份生產",
+            "產量少、酒莊嚴格控制分配，市面流通極少"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Dal Forno Romano 產量少，酒莊嚴格控制分配，市面與二手流通量都很少，因此在拍賣市場備受追捧。"
         }
       ]

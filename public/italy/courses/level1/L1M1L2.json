@@ -16,32 +16,32 @@
     {
       "question": "目前義大利有多少個 DOCG 產區？",
       "options": [
+        "約 120 個",
+        "約 77 個",
         "約 50 個",
-        "約 74 個",
-        "約 100 個",
-        "約 120 個"
+        "約 100 個"
       ],
       "answer": 1,
-      "explanation": "截至目前，義大利共有 74 個 DOCG 產區，是最高等級的葡萄酒分級。"
+      "explanation": "義大利目前約有 77 個 DOCG 產區（約數，每年略有增減），是最高等級的葡萄酒分級。"
     },
     {
       "question": "以下哪個不是 DOCG 的要求？",
       "options": [
-        "必須先成為 DOC 至少 7 年",
         "瓶頸貼有官方編號封條",
         "必須使用國際品種",
-        "必須通過化學分析與感官評鑑"
+        "必須通過化學分析與感官評鑑",
+        "必須先成為 DOC 至少 7 年"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "DOCG 通常強調本土品種，並非必須使用國際品種。"
     },
     {
       "question": "IGT 相當於法國的哪個等級？",
       "options": [
-        "AOC",
-        "IGP",
         "Vin de France",
-        "Grand Cru"
+        "IGP",
+        "Grand Cru",
+        "AOC"
       ],
       "answer": 1,
       "explanation": "IGT（Indicazione Geografica Tipica）相當於法國的 IGP（Indication Géographique Protégée）。"
@@ -61,7 +61,7 @@
     {
       "type": "content",
       "title": "📊 分級制度比較表",
-      "content": "<div class=\"grade-comparison-table\"><table><thead><tr><th>比較項目</th><th class=\"grade-docg\">DOCG</th><th class=\"grade-doc\">DOC</th><th class=\"grade-igt\">IGT</th><th class=\"grade-vdt\">VdT</th></tr></thead><tbody><tr><td class=\"item-label\">🏅 等級定位</td><td>最高等級<br>保證品質</td><td>優質法定產區</td><td>地區餐酒</td><td>日常餐酒</td></tr><tr><td class=\"item-label\">📍 產區數量</td><td><strong>74 個</strong></td><td><strong>334 個</strong></td><td><strong>118 個</strong></td><td>無限制</td></tr><tr><td class=\"item-label\">🔒 產區規範</td><td>極嚴格劃定</td><td>嚴格劃定</td><td>廣泛地區</td><td>無規範</td></tr><tr><td class=\"item-label\">🍇 葡萄品種</td><td>限定本土品種<br>與比例</td><td>限定品種<br>與比例</td><td>彈性大<br>可用國際品種</td><td>無限制</td></tr><tr><td class=\"item-label\">📉 產量限制</td><td>最嚴格<br>(例: 56 hl/ha)</td><td>嚴格控管</td><td>較寬鬆</td><td>無限制</td></tr><tr><td class=\"item-label\">⏱️ 陳年要求</td><td>嚴格規定<br>(通常數年)</td><td>有規定</td><td>無強制要求</td><td>無要求</td></tr><tr><td class=\"item-label\">✅ 品質檢測</td><td>化學分析 +<br>感官評鑑</td><td>需檢測</td><td>基本檢測</td><td>無檢測</td></tr><tr><td class=\"item-label\">🏷️ 特殊標誌</td><td>瓶頸編號封條</td><td>無</td><td>無</td><td>無</td></tr><tr><td class=\"item-label\">⏳ 晉升條件</td><td>須先為 DOC<br>至少 7 年</td><td>須先為 IGT<br>或有傳統</td><td>-</td><td>-</td></tr><tr><td class=\"item-label\">📈 市場定位</td><td>高端精品</td><td>中高端</td><td>中端到高端<br>(超托等)</td><td>入門級</td></tr><tr><td class=\"item-label\">🌟 代表酒款</td><td>Barolo<br>Brunello<br>Amarone</td><td>Chianti<br>Soave<br>Barbera d'Asti</td><td>超級托斯卡納<br>Toscana IGT</td><td>日常餐酒</td></tr></tbody></table></div>"
+      "content": "<div class=\"grade-comparison-table\"><table><thead><tr><th>比較項目</th><th class=\"grade-docg\">DOCG</th><th class=\"grade-doc\">DOC</th><th class=\"grade-igt\">IGT</th><th class=\"grade-vdt\">VdT</th></tr></thead><tbody><tr><td class=\"item-label\">🏅 等級定位</td><td>最高等級<br>保證品質</td><td>優質法定產區</td><td>地區餐酒</td><td>日常餐酒</td></tr><tr><td class=\"item-label\">📍 產區數量</td><td><strong>約 77 個</strong></td><td><strong>約 330 個</strong></td><td><strong>約 118 個</strong></td><td>無限制</td></tr><tr><td class=\"item-label\">🔒 產區規範</td><td>極嚴格劃定</td><td>嚴格劃定</td><td>廣泛地區</td><td>無規範</td></tr><tr><td class=\"item-label\">🍇 葡萄品種</td><td>限定本土品種<br>與比例</td><td>限定品種<br>與比例</td><td>彈性大<br>可用國際品種</td><td>無限制</td></tr><tr><td class=\"item-label\">📉 產量限制</td><td>最嚴格<br>(例: 56 hl/ha)</td><td>嚴格控管</td><td>較寬鬆</td><td>無限制</td></tr><tr><td class=\"item-label\">⏱️ 陳年要求</td><td>嚴格規定<br>(通常數年)</td><td>有規定</td><td>無強制要求</td><td>無要求</td></tr><tr><td class=\"item-label\">✅ 品質檢測</td><td>化學分析 +<br>感官評鑑</td><td>需檢測</td><td>基本檢測</td><td>無檢測</td></tr><tr><td class=\"item-label\">🏷️ 特殊標誌</td><td>瓶頸編號封條</td><td>無</td><td>無</td><td>無</td></tr><tr><td class=\"item-label\">⏳ 晉升條件</td><td>須先為 DOC<br>至少 7 年</td><td>須先為 IGT<br>或有傳統</td><td>-</td><td>-</td></tr><tr><td class=\"item-label\">📈 市場定位</td><td>高端精品</td><td>中高端</td><td>中端到高端<br>(超托等)</td><td>入門級</td></tr><tr><td class=\"item-label\">🌟 代表酒款</td><td>Barolo<br>Brunello<br>Amarone</td><td>Chianti<br>Soave<br>Barbera d'Asti</td><td>超級托斯卡納<br>Toscana IGT</td><td>日常餐酒</td></tr></tbody></table></div>"
     },
     {
       "type": "list",
@@ -96,26 +96,26 @@
           "type": "single",
           "question": "DOCG 中的字母「G」代表什麼意思？",
           "options": [
-            "A. Geografica",
-            "B. Garantita（保証）",
-            "C. Grande",
-            "D. Genuina"
+            "A. Grande",
+            "B. Geografica",
+            "C. Genuina",
+            "D. Garantita（保証）"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "DOCG 中的 G 代表 Garantita（保証），表示除了法定產區之外，還有品質上的官方保證，是義大利最嚴格的葡萄酒等級。"
         },
         {
           "type": "multiple",
           "question": "超級托斯卡納（Super Tuscan）最初為 IGT 等級的原因包括哪些？（多選）",
           "options": [
-            "A. 使用了 Cabernet Sauvignon 等非法定品種",
-            "B. 釀酒師刻意降低等級賣便宜",
+            "A. 釀酒師刻意降低等級賣便宜",
+            "B. IGT 的市場認知度比 DOC 更高",
             "C. 當時法規不允許非傳統品種出現在 DOC 酒中",
-            "D. IGT 的市場認知度比 DOC 更高"
+            "D. 使用了 Cabernet Sauvignon 等非法定品種"
           ],
           "correct": [
-            0,
-            2
+            2,
+            3
           ],
           "explanation": "80 年代釀酒師想用 Cabernet Sauvignon 等品種釀酒，但 DOC 法規限制只能用傳統品種，所以只能標示為 IGT。後來 Sassicaia 品質卓越，自成一個 DOC。"
         },
@@ -123,41 +123,41 @@
           "type": "single",
           "question": "義大利目前大約有多少個 DOCG？",
           "options": [
-            "A. 約 30 個",
-            "B. 約 50 個",
-            "C. 超過 77 個",
-            "D. 超過 150 個"
+            "A. 超過 150 個",
+            "B. 約 30 個",
+            "C. 約 77 個",
+            "D. 約 50 個"
           ],
           "correct": 2,
-          "explanation": "義大利目前有超過 77 個 DOCG 產區，主要集中在 Piemonte（18 個）、Tuscany 和 Veneto 等核心地區，持續成長中。"
+          "explanation": "義大利目前約有 77 個 DOCG 產區（約數），主要集中在 Piemonte（18 個）、Tuscany 和 Veneto 等核心地區，持續成長中。"
         },
         {
           "type": "single",
           "question": "哪個等級讓釀酒師有最大的品種和釀造方式創作自由？",
           "options": [
-            "A. DOCG",
+            "A. Vino da Tavola",
             "B. DOC",
-            "C. IGT",
-            "D. Vino da Tavola"
+            "C. DOCG",
+            "D. IGT"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "IGT（Indicazione Geografica Tipica）是四個等級中限制最少的，允許使用各種品種和釀造工藝，許多創新頂級酒款如 Super Tuscan 選擇 IGT 標示。"
         },
         {
           "type": "multiple",
           "question": "義大利葡萄酒酒標上必須標示哪些法定資訊？（多選）",
           "options": [
-            "A. 酒莊/生產者名稱",
-            "B. 產區等級（DOCG/DOC/IGT）",
-            "C. 年份（Vintage）",
-            "D. 建議零售價格"
+            "A. 建議零售價格",
+            "B. 酒莊/生產者名稱",
+            "C. 產區等級（DOCG/DOC/IGT）",
+            "D. 酒精濃度（% vol.）"
           ],
           "correct": [
-            0,
             1,
-            2
+            2,
+            3
           ],
-          "explanation": "酒標上必須標示生產者、產區等級和年份，這些是識別一款義大利酒的基本資訊。售價不屬於酒標的法定標示項目，由市場決定。"
+          "explanation": "酒標上必須標示生產者（或裝瓶者）、產區等級與酒精濃度；年份是選擇性標示（無年份酒款很常見），售價也不屬於法定標示項目，由市場決定。"
         }
       ]
     },

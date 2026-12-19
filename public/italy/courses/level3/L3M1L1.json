@@ -6,33 +6,33 @@
       "question": "誰是 Timorasso 葡萄復興的先驅者？",
       "options": [
         "Angelo Gaja",
-        "Walter Massa",
         "Bruno Giacosa",
+        "Walter Massa",
         "Paolo Scavino"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Walter Massa 在 1987 年開始 Timorasso 的復興計畫，將這個幾近絕種的品種重新帶回市場，如今已成為義大利最受矚目的白葡萄之一。"
     },
     {
       "question": "Ruché 葡萄最獨特的風味特徵是什麼？",
       "options": [
+        "無花果和蜂蜜",
         "黑莓和巧克力",
-        "玫瑰精油和紫羅蘭",
         "青草和醋栗",
-        "無花果和蜂蜜"
+        "玫瑰精油和紫羅蘭"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Ruché 以其極濃郁的玫瑰精油和紫羅蘭香氣聞名，2010 年獲得 DOCG 認證，是義大利最芳香的紅葡萄品種之一。"
     },
     {
       "question": "Freisa 葡萄可以釀造成幾種不同的風格？",
       "options": [
-        "1 種",
         "2 種",
         "3 種",
+        "1 種",
         "4 種"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Freisa 可以釀造成三種風格：干型（Secco）、微甜（Amabile）和氣泡（Frizzante）。"
     },
     {
@@ -49,9 +49,9 @@
     {
       "question": "Erbaluce di Caluso DOCG 最珍稀的酒款 Caluso Passito 使用什麼釀造方法？",
       "options": [
-        "冰凍法（Cryo-extraction），萃取冷凍果汁",
-        "Appassimento 風乾法，葡萄晾乾至聖誕節前後才壓榨",
         "貴腐黴菌（Botrytis）自然感染",
+        "Appassimento 風乾法，葡萄晾乾至聖誕節前後才壓榨",
+        "冰凍法（Cryo-extraction），萃取冷凍果汁",
         "添加蒸餾酒提高酒精度"
       ],
       "answer": 1,
@@ -60,23 +60,23 @@
     {
       "question": "Pelaverga Piccolo 是什麼類型的稀有品種？它的獨特之處是？",
       "options": [
-        "Piemonte 稀有白品種，以極高酸度著稱",
         "Piemonte 稀有紅品種，以白胡椒辛香和輕盈身形著稱，僅產於 Verduno 村",
         "Campania 的稀有品種，以火山礦物感著稱",
-        "Venetio 的氣泡酒專用品種"
+        "Venetio 的氣泡酒專用品種",
+        "Piemonte 稀有白品種，以極高酸度著稱"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Pelaverga Piccolo 是 Piemonte 極稀有的紅品種，幾乎僅產於 Verduno 村（Verduno Pelaverga DOC），以獨特的白胡椒辛香、清新玫瑰香氣和輕盈身形著稱，是 Barolo 重鎮 Verduno 村的「秘密武器」。"
     },
     {
       "question": "稀有品種保育的最大系統性威脅是什麼？",
       "options": [
-        "義大利政府禁止種植非 DOCG 認可的品種",
-        "農民選擇高產量商業品種（如 Merlot、Chardonnay）替換，造成基因多樣性流失",
         "氣候暖化讓北義無法種植稀有品種",
-        "稀有品種口感不佳，消費者不接受"
+        "稀有品種口感不佳，消費者不接受",
+        "義大利政府禁止種植非 DOCG 認可的品種",
+        "農民選擇高產量商業品種（如 Merlot、Chardonnay）替換，造成基因多樣性流失"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "稀有品種最大威脅是商業化壓力：農民為了穩定高產量，傾向改植市場接受度高的國際品種（Merlot、Chardonnay、Cabernet）。每個滅絕的品種代表不可復原的數千年基因多樣性損失，也是義大利農業文化傳承的永久斷裂。"
     }
   ],
@@ -145,36 +145,36 @@
           "type": "single",
           "question": "誰是 Timorasso 葡萄復興的先驅者？",
           "options": [
+            "Paolo Scavino",
             "Angelo Gaja",
             "Walter Massa",
-            "Bruno Giacosa",
-            "Paolo Scavino"
+            "Bruno Giacosa"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Walter Massa 在 1987 年開始 Timorasso 的復興計畫，如今已成為義大利最受矚目的白葡萄之一。"
         },
         {
           "type": "single",
           "question": "Ruché di Castagnole Monferrato 在哪一年獲得 DOCG 認證？",
           "options": [
+            "1996",
             "2003",
             "2010",
-            "1996",
             "2018"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Ruché di Castagnole Monferrato 在 2010 年獲得 DOCG 認證，確認了這個芳香紅品種在皮埃蒙特的重要地位。"
         },
         {
           "type": "single",
           "question": "Freisa 葡萄可以釀造成幾種不同的風格？",
           "options": [
+            "3 種",
             "1 種",
             "2 種",
-            "3 種",
             "4 種"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "Freisa 可以釀造成三種風格：干型（Secco）、微甜（Amabile）和氣泡（Frizzante）。"
         },
         {
@@ -183,8 +183,8 @@
           "options": [
             "冰凍法萃取",
             "Appassimento 風乾法，晾乾至聖誕節前後才壓榨",
-            "貴腐黴菌自然感染",
-            "添加蒸餾酒提高酒精度"
+            "添加蒸餾酒提高酒精度",
+            "貴腐黴菌自然感染"
           ],
           "correct": 1,
           "explanation": "Caluso Passito 使用 Appassimento 風乾法，葡萄在通風架上晾乾至 12 月甚至翌年 1 月，糖分高度濃縮後壓榨，再在小型橡木桶陳年 3–5 年以上。"
@@ -193,12 +193,12 @@
           "type": "single",
           "question": "Pelaverga Piccolo 最獨特的香氣特徵是？",
           "options": [
+            "燧石礦物感",
             "焦油和玫瑰",
             "白胡椒辛香和清新玫瑰香氣",
-            "黑莓和巧克力",
-            "燧石礦物感"
+            "黑莓和巧克力"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Pelaverga Piccolo 最標誌性的香氣是白胡椒——強烈清新，還有草莓、覆盆莓和紫羅蘭。是義大利最獨特的辛香紅品種，幾乎只產於 Verduno 村。"
         },
         {
@@ -217,9 +217,9 @@
           "type": "single",
           "question": "稀有品種保育的最大系統性威脅是什麼？",
           "options": [
-            "義大利政府禁止種植非 DOCG 認可的品種",
-            "農民選擇高產量商業品種替換，造成基因多樣性流失",
             "氣候暖化讓北義無法種植稀有品種",
+            "農民選擇高產量商業品種替換，造成基因多樣性流失",
+            "義大利政府禁止種植非 DOCG 認可的品種",
             "稀有品種口感不佳，消費者不接受"
           ],
           "correct": 1,

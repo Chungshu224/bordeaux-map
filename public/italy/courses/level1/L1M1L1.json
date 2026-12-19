@@ -5,10 +5,10 @@
     {
       "question": "義大利大約有多少個本土葡萄品種？",
       "options": [
-        "約 100 個",
+        "約 500 個",
         "約 200 個",
         "約 350 個",
-        "約 500 個"
+        "約 100 個"
       ],
       "answer": 2,
       "explanation": "義大利擁有超過 350 個本土葡萄品種，是世界上葡萄品種最多樣化的國家之一。"
@@ -16,34 +16,34 @@
     {
       "question": "義大利的 DOCG 和 DOC 總數約有多少個？",
       "options": [
-        "約 200 個",
+        "約 500 個",
         "約 300 個",
-        "約 400 個",
-        "約 500 個"
+        "約 200 個",
+        "約 400 個"
       ],
-      "answer": 2,
-      "explanation": "義大利有 74 個 DOCG 和 334 個 DOC，總計超過 400 個法定產區。"
+      "answer": 3,
+      "explanation": "義大利約有 77 個 DOCG 和 330 個 DOC（約數），總計超過 400 個法定產區。"
     },
     {
       "question": "義大利紅葡萄酒產量約佔總產量的多少比例？",
       "options": [
-        "約 30%",
         "約 45%",
-        "約 60%",
-        "約 75%"
+        "約 75%",
+        "約 30%",
+        "約 60%"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "義大利紅葡萄酒產量約佔 60%，白葡萄酒約 35%，氣泡酒約 5%。"
     },
     {
       "question": "以下哪個不是義大利北部的主要產區？",
       "options": [
-        "Piemonte",
+        "Lombardy",
         "Veneto",
-        "Sicily",
-        "Lombardy"
+        "Piemonte",
+        "Sicily"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Sicily（西西里）是義大利南部的島嶼產區，不屬於北部。"
     }
   ],
@@ -61,7 +61,7 @@
         "🍇 超過 350 種本土葡萄品種",
         "🏛️ 4000 年釀酒歷史",
         "🗺️ 20 個行政區都產酒",
-        "📜 74 個 DOCG + 334 個 DOC"
+        "📜 約 77 個 DOCG + 約 330 個 DOC"
       ]
     },
     {
@@ -100,22 +100,22 @@
           "type": "single",
           "question": "義大利共有幾個行政區都生產葡萄酒？",
           "options": [
-            "A. 16 個",
+            "A. 20 個",
             "B. 18 個",
-            "C. 20 個",
+            "C. 16 個",
             "D. 22 個"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "義大利全國 20 個行政州均生產葡萄酒，是全球最多樣化的產酒國家，每個州都有其代表性產區。"
         },
         {
           "type": "single",
           "question": "義大利本土葡萄品種超過多少種？",
           "options": [
-            "A. 100 種",
+            "A. 500 種",
             "B. 200 種",
             "C. 350 種",
-            "D. 500 種"
+            "D. 100 種"
           ],
           "correct": 2,
           "explanation": "義大利擁有超過 350 個原生品種，遠多於其他產酒國，品種多樣性舉世無雙，為全球葡萄酒寶庫。"
@@ -124,14 +124,14 @@
           "type": "multiple",
           "question": "以下哪些是義大利北部的重要產酒州？（多選）",
           "options": [
-            "A. Piemonte",
-            "B. Veneto",
-            "C. Sicily",
+            "A. Sicily",
+            "B. Piemonte",
+            "C. Veneto",
             "D. Lombardy"
           ],
           "correct": [
-            0,
             1,
+            2,
             3
           ],
           "explanation": "Piemonte、Veneto 和 Lombardy 均位於義大利北部。Sicily 是南部島嶼，屬南部產區，以 Nero d'Avola 和 Etna 聞名。"
@@ -140,13 +140,13 @@
           "type": "single",
           "question": "義大利葡萄酒分級的最高等級是哪個？",
           "options": [
-            "A. DOC",
-            "B. IGT",
+            "A. Vino da Tavola",
+            "B. DOC",
             "C. DOCG",
-            "D. Vino da Tavola"
+            "D. IGT"
           ],
           "correct": 2,
-          "explanation": "DOCG（Denominazione di Origine Controllata e Garantita）是最高等級，除法定產區外還有品質官方保證，目前超過 77 個 DOCG。"
+          "explanation": "DOCG（Denominazione di Origine Controllata e Garantita）是最高等級，除法定產區外還有品質官方保證，目前約有 77 個 DOCG（約數）。"
         },
         {
           "type": "multiple",
@@ -154,13 +154,13 @@
           "options": [
             "A. 世界葡萄酒出口量第一",
             "B. 超過 350 個原生葡萄品種",
-            "C. 只有北部才能產出好酒",
-            "D. 擁有超過 4000 年釀酒歷史"
+            "C. 擁有超過 4000 年釀酒歷史",
+            "D. 只有北部才能產出好酒"
           ],
           "correct": [
             0,
             1,
-            3
+            2
           ],
           "explanation": "義大利是全球出口量第一的葡萄酒國家，有超過 350 個原生品種和悠久的釀酒歷史。南部的 Sicily 等地同樣有出色的葡萄酒。"
         }

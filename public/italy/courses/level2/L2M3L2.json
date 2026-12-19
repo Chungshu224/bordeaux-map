@@ -6,31 +6,31 @@
       "question": "Primitivo 與美國加州的哪個品種是同一品種？",
       "options": [
         "Cabernet Sauvignon",
-        "Merlot",
         "Zinfandel",
-        "Syrah"
+        "Syrah",
+        "Merlot"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "1990 年代確認 Primitivo 與美國加州的 Zinfandel 基因相同；2000 年再確認兩者與克羅埃西亞的 Crljenak Kaštelanski（Tribidrag）相同。"
     },
     {
       "question": "Negroamaro 名稱的意思是？",
       "options": [
         "黑山",
+        "黑色愛情",
         "黑色與苦（或雙重黑色）",
-        "黑海",
-        "黑色愛情"
+        "黑海"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Negroamaro 的名稱常被解釋為「negro」（黑）＋「amaro」（苦），也有拉丁文與希臘文的「黑」疊加、意為「雙重黑色」的說法；它是 Salento 的靈魂品種。"
     },
     {
       "question": "Primitivo di Manduria Dolce Naturale DOCG 的殘糖最少是多少？",
       "options": [
-        "10 g/L",
+        "100 g/L",
         "25 g/L",
         "50 g/L",
-        "100 g/L"
+        "10 g/L"
       ],
       "answer": 2,
       "explanation": "Primitivo di Manduria Dolce Naturale DOCG（2011）是 Puglia 第一個 DOCG：100% Primitivo，葡萄在樹上過熟或採收後輕度風乾，殘糖最少 5%（50 g/L）。"
@@ -38,12 +38,12 @@
     {
       "question": "Orecchiette 是什麼？",
       "options": [
+        "一種甜點",
         "一種起司",
         "耳朵形狀的手工義大利麵",
-        "一種葡萄品種",
-        "一種甜點"
+        "一種葡萄品種"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Orecchiette（小耳朵）是 Apulia 的代表性手工義大利麵，經典搭配是蕪菁菜（Cime di Rapa）。"
     }
   ],
@@ -161,46 +161,46 @@
           "type": "single",
           "question": "Primitivo 與美國加州的哪個品種是同一品種？",
           "options": [
-            "Cabernet Sauvignon",
-            "Merlot",
             "Zinfandel",
-            "Syrah"
+            "Cabernet Sauvignon",
+            "Syrah",
+            "Merlot"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "1990 年代確認 Primitivo 與美國加州的 Zinfandel 基因相同；2000 年再確認兩者與克羅埃西亞的 Crljenak Kaštelanski（Tribidrag）相同。"
         },
         {
           "type": "single",
           "question": "Negroamaro 名稱的意思是？",
           "options": [
-            "黑山",
             "黑色與苦（或雙重黑色）",
+            "黑山",
             "黑海",
             "黑色愛情"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Negroamaro 的名稱常被解釋為「negro」（黑）＋「amaro」（苦），也有拉丁文與希臘文的「黑」疊加、意為「雙重黑色」的說法；它是 Salento 的靈魂品種。"
         },
         {
           "type": "single",
           "question": "Primitivo di Manduria Dolce Naturale DOCG 的殘糖最少是多少？",
           "options": [
+            "50 g/L",
             "10 g/L",
             "25 g/L",
-            "50 g/L",
             "100 g/L"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "Primitivo di Manduria Dolce Naturale DOCG（2011）是 Puglia 第一個 DOCG：100% Primitivo，葡萄在樹上過熟或採收後輕度風乾，殘糖最少 5%（50 g/L）。"
         },
         {
           "type": "single",
           "question": "Orecchiette 是什麼？",
           "options": [
-            "一種起司",
-            "耳朵形狀的手工義大利麵",
             "一種葡萄品種",
-            "一種甜點"
+            "耳朵形狀的手工義大利麵",
+            "一種甜點",
+            "一種起司"
           ],
           "correct": 1,
           "explanation": "Orecchiette（小耳朵）是 Apulia 的代表性手工義大利麵，經典搭配是蕪菁菜（Cime di Rapa）。"
@@ -209,24 +209,24 @@
           "type": "single",
           "question": "Puglia 的第一個 DOCG 是？",
           "options": [
-            "A. Copertino",
-            "B. Castel del Monte Bombino Nero",
-            "C. Primitivo di Manduria Dolce Naturale",
-            "D. Gioia del Colle"
+            "A. Gioia del Colle",
+            "B. Copertino",
+            "C. Castel del Monte Bombino Nero",
+            "D. Primitivo di Manduria Dolce Naturale"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "Primitivo di Manduria Dolce Naturale 在 2011 年成為 Puglia 第一個 DOCG；Gioia del Colle 仍是 DOC。"
         },
         {
           "type": "single",
           "question": "哪一個 Puglia 法定產區只產粉紅酒？",
           "options": [
-            "A. Castel del Monte Rosso Riserva DOCG",
-            "B. Castel del Monte Bombino Nero DOCG",
-            "C. Gioia del Colle DOC",
+            "A. Gioia del Colle DOC",
+            "B. Castel del Monte Rosso Riserva DOCG",
+            "C. Castel del Monte Bombino Nero DOCG",
             "D. Copertino DOC"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Castel del Monte Bombino Nero DOCG 專門用於 Rosato，最低 90% Bombino Nero；Bombino Nero 皮薄、酸高、糖度低。"
         },
         {
@@ -234,9 +234,9 @@
           "question": "哪一個不是 Primitivo 的別名？",
           "options": [
             "A. Zinfandel",
-            "B. Crljenak Kaštelanski",
+            "B. Tribidrag",
             "C. Bombino Nero",
-            "D. Tribidrag"
+            "D. Crljenak Kaštelanski"
           ],
           "correct": 2,
           "explanation": "Primitivo、Zinfandel、Crljenak Kaštelanski 與 Tribidrag 是同一品種；Bombino Nero 是 Castel del Monte 一帶用來釀粉紅酒的另一個品種。"
@@ -245,36 +245,36 @@
           "type": "single",
           "question": "Cacc'e mmitte di Lucera DOC 中，常與 Nero di Troia 混釀的葡萄是？",
           "options": [
-            "A. Negroamaro",
-            "B. Primitivo",
-            "C. Bombino Nero",
-            "D. Bombino Bianco"
+            "A. Bombino Bianco",
+            "B. Bombino Nero",
+            "C. Negroamaro",
+            "D. Primitivo"
           ],
-          "correct": 3,
+          "correct": 0,
           "explanation": "Cacc'e mmitte di Lucera DOC 以 Nero di Troia 為主，並混入 15-30% 的白葡萄，包括 Bombino Bianco、Trebbiano Toscano、Malvasia Bianca——是紅白葡萄混釀的紅酒。"
         },
         {
           "type": "single",
           "question": "Salasso 是什麼？",
           "options": [
-            "A. Puglia 的傳統木桶",
-            "B. 傳統草編酒瓶",
-            "C. 把葡萄樹攀在樹上的整枝",
-            "D. 「放血法」，一種粉紅酒釀造法"
+            "A. 「放血法」，一種粉紅酒釀造法",
+            "B. 把葡萄樹攀在樹上的整枝",
+            "C. 傳統草編酒瓶",
+            "D. Puglia 的傳統木桶"
           ],
-          "correct": 3,
+          "correct": 0,
           "explanation": "Salasso 是「放血法」：從紅酒發酵槽中引出部分汁液釀成粉紅酒。Puglia 是義大利最大的粉紅酒產區之一。"
         },
         {
           "type": "single",
           "question": "哪一個 Puglia 法定產區以 Bombino Bianco 氣泡酒聞名？",
           "options": [
-            "A. San Severo DOC",
+            "A. Cacc'e mmitte di Lucera DOC",
             "B. Gioia del Colle DOC",
-            "C. Cacc'e mmitte di Lucera DOC",
-            "D. Copertino DOC"
+            "C. Copertino DOC",
+            "D. San Severo DOC"
           ],
-          "correct": 0,
+          "correct": 3,
           "explanation": "San Severo DOC 是 Puglia 第一個 DOC，以 Bombino Bianco 氣泡酒聞名；Bombino Bianco 天然高酸，非常適合釀氣泡酒。"
         }
       ]

@@ -6,9 +6,9 @@
       "question": "Aglianico 被稱為什麼？",
       "options": [
         "南義的 Barolo",
-        "南義的 Sauvignon Blanc",
         "西西里之王",
-        "Tuscany 之星"
+        "Tuscany 之星",
+        "南義的 Sauvignon Blanc"
       ],
       "answer": 0,
       "explanation": "Aglianico 皮厚、晚熟，單寧、酸度與花青素都高，極耐陳年，因此被稱為「南義的 Barolo」；主要產區是 Taurasi 與 Aglianico del Taburno。"
@@ -16,10 +16,10 @@
     {
       "question": "Campania 的白葡萄三劍客是？",
       "options": [
-        "Chardonnay, Sauvignon Blanc, Pinot Grigio",
+        "Garganega, Cortese, Timorasso",
         "Fiano, Greco, Falanghina",
         "Trebbiano, Verdicchio, Malvasia",
-        "Garganega, Cortese, Timorasso"
+        "Chardonnay, Sauvignon Blanc, Pinot Grigio"
       ],
       "answer": 1,
       "explanation": "Fiano（Fiano di Avellino）、Greco（Greco di Tufo）、Falanghina 是 Campania 的代表白葡萄，都是古老的原生品種；Falanghina 是種植最廣的白葡萄，Fiano 是最高貴的白葡萄。"
@@ -27,21 +27,21 @@
     {
       "question": "Lacryma Christi 與 Vesuvio DOC 的關係是？",
       "options": [
-        "兩個獨立的 DOCG",
         "Lacryma Christi 是 Vesuvio DOC 下規範更嚴格的子類別",
+        "兩個獨立的 DOCG",
         "Lacryma Christi 是一種甜酒品種",
         "Lacryma Christi 屬於 Campi Flegrei DOC"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Vesuvio DOC 是正式法定產區，Lacryma Christi del Vesuvio 是歷史名稱，如今是 Vesuvio DOC 下規範更嚴格的子類別；Bianco 以 Coda di Volpe 為主，Rosso 以 Piedirosso 為主。"
     },
     {
       "question": "Taurasi DOCG 的最低陳年要求是？",
       "options": [
-        "1 年",
+        "5 年",
         "2 年",
         "3 年",
-        "5 年"
+        "1 年"
       ],
       "answer": 2,
       "explanation": "Taurasi DOCG 需陳年至少 3 年（含 1 年橡木桶），Riserva 需 4 年（含 18 個月橡木桶）。"
@@ -156,24 +156,24 @@
           "type": "single",
           "question": "Aglianico 被稱為什麼？",
           "options": [
-            "南義的 Barolo",
-            "南義的 Sauvignon Blanc",
+            "Tuscany 之星",
             "西西里之王",
-            "Tuscany 之星"
+            "南義的 Barolo",
+            "南義的 Sauvignon Blanc"
           ],
-          "correct": 0,
+          "correct": 2,
           "explanation": "Aglianico 皮厚、晚熟，單寧、酸度與花青素都高，極耐陳年，因此被稱為「南義的 Barolo」；主要產區是 Taurasi 與 Aglianico del Taburno。"
         },
         {
           "type": "single",
           "question": "Campania 的白葡萄三劍客是？",
           "options": [
-            "Chardonnay, Sauvignon Blanc, Pinot Grigio",
-            "Fiano, Greco, Falanghina",
             "Trebbiano, Verdicchio, Malvasia",
-            "Garganega, Cortese, Timorasso"
+            "Chardonnay, Sauvignon Blanc, Pinot Grigio",
+            "Garganega, Cortese, Timorasso",
+            "Fiano, Greco, Falanghina"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Fiano（Fiano di Avellino）、Greco（Greco di Tufo）、Falanghina 是 Campania 的代表白葡萄，都是古老的原生品種；Falanghina 是種植最廣的白葡萄，Fiano 是最高貴的白葡萄。"
         },
         {
@@ -181,23 +181,23 @@
           "question": "Lacryma Christi 與 Vesuvio DOC 的關係是？",
           "options": [
             "兩個獨立的 DOCG",
-            "Lacryma Christi 是 Vesuvio DOC 下規範更嚴格的子類別",
+            "Lacryma Christi 屬於 Campi Flegrei DOC",
             "Lacryma Christi 是一種甜酒品種",
-            "Lacryma Christi 屬於 Campi Flegrei DOC"
+            "Lacryma Christi 是 Vesuvio DOC 下規範更嚴格的子類別"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Vesuvio DOC 是正式法定產區，Lacryma Christi del Vesuvio 是歷史名稱，如今是 Vesuvio DOC 下規範更嚴格的子類別；Bianco 以 Coda di Volpe 為主，Rosso 以 Piedirosso 為主。"
         },
         {
           "type": "single",
           "question": "Taurasi DOCG 的最低陳年要求是？",
           "options": [
-            "1 年",
             "2 年",
-            "3 年",
-            "5 年"
+            "5 年",
+            "1 年",
+            "3 年"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "Taurasi DOCG 需陳年至少 3 年（含 1 年橡木桶），Riserva 需 4 年（含 18 個月橡木桶）。"
         },
         {
@@ -205,23 +205,23 @@
           "question": "Fiano di Avellino DOCG 的風格特色是？",
           "options": [
             "清淡易飲，無陳年潛力",
-            "具礦物感與榛果香，陳年潛力佳",
+            "以氣泡著名",
             "甜而濃郁，類似 Passito",
-            "以氣泡著名"
+            "具礦物感與榛果香，陳年潛力佳"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Fiano 是 Campania 最高貴的白葡萄，複雜且長壽，需要瓶中陳年才能完全展現；Fiano di Avellino 通常在不鏽鋼槽中釀造。"
         },
         {
           "type": "single",
           "question": "Campania 的第一個 DOC 是？",
           "options": [
-            "A. Taurasi",
-            "B. Ischia",
-            "C. Vesuvio",
-            "D. Falerno del Massico"
+            "A. Vesuvio",
+            "B. Falerno del Massico",
+            "C. Taurasi",
+            "D. Ischia"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Ischia（綠島）在 1966 年成為 Campania 第一個 DOC，也是義大利最早的 DOC 之一；Biancolella 是 Ischia 的招牌白葡萄。"
         },
         {
@@ -229,23 +229,23 @@
           "question": "哪一個不是 Aglianico 的生物型？",
           "options": [
             "A. Aglianico Amaro",
-            "B. Aglianico di Taurasi",
+            "B. Aglianicone",
             "C. Aglianico del Vulture",
-            "D. Aglianicone"
+            "D. Aglianico di Taurasi"
           ],
-          "correct": 3,
+          "correct": 1,
           "explanation": "Aglianico 的三大生物型是 Aglianico di Taurasi、Aglianico Amaro（Taburno）與 Aglianico del Vulture（Basilicata）；Aglianicone 是另一個紅葡萄品種。"
         },
         {
           "type": "single",
           "question": "「Per' e' Palummo」是哪個品種的別名？",
           "options": [
-            "A. Casavecchia",
-            "B. Primitivo",
-            "C. Piedirosso",
-            "D. Asprinio"
+            "A. Asprinio",
+            "B. Casavecchia",
+            "C. Primitivo",
+            "D. Piedirosso"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "Piedirosso 又稱 Per' e' Palummo，是 Napoli 周邊的古老紅葡萄，傳統上用來柔化 Aglianico，常因火山土而以自根種植。"
         },
         {
@@ -253,23 +253,23 @@
           "question": "Greco di Tufo DOCG 中，最多可使用 15% 的輔助品種是？",
           "options": [
             "A. Fiano",
-            "B. Coda di Volpe Bianca",
-            "C. Falanghina",
+            "B. Falanghina",
+            "C. Coda di Volpe Bianca",
             "D. Trebbiano Toscano"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Greco di Tufo DOCG 最低 85% Greco，Coda di Volpe Bianca 最多 15%（多數酒款為 100% Greco）；通常不鏽鋼釀造、不過桶。"
         },
         {
           "type": "single",
           "question": "Alberata 是什麼？",
           "options": [
-            "A. 高架棚架",
-            "B. 低矮的灌木式整枝",
-            "C. 把葡萄樹攀在樹上的整枝",
-            "D. 現代籬架"
+            "A. 現代籬架",
+            "B. 把葡萄樹攀在樹上的整枝",
+            "C. 低矮的灌木式整枝",
+            "D. 高架棚架"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "Alberata 是把葡萄樹攀在樹上或樹間的整枝法，源自伊特魯里亞人；Asprinio di Aversa 的 Alberata Aversana 把葡萄攀在白楊樹上。低矮的灌木式整枝則是希臘人帶來的。"
         }
       ]

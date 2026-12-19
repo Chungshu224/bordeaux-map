@@ -5,45 +5,45 @@
     {
       "question": "配對皮埃蒙特白松露最重要的選酒邏輯是什麼？",
       "options": [
-        "選擇清淡白酒，讓白松露香氣完全不被干擾",
-        "選擇陳年 Nebbiolo（Barolo/Barbaresco），其泥土蘑菇香氣與白松露形成互補，強單寧切割奶油麵油脂",
         "選擇氣泡酒（Alta Langa），氣泡提升白松露揮發香氣",
-        "選擇 Amarone，以濃郁對濃郁"
+        "選擇 Amarone，以濃郁對濃郁",
+        "選擇陳年 Nebbiolo（Barolo/Barbaresco），其泥土蘑菇香氣與白松露形成互補，強單寧切割奶油麵油脂",
+        "選擇清淡白酒，讓白松露香氣完全不被干擾"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "白松露的家鄉是皮埃蒙特，Nebbiolo 是最重要的在地品種。陳年 Nebbiolo 的泥土蘑菇香氣與白松露高度互補，同時強勁的單寧與酸度能切割奶油麵的油脂。"
     },
     {
       "question": "坎帕尼亞的海鮮料理（海鮮麵、水牛莫扎瑞拉）最適合搭配哪類白酒？",
       "options": [
-        "Pinot Grigio（威尼托）——輕盈清淡",
         "Soave（威尼托）——柔和易飲",
-        "Fiano di Avellino 或 Greco di Tufo——坎帕尼亞本地火山土壤高酸礦物白酒",
-        "Vermentino（薩丁尼亞）——清爽海風感"
+        "Pinot Grigio（威尼托）——輕盈清淡",
+        "Vermentino（薩丁尼亞）——清爽海風感",
+        "Fiano di Avellino 或 Greco di Tufo——坎帕尼亞本地火山土壤高酸礦物白酒"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "在地搭配原則：坎帕尼亞的食材最適合坎帕尼亞的白酒。Fiano 和 Greco 來自火山土壤，帶強烈礦物鹽感，能與海鮮和起司完美呼應，酸度切割奶脂。"
     },
     {
       "question": "帕瑪森起司（高鮮味 Umami + 高鹽）搭配 Lambrusco 能成功的主要原因是？",
       "options": [
-        "Lambrusco 低酒精，不放大鮮味的苦澀感",
         "帕瑪森的高鹽味能中和鮮味對葡萄酒的負面影響，讓搭配成立",
         "氣泡能洗刷口腔中的鮮味分子",
-        "Lambrusco 高甜度能中和鮮味"
+        "Lambrusco 高甜度能中和鮮味",
+        "Lambrusco 低酒精，不放大鮮味的苦澀感"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "鮮味（Umami）通常讓葡萄酒變苦澀，但帕瑪森同時是高鹽食物，鹽味能顯著抵消鮮味的負面影響，讓果香更突出。Lambrusco 的高酸度與氣泡進一步切割油脂。"
     },
     {
       "question": "南部島嶼海鮮料理（西西里炸花枝、薩丁尼亞生蠔）的配酒核心邏輯是？",
       "options": [
-        "選擇重橡木桶白酒（Chardonnay），以飽滿感對應海鮮鮮甜",
-        "選擇輕盈紅酒（Bardolino），紅白都能搭配海鮮",
         "選擇當地品種白酒（Grillo/Vermentino），以高酸度和鹽礦物感呼應海洋氣息",
-        "選擇甜酒（Moscato），甜味突顯海鮮鮮甜"
+        "選擇甜酒（Moscato），甜味突顯海鮮鮮甜",
+        "選擇重橡木桶白酒（Chardonnay），以飽滿感對應海鮮鮮甜",
+        "選擇輕盈紅酒（Bardolino），紅白都能搭配海鮮"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "西西里 Grillo 和薩丁尼亞 Vermentino 帶有天然的鹽礦物感，是海洋氣候的風土反映，能與當地海鮮形成自然的「海洋共鳴」，高酸度同時切割炸物油脂。"
     }
   ],
@@ -96,24 +96,24 @@
           "type": "single",
           "question": "配對皮埃蒙特白松露（White Truffle）最重要的選酒邏輯是什麼？",
           "options": [
-            "選擇清淡白酒，讓白松露香氣完全不被干擾",
-            "選擇陳年 Nebbiolo（Barolo/Barbaresco），其泥土蘑菇香氣與白松露形成互補，強單寧切割奶油麵油脂",
+            "選擇 Amarone，以濃郁對濃郁",
             "選擇氣泡酒（Alta Langa），氣泡提升白松露揮發香氣",
-            "選擇 Amarone，以濃郁對濃郁"
+            "選擇清淡白酒，讓白松露香氣完全不被干擾",
+            "選擇陳年 Nebbiolo（Barolo/Barbaresco），其泥土蘑菇香氣與白松露形成互補，強單寧切割奶油麵油脂"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "白松露的家鄉是皮埃蒙特，Nebbiolo 是最重要的在地品種。陳年 Nebbiolo 的泥土蘑菇香氣與白松露高度互補，同時強勁的單寧與酸度能切割奶油麵的油脂——在地搭配的完美範例。"
         },
         {
           "type": "single",
           "question": "坎帕尼亞的海鮮料理（海鮮麵、水牛莫扎瑞拉）最適合搭配哪類白酒？",
           "options": [
-            "Pinot Grigio（威尼托）——輕盈清淡",
-            "Soave（威尼托）——柔和易飲",
             "Fiano di Avellino 或 Greco di Tufo——坎帕尼亞本地火山土壤高酸礦物白酒",
+            "Soave（威尼托）——柔和易飲",
+            "Pinot Grigio（威尼托）——輕盈清淡",
             "Vermentino（薩丁尼亞）——清爽海風感"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "在地搭配原則：坎帕尼亞的食材最適合坎帕尼亞的白酒。Fiano 和 Greco 來自火山土壤，帶強烈礦物鹽感，能與海鮮和起司完美呼應，酸度切割奶脂。"
         },
         {
@@ -121,11 +121,11 @@
           "question": "帕瑪森起司（高鮮味 Umami + 高鹽）搭配 Lambrusco 能成功的主要原因是？",
           "options": [
             "Lambrusco 低酒精，不放大鮮味的苦澀感",
-            "帕瑪森的高鹽味能中和鮮味對葡萄酒的負面影響，讓搭配成立",
+            "Lambrusco 高甜度能中和鮮味",
             "氣泡能洗刷口腔中的鮮味分子",
-            "Lambrusco 高甜度能中和鮮味"
+            "帕瑪森的高鹽味能中和鮮味對葡萄酒的負面影響，讓搭配成立"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "鮮味（Umami）通常讓葡萄酒變苦澀，但帕瑪森同時是高鹽食物，鹽味能顯著抵消鮮味的負面影響，讓果香更突出。這是艾米利亞羅馬涅地區最巧妙的在地搭配邏輯之一。"
         },
         {

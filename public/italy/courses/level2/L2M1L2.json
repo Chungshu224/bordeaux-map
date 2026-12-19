@@ -5,21 +5,21 @@
     {
       "question": "Friuli 最優質的產區是？",
       "options": [
-        "Friuli Grave DOC",
         "Collio DOC",
-        "Prosecco DOC",
-        "Soave DOC"
+        "Soave DOC",
+        "Friuli Grave DOC",
+        "Prosecco DOC"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Collio 的白酒被公認為 Friuli 最頂尖，也躋身義大利最優秀之列；以面積與產量而言它是 Friuli 第三大 DOC。"
     },
     {
       "question": "Friulano（前稱 Tocai Friulano）經 DNA 證實與哪個品種相同？",
       "options": [
+        "Ribolla Gialla",
         "Sauvignon Blanc",
-        "Furmint",
         "Sauvignonasse",
-        "Ribolla Gialla"
+        "Furmint"
       ],
       "answer": 2,
       "explanation": "DNA 研究證實 Friulano 與 Gironde 原生的 Sauvignonasse 為同一品種；它被視為 Friuli 的「傳統」白葡萄，是種植面積第三大的品種。"
@@ -27,23 +27,23 @@
     {
       "question": "橘酒（Orange Wine）是如何釀造的？",
       "options": [
-        "用橙子釀造",
         "白葡萄採用紅酒工藝（皮接觸）",
+        "用橙子釀造",
         "紅葡萄加入橙皮",
         "添加橙色色素"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "受 Gravner、Radikon 啟發的生產者以紅酒工藝釀造白酒：長時間浸皮、大型中性橡木桶長期陳年，Gravner 更引進陶罐；成酒深金黃色，帶氧化調性與酚類結構。"
     },
     {
       "question": "Friuli 東部丘陵的砂岩與鈣質泥灰岩土壤，當地稱為？",
       "options": [
+        "Terra rossa",
         "Galestro",
-        "Ponca",
         "Tufo",
-        "Terra rossa"
+        "Ponca"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "東部丘陵的砂岩與鈣質泥灰岩當地稱為 ponca；在 Collio 地質學上稱為 Flysch di Cormons。"
     }
   ],
@@ -151,60 +151,60 @@
           "type": "single",
           "question": "Friuli 最優質的產區是？",
           "options": [
-            "Friuli Grave DOC",
-            "Collio DOC",
             "Prosecco DOC",
-            "Soave DOC"
+            "Soave DOC",
+            "Collio DOC",
+            "Friuli Grave DOC"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Collio 的白酒被公認為 Friuli 最頂尖，也躋身義大利最優秀之列；以面積與產量而言它是 Friuli 第三大 DOC。"
         },
         {
           "type": "single",
           "question": "Friulano（前稱 Tocai Friulano）經 DNA 證實與哪個品種相同？",
           "options": [
-            "Sauvignon Blanc",
-            "Furmint",
             "Sauvignonasse",
+            "Furmint",
+            "Sauvignon Blanc",
             "Ribolla Gialla"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "DNA 研究證實 Friulano 與 Gironde 原生的 Sauvignonasse 為同一品種；它被視為 Friuli 的「傳統」白葡萄，是種植面積第三大的品種。"
         },
         {
           "type": "single",
           "question": "橘酒（Orange Wine）是如何釀造的？",
           "options": [
-            "用橙子釀造",
             "白葡萄採用紅酒工藝（皮接觸）",
+            "添加橙色色素",
             "紅葡萄加入橙皮",
-            "添加橙色色素"
+            "用橙子釀造"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "受 Gravner、Radikon 啟發的生產者以紅酒工藝釀造白酒：長時間浸皮、大型中性橡木桶長期陳年，Gravner 更引進陶罐；成酒深金黃色，帶氧化調性與酚類結構。"
         },
         {
           "type": "single",
           "question": "Friuli 東部丘陵的砂岩與鈣質泥灰岩土壤，當地稱為？",
           "options": [
+            "Terra rossa",
             "Galestro",
-            "Ponca",
             "Tufo",
-            "Terra rossa"
+            "Ponca"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "東部丘陵的砂岩與鈣質泥灰岩當地稱為 ponca；在 Collio 地質學上稱為 Flysch di Cormons。"
         },
         {
           "type": "single",
           "question": "Friuli 第一個獲得 DOCG 的產區是？",
           "options": [
-            "A. Ramandolo",
-            "B. Colli Orientali del Friuli Picolit",
-            "C. Rosazzo",
-            "D. Lison"
+            "A. Lison",
+            "B. Rosazzo",
+            "C. Ramandolo",
+            "D. Colli Orientali del Friuli Picolit"
           ],
-          "correct": 0,
+          "correct": 2,
           "explanation": "Ramandolo 在 2001 年成為 Friuli 第一個 DOCG，以 100% Verduzzo Giallo（當地稱 Ramandolo）釀造甜酒。"
         },
         {
@@ -212,59 +212,59 @@
           "question": "誰在 1960 年代末確立了義大利現代白酒的釀造標準？",
           "options": [
             "A. Josko Gravner",
-            "B. Mario Schiopetto",
-            "C. Silvio Jermann",
-            "D. Stanko Radikon"
+            "B. Stanko Radikon",
+            "C. Mario Schiopetto",
+            "D. Silvio Jermann"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Collio 的 Mario Schiopetto 受德國釀酒工藝啟發，引進溫控發酵、不鏽鋼槽、冷藏、氣囊壓榨機與無菌裝瓶，全面防止氧化。"
         },
         {
           "type": "single",
           "question": "Carso DOC 的兩個代表原生品種是？",
           "options": [
-            "A. Picolit 與 Pignolo",
-            "B. Vitovska 與 Terrano",
+            "A. Vitovska 與 Terrano",
+            "B. Friulano 與 Refosco",
             "C. Ribolla Gialla 與 Schioppettino",
-            "D. Friulano 與 Refosco"
+            "D. Picolit 與 Pignolo"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Carso 以白葡萄 Vitovska、紅葡萄 Terrano 聞名，兩者幾乎只見於此地；標示「Carso」或「Carso Rosso」須至少 70% Terrano。"
         },
         {
           "type": "single",
           "question": "關於 Colli Orientali del Friuli Picolit DOCG，哪一項正確？",
           "options": [
-            "A. 必須 100% Picolit",
-            "B. 只有 Cialla 次分區可標示 riserva",
+            "A. 是乾型白酒",
+            "B. 必須 100% Picolit",
             "C. 不需要陳年",
-            "D. 是乾型白酒"
+            "D. 只有 Cialla 次分區可標示 riserva"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "基礎款最低 85% Picolit、至少陳年 1 年；Cialla 須 100% Picolit、至少陳年 2 年，且只有 Cialla 可標示 riserva（至少 4 年）。"
         },
         {
           "type": "single",
           "question": "2007 年起酒標不得再使用「Tocai」字樣，原因是？",
           "options": [
-            "A. 品種被證實是 Sauvignon Blanc",
-            "B. 歐盟受理匈牙利 Tokaji 生產者的申訴",
-            "C. 義大利改用品種原名",
-            "D. 為了與 Veneto 區隔"
+            "A. 歐盟受理匈牙利 Tokaji 生產者的申訴",
+            "B. 為了與 Veneto 區隔",
+            "C. 品種被證實是 Sauvignon Blanc",
+            "D. 義大利改用品種原名"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "歐盟受理匈牙利 Tokaji 生產者保護原產地名稱的申訴，2007 年起酒標改標 Friulano；在 Veneto 則改稱 Tai 或 Tai Bianco。"
         },
         {
           "type": "single",
           "question": "Collio 的 Oslavia、Capriva、San Floriano del Collio 可以標示在酒標上嗎？",
           "options": [
-            "A. 可以，它們是官方次產區",
-            "B. 不可以，它們未獲法規承認",
-            "C. 只有 riserva 可以",
-            "D. 只有紅酒可以"
+            "A. 只有 riserva 可以",
+            "B. 只有紅酒可以",
+            "C. 不可以，它們未獲法規承認",
+            "D. 可以，它們是官方次產區"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "這些次產區雖廣受市場肯定，但未獲 DOC 法規正式承認，不能標示在酒標上，只是業界與消費者間約定俗成的分區。"
         }
       ]

@@ -6,30 +6,30 @@
       "question": "義式傳統「Vin Santo + Cantucci」是什麼搭配策略？",
       "options": [
         "對比搭配——甜酒與脆餅的甜鹹形成衝突之美",
-        "互補搭配——甜酒與杏仁餅乾都帶有核桃、焦糖、果乾類風味，相互強化",
+        "結構搭配——餅乾的硬度需要液體來平衡",
         "在地搭配——兩者都發源自 Emilia-Romagna",
-        "結構搭配——餅乾的硬度需要液體來平衡"
+        "互補搭配——甜酒與杏仁餅乾都帶有核桃、焦糖、果乾類風味，相互強化"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Vin Santo 和 Cantucci 都是托斯卡尼的傳統產物，充分體現在地搭配哲學。風味層面，兩者都帶有堅果、焦糖與果乾的香氣，形成互補強化——將 Cantucci 浸入 Vin Santo 是義大利飲食文化的精髓。"
     },
     {
       "question": "Gorgonzola Piccante（強烈型藍起司）最適合搭配以下哪款義大利酒？",
       "options": [
         "Soave（清淡干型白酒），以不搶戲為原則",
+        "Pinot Grigio（圓潤清爽），清洗口腔起司油脂",
         "Barolo（強勁單寧紅酒），以強度對強度",
-        "Passito di Pantelleria 或 Vin Santo（甜酒），以甜度中和強烈辣感",
-        "Pinot Grigio（圓潤清爽），清洗口腔起司油脂"
+        "Passito di Pantelleria 或 Vin Santo（甜酒），以甜度中和強烈辣感"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "強烈型藍起司是最難配對的起司之一。強烈的辣感會放大干型紅酒的苦澀，而清淡白酒又完全被起司的強度壓倒。甜酒的糖分能中和辣感，Passito 本身的果乾濃郁感足以與藍起司抗衡，形成甜鹹對比的精彩組合。"
     },
     {
       "question": "為什麼氣泡酒（Franciacorta / Prosecco）特別適合搭配炸物？",
       "options": [
-        "氣泡能中和油炸食物中的反式脂肪",
-        "氣泡的碳酸與高酸度能洗刷口腔油脂感，讓每一口炸物都像第一口般清爽",
         "氣泡酒的甜度能平衡炸物的鹹味",
+        "氣泡的碳酸與高酸度能洗刷口腔油脂感，讓每一口炸物都像第一口般清爽",
+        "氣泡能中和油炸食物中的反式脂肪",
         "炸物的高溫會讓氣泡酒更加冰涼"
       ],
       "answer": 1,
@@ -114,34 +114,34 @@
           "type": "single",
           "question": "義式傳統「Vin Santo + Cantucci」是什麼搭配策略？",
           "options": [
+            "在地搭配——兩者都發源自 Emilia-Romagna",
             "對比搭配——甜酒與脆餅的甜鹹形成衝突之美",
             "互補搭配——甜酒與杏仁餅乾都帶有核桃、焦糖、果乾類風味，相互強化",
-            "在地搭配——兩者都發源自 Emilia-Romagna",
             "結構搭配——餅乾的硬度需要液體來平衡"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Vin Santo 和 Cantucci 都是托斯卡尼的傳統產物，充分體現在地搭配哲學。風味層面，兩者都帶有堅果、焦糖與果乾的香氣，形成互補強化。將 Cantucci 浸入 Vin Santo 的動作讓餅乾吸收甜酒精華，是義大利飲食文化的精髓。"
         },
         {
           "type": "single",
           "question": "Gorgonzola Piccante（強烈型藍起司）最適合搭配哪款義大利酒？",
           "options": [
-            "Soave（清淡干型白酒），以不搶戲為原則",
-            "Barolo（強勁單寧紅酒），以強度對強度",
             "Passito di Pantelleria 或 Vin Santo（甜酒），以甜度中和強烈辣感",
-            "Pinot Grigio（圓潤清爽），清洗口腔起司油脂"
+            "Pinot Grigio（圓潤清爽），清洗口腔起司油脂",
+            "Barolo（強勁單寧紅酒），以強度對強度",
+            "Soave（清淡干型白酒），以不搶戲為原則"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "強烈型藍起司的辣感會放大干型紅酒的苦澀，而清淡白酒又完全被起司強度壓倒。甜酒的糖分能中和辣感，Passito 本身的果乾濃郁感足以與藍起司抗衡，形成甜鹹對比的精彩組合。"
         },
         {
           "type": "single",
           "question": "為什麼義大利氣泡酒（Franciacorta / Prosecco）特別適合搭配炸物？",
           "options": [
-            "氣泡能中和油炸食物中的反式脂肪",
+            "炸物的高溫會讓氣泡酒更加冰涼",
             "氣泡的碳酸與高酸度能洗刷口腔油脂感，讓每一口炸物都像第一口般清爽",
             "氣泡酒的甜度能平衡炸物的鹹味",
-            "炸物的高溫會讓氣泡酒更加冰涼"
+            "氣泡能中和油炸食物中的反式脂肪"
           ],
           "correct": 1,
           "explanation": "氣泡的物理作用是清潔口腔表面，加上高酸度（化學溶解油脂感），共同創造「洗刷效果」。每口氣泡酒都能重置味蕾，讓下一口炸物顯得同樣輕盈酥脆。"
@@ -150,24 +150,24 @@
           "type": "single",
           "question": "Moscato d'Asti 最不適合搭配哪種甜點？",
           "options": [
-            "濃郁巧克力蛋糕——巧克力苦味放大甜酒甜膩感，且掩蓋細緻花果香",
             "草莓鮮奶油——果香互補，甜度平衡",
-            "義式奶酪 Pannacotta——輕量甜點與微氣泡相得益彰",
-            "水果塔——低糖水果塔與 Moscato 的甜度平衡"
+            "水果塔——低糖水果塔與 Moscato 的甜度平衡",
+            "濃郁巧克力蛋糕——巧克力苦味放大甜酒甜膩感，且掩蓋細緻花果香",
+            "義式奶酪 Pannacotta——輕量甜點與微氣泡相得益彰"
           ],
-          "correct": 0,
+          "correct": 2,
           "explanation": "Moscato d'Asti 是低酒精（5.5%）、細緻花果香的微氣泡甜酒，適合輕量甜點。濃郁巧克力蛋糕的強烈苦味會放大甜酒的甜膩感，並完全掩蓋 Moscato 細緻的花香與桃子果香——兩者強度嚴重不匹配。"
         },
         {
           "type": "single",
           "question": "為包含多種起司的拼盤選「萬用酒款」時，最佳策略是？",
           "options": [
-            "選擇 Barolo，強勁單寧能配合所有起司的濃郁感",
-            "選擇 Franciacorta Extra Brut 或 Barbera d'Alba，兼顧最多起司類型",
+            "選擇最便宜的酒，因為起司會壓過酒的細緻香氣",
             "選擇濃郁甜酒，讓甜度中和各種起司的鹹味",
-            "選擇最便宜的酒，因為起司會壓過酒的細緻香氣"
+            "選擇 Barolo，強勁單寧能配合所有起司的濃郁感",
+            "選擇 Franciacorta Extra Brut 或 Barbera d'Alba，兼顧最多起司類型"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "起司拼盤包含多種類型（新鮮/半硬質/硬質），需要「最大公約數」型酒款。Franciacorta Extra Brut（氣泡 + 高酸）能同時對應新鮮與半硬質起司；Barbera d'Alba（低單寧 + 高酸）不會被鮮味放大，能切割各類起司油脂。"
         }
       ]

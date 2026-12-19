@@ -5,21 +5,21 @@
     {
       "question": "DOCG 制度創立於哪一年？",
       "options": [
-        "1963",
-        "1980",
         "1992",
-        "2010"
+        "1963",
+        "2010",
+        "1980"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "DOCG 等級雖在 1963 年法規中已有規劃，首批 DOCG 於 1980 年授予：Brunello di Montalcino、Vino Nobile di Montepulciano、Barolo、Barbaresco；Chianti 則於 1984 年升格。"
     },
     {
       "question": "DOCG 和 DOC 最大的差異是什麼？",
       "options": [
-        "產量限制更嚴格",
         "陳年時間更長",
+        "價格更高",
         "更嚴格的檢測，並強制貼國家保證封條",
-        "價格更高"
+        "產量限制更嚴格"
       ],
       "answer": 2,
       "explanation": "DOC 與 DOCG 都須通過化學與感官檢驗，但 DOCG 的規範更嚴格（每批次裝瓶前檢測），並且必須在瓶頸貼上國家保證封條，這是兩者最主要的差異。"
@@ -27,21 +27,21 @@
     {
       "question": "DOCG 酒標上必須有什麼獨特標識？",
       "options": [
-        "金色標籤",
         "國家保證封條（Fascetta）",
+        "金色標籤",
         "生產者簽名",
         "MGA 標示"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "DOCG 酒款必須在瓶頸貼上帶有唯一序號的國家保證封條（Fascetta），由國家印製局印製，用於防偽與追溯；部分 DOC 也採用封條，但 DOCG 是強制的。"
     },
     {
       "question": "截至 2024 年，義大利共有多少個 DOCG？",
       "options": [
+        "100 個",
         "33 個",
-        "57 個",
         "77 個",
-        "100 個"
+        "57 個"
       ],
       "answer": 2,
       "explanation": "截至 2024 年，義大利約有 77 個 DOCG，其中 Piemonte 擁有最多。"
@@ -115,34 +115,34 @@
           "type": "single",
           "question": "DOCG 制度創立於哪一年？",
           "options": [
-            "1963",
             "1980",
+            "1963",
             "1992",
             "2010"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "DOCG 等級雖在 1963 年法規中已有規劃，首批 DOCG 於 1980 年授予：Brunello di Montalcino、Vino Nobile di Montepulciano、Barolo、Barbaresco；Chianti 則於 1984 年升格。"
         },
         {
           "type": "single",
           "question": "DOCG 和 DOC 最大的差異是什麼？",
           "options": [
-            "產量限制更嚴格",
             "陳年時間更長",
             "更嚴格的檢測，並強制貼國家保證封條",
-            "價格更高"
+            "價格更高",
+            "產量限制更嚴格"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "DOC 與 DOCG 都須通過化學與感官檢驗，但 DOCG 的規範更嚴格（每批次裝瓶前檢測），並且必須在瓶頸貼上國家保證封條，這是兩者最主要的差異。"
         },
         {
           "type": "single",
           "question": "DOCG 酒標上必須有什麼獨特標識？",
           "options": [
-            "金色標籤",
-            "國家保證封條（Fascetta）",
             "生產者簽名",
-            "MGA 標示"
+            "國家保證封條（Fascetta）",
+            "MGA 標示",
+            "金色標籤"
           ],
           "correct": 1,
           "explanation": "DOCG 酒款必須在瓶頸貼上帶有唯一序號的國家保證封條（Fascetta），由國家印製局印製，用於防偽與追溯；部分 DOC 也採用封條，但 DOCG 是強制的。"
@@ -151,12 +151,12 @@
           "type": "single",
           "question": "截至 2024 年，義大利共有多少個 DOCG？",
           "options": [
-            "33 個",
+            "100 個",
             "57 個",
-            "77 個",
-            "100 個"
+            "33 個",
+            "77 個"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "截至 2024 年，義大利約有 77 個 DOCG，其中 Piemonte 擁有最多。"
         },
         {
@@ -164,11 +164,11 @@
           "question": "Sassicaia 如何從 Vino da Tavola 升格取得法定保護地位？",
           "options": [
             "被列為 Chianti Classico DOCG",
-            "單獨設立 Bolgheri Sassicaia DOC（由單一酒莊獨享的 DOC）",
             "升格為 IGT 超級托斯卡納",
-            "申請為歐盟 GI 保護"
+            "申請為歐盟 GI 保護",
+            "單獨設立 Bolgheri Sassicaia DOC（由單一酒莊獨享的 DOC）"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Sassicaia 於 1994 年成為 Bolgheri DOC 下的 Sassicaia 子產區，2013 年再獨立為 Bolgheri Sassicaia DOC，是罕見由單一酒莊獨享的 DOC，確立了其法律地位。"
         }
       ]

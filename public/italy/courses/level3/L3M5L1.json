@@ -5,45 +5,45 @@
     {
       "question": "在義大利的葡萄酒生產模式中，哪一種模式貢獻了全國超過 50% 的總產量，是產業的基石？",
       "options": [
-        "獨立酒莊 (Azienda Agricola)",
-        "合作社 (Cantina Sociale)",
         "跨國烈酒集團",
-        "車庫酒莊 (Garage Wineries)"
+        "獨立酒莊 (Azienda Agricola)",
+        "車庫酒莊 (Garage Wineries)",
+        "合作社 (Cantina Sociale)"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "合作社 (Cantina Sociale) 匯集了眾多小農的葡萄進行統一釀造，佔義大利總產量的一半以上，特別是在 Trentino-Alto Adige 和 Sicily 等產區非常發達。"
     },
     {
       "question": "以「出口價值 (Value)」計算，哪一個國家是義大利葡萄酒最大的出口市場？",
       "options": [
-        "德國",
-        "英國",
         "中國",
-        "美國"
+        "美國",
+        "英國",
+        "德國"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "美國是義大利葡萄酒最大的價值市場，對高價位的 Super Tuscans、Barolo 以及受歡迎的 Prosecco 和 Pinot Grigio 有龐大的需求。"
     },
     {
       "question": "酒標上標示「Azienda Agricola」通常代表什麼意義？",
       "options": [
-        "由大型酒商收購散裝酒調配而成",
         "這是一款氣泡酒",
-        "獨立酒莊，使用自己種植的葡萄釀造並裝瓶",
-        "專門用於出口的廉價酒"
+        "由大型酒商收購散裝酒調配而成",
+        "專門用於出口的廉價酒",
+        "獨立酒莊，使用自己種植的葡萄釀造並裝瓶"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Azienda Agricola 意指「農業莊園」或獨立酒莊，代表該酒莊自己種植葡萄、釀造並裝瓶，通常與較高的品質控管和風土展現有關。"
     },
     {
       "question": "近年來，義大利葡萄酒產業面臨的內部市場挑戰主要為何？",
       "options": [
-        "國內人均葡萄酒消費量大幅下降",
-        "政府禁止在國內銷售葡萄酒",
         "義大利人只喝法國酒",
-        "葡萄園面積擴張過快導致供過於求"
+        "政府禁止在國內銷售葡萄酒",
+        "葡萄園面積擴張過快導致供過於求",
+        "國內人均葡萄酒消費量大幅下降"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "過去幾十年來，義大利國內的人均葡萄酒消費量大幅下降，年輕一代的飲酒習慣改變，迫使義大利酒業必須更加依賴出口市場。"
     }
   ],
@@ -96,24 +96,24 @@
           "type": "single",
           "question": "在義大利的葡萄酒生產模式中，哪一種模式貢獻了全國超過 50% 的總產量，是產業的基石？",
           "options": [
-            "獨立酒莊 (Azienda Agricola)",
             "合作社 (Cantina Sociale)",
+            "獨立酒莊 (Azienda Agricola)",
             "跨國烈酒集團",
             "車庫酒莊 (Garage Wineries)"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "合作社 (Cantina Sociale) 匯集了眾多小農的葡萄進行統一釀造，佔義大利總產量的一半以上，特別是在 Trentino-Alto Adige 和 Sicily 等產區非常發達。"
         },
         {
           "type": "single",
           "question": "以「出口價值 (Value)」計算，哪一個國家是義大利葡萄酒最大的出口市場？",
           "options": [
+            "美國",
             "德國",
-            "英國",
             "中國",
-            "美國"
+            "英國"
           ],
-          "correct": 3,
+          "correct": 0,
           "explanation": "美國是義大利葡萄酒最大的價值市場，對高價位的 Super Tuscans、Barolo 以及受歡迎的 Prosecco 和 Pinot Grigio 有龐大的需求。"
         },
         {
@@ -121,11 +121,11 @@
           "question": "酒標上標示「Azienda Agricola」通常代表什麼意義？",
           "options": [
             "由大型酒商收購散裝酒調配而成",
-            "這是一款氣泡酒",
             "獨立酒莊，使用自己種植的葡萄釀造並裝瓶",
+            "這是一款氣泡酒",
             "專門用於出口的廉價酒"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "Azienda Agricola 意指「農業莊園」或獨立酒莊，代表該酒莊自己種植葡萄、釀造並裝瓶，通常與較高的品質控管和風土展現有關。"
         },
         {
@@ -134,8 +134,8 @@
           "options": [
             "國內人均葡萄酒消費量大幅下降",
             "政府禁止在國內銷售葡萄酒",
-            "義大利人只喝法國酒",
-            "葡萄園面積擴張過快導致供過於求"
+            "葡萄園面積擴張過快導致供過於求",
+            "義大利人只喝法國酒"
           ],
           "correct": 0,
           "explanation": "過去幾十年來，義大利國內的人均葡萄酒消費量大幅下降，年輕一代的飲酒習慣改變，迫使義大利酒業必須更加依賴出口市場。"

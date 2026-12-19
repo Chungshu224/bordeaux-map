@@ -5,45 +5,45 @@
     {
       "question": "Alto Piemonte 的「Alto」反映了什麼地理特徵？",
       "options": [
+        "「Alta」是歷史地名，與海拔無關",
         "緯度偏北，是義大利最北的葡萄酒產區",
         "海拔較高，位於 Piemonte 北部山丘，靠近 Monte Rosa 阿爾卑斯山麓",
-        "地處高地台，高於 Barolo 和 Barbaresco",
-        "「Alta」是歷史地名，與海拔無關"
+        "地處高地台，高於 Barolo 和 Barbaresco"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Alto Piemonte（北皮埃蒙特）位於 Piemonte 大區北部，靠近 Monte Rosa 阿爾卑斯山麓，氣候更冷涼，土壤多為酸性的火山斑岩、冰磧土與海相砂土，這與南部 Barolo/Barbaresco 的鈣質泥灰岩截然不同，造就了 Nebbiolo 在這裡完全不同的風格。"
     },
     {
       "question": "Carema DOC 的「Carema 石柱」是什麼？",
       "options": [
         "古羅馬時代留下的建築遺址",
-        "葡萄藤攀爬的花崗岩石柱棚架，當地稱「Pilun」，兼具農業功能和文化景觀意義",
+        "酒桶陳年的石窖柱子",
         "現代藝術裝置，吸引旅遊",
-        "酒桶陳年的石窖柱子"
+        "葡萄藤攀爬的花崗岩石柱棚架，當地稱「Pilun」，兼具農業功能和文化景觀意義"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Carema 的傳統種植系統使用花崗岩石柱（當地語稱「Pilun」）搭建棚架讓藤蔓攀爬——石柱白天吸收陽光的熱量，夜晚緩慢釋放，幫助葡萄在寒冷的阿爾卑斯山麓達到完全成熟。這個系統既是農業智慧，也是 Carema 最具代表性的文化景觀。"
     },
     {
       "question": "Gattinara DOCG 和 Ghemme DOCG 被稱為什麼？",
       "options": [
-        "「Alto Piemonte 雙生 DOCG」",
+        "「Barbaresco 的兄弟產區」",
         "「北義雙星」",
         "「Barolo 的替代品」",
-        "「Barbaresco 的兄弟產區」"
+        "「Alto Piemonte 雙生 DOCG」"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Gattinara DOCG 和 Ghemme DOCG 被稱為「Alto Piemonte 雙生 DOCG」——兩者隔 Sesia 河相望，皆以 Nebbiolo（當地稱 Spanna）為核心，同樣是 Alto Piemonte 最高等級的 DOCG 認證，卻在知名度上遠遠落後於 Barolo/Barbaresco，是進階愛好者和精明收藏家的最愛。"
     },
     {
       "question": "Nervi-Conterno 在 Alto Piemonte 的意義是什麼？",
       "options": [
+        "Nervi-Conterno 是 Alto Piemonte 的葡萄酒公會名稱",
         "這是 Alto Piemonte 最古老的酒莊，成立於 1906 年",
         "Giacomo Conterno 酒莊（Barolo 最傳奇名廠）的 Roberto Conterno 於 2018 年收購 Nervi 酒莊，帶來超高關注度",
-        "Nervi 和 Conterno 是兩個競爭的 Gattinara 酒莊",
-        "Nervi-Conterno 是 Alto Piemonte 的葡萄酒公會名稱"
+        "Nervi 和 Conterno 是兩個競爭的 Gattinara 酒莊"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "2018 年，Barolo 最傳奇酒莊 Giacomo Conterno 的繼承人 Roberto Conterno 收購了 Gattinara 最老牌的 Nervi 酒莊，帶來國際媒體的強烈關注，也引發精品酒市場對整個 Alto Piemonte 的重新評估。"
     },
     {
@@ -60,20 +60,20 @@
     {
       "question": "Boca DOC 的 Le Piane 酒莊有什麼特殊意義？",
       "options": [
-        "它是 Boca DOC 面積最大的酒莊",
-        "瑞士人 Christoph Künzli 來到 Boca 創立 Le Piane，幾乎憑一己之力讓 Boca DOC 重回國際視野",
         "Le Piane 是 Boca 最古老的歷史酒莊，建立於 15 世紀",
-        "Le Piane 是義大利第一個獲得有機認證的 DOCG 酒莊"
+        "它是 Boca DOC 面積最大的酒莊",
+        "Le Piane 是義大利第一個獲得有機認證的 DOCG 酒莊",
+        "瑞士人 Christoph Künzli 來到 Boca 創立 Le Piane，幾乎憑一己之力讓 Boca DOC 重回國際視野"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "瑞士人 Christoph Künzli 於 1998 年起在 Boca 釀酒，接手老藤並創立 Le Piane 酒莊，幾乎以一己之力讓幾近消失的 Boca DOC 重回國際精品酒市場視野。他的旗艦 Boca（以 Nebbiolo 為主、搭配 Vespolina）成為產區的標竿代表。"
     },
     {
       "question": "Alto Piemonte 相比 Barolo/Barbaresco，對收藏家最大的吸引力是？",
       "options": [
-        "Alto Piemonte 的葡萄酒品質遠高於 Barolo",
-        "價格仍明顯低於 Barolo/Barbaresco，但同樣以 Nebbiolo 釀成並具長期陳年潛力，屬於「被低估」的產區",
         "Alto Piemonte 的葡萄酒可以更快成熟，不需要等待",
+        "價格仍明顯低於 Barolo/Barbaresco，但同樣以 Nebbiolo 釀成並具長期陳年潛力，屬於「被低估」的產區",
+        "Alto Piemonte 的葡萄酒品質遠高於 Barolo",
         "Alto Piemonte 的政府補貼使價格穩定"
       ],
       "answer": 1,
@@ -144,12 +144,12 @@
           "type": "single",
           "question": "Carema DOC 的花崗岩石柱棚架（Pilun）有什麼功能？",
           "options": [
-            "只是裝飾性景觀，沒有實際功能",
             "白天吸收陽光熱量、夜晚緩慢釋放，幫助葡萄在寒冷環境達到成熟",
-            "用於雨水收集和灌溉",
-            "支撐重型採收機械"
+            "只是裝飾性景觀，沒有實際功能",
+            "支撐重型採收機械",
+            "用於雨水收集和灌溉"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Carema 的花崗岩石柱（Pilun）在白天吸收大量陽光熱量，夜晚緩慢釋放熱能，幫助葡萄在阿爾卑斯邊境寒冷氣候下達到完全成熟。這是農業智慧與文化景觀的完美結合。"
         },
         {
@@ -157,11 +157,11 @@
           "question": "Gattinara DOCG 和 Ghemme DOCG 的主要風格差異是？",
           "options": [
             "Gattinara 是白酒，Ghemme 是紅酒",
+            "Ghemme 比 Gattinara 有更強的陳年潛力",
             "Gattinara Nebbiolo 比例更高（90%+），結構感更強；Ghemme 可用較多 Vespolina 與 Uva Rara，更圓潤易飲",
-            "兩者風格幾乎相同",
-            "Ghemme 比 Gattinara 有更強的陳年潛力"
+            "兩者風格幾乎相同"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Gattinara 要求 Nebbiolo 最低 90%，結構更強勁精緻；Ghemme 允許最多 15% 的 Vespolina 與 Uva Rara，辛香料感更突出且整體更圓潤，是 Alto Piemonte 的「易懂版」。"
         },
         {
@@ -169,35 +169,35 @@
           "question": "Nervi-Conterno 的成立背景是什麼？",
           "options": [
             "一位新移民在 Gattinara 創立的全新酒莊",
-            "Roberto Conterno（Barolo Monfortino）2018 年收購 Nervi 老牌酒莊，引爆國際市場對 Alto Piemonte 的重新評估",
             "義大利政府補助計畫支持的合作社酒莊",
-            "Nervi 家族與 Conterno 家族的世代聯姻創立的聯合品牌"
+            "Nervi 家族與 Conterno 家族的世代聯姻創立的聯合品牌",
+            "Roberto Conterno（Barolo Monfortino）2018 年收購 Nervi 老牌酒莊，引爆國際市場對 Alto Piemonte 的重新評估"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "2018 年，Barolo 最傳奇名廠 Giacomo Conterno 的掌門人 Roberto Conterno 收購 Gattinara 老牌 Nervi 酒莊（1906 年），更名為 Nervi-Conterno，引發全球精品酒市場對整個 Alto Piemonte 的重新評估。"
         },
         {
           "type": "single",
           "question": "Boca DOC 的 Le Piane 酒莊有什麼特殊故事？",
           "options": [
-            "是 Boca 最古老的貴族酒莊，建立於 1600 年代",
             "瑞士人 Christoph Künzli 1998 年起在 Boca 釀酒，幾乎憑一己之力復活近廢棄的 Boca DOC",
-            "是 Antoniolo 家族的第二品牌",
-            "是義大利第一個有機認證的 DOC 酒莊"
+            "是 Boca 最古老的貴族酒莊，建立於 1600 年代",
+            "是義大利第一個有機認證的 DOC 酒莊",
+            "是 Antoniolo 家族的第二品牌"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "1998 年起，瑞士人 Christoph Künzli 在 Boca 接手老藤並創立 Le Piane，幾乎以一己之力讓幾近消失的 Boca DOC 重回國際精品酒市場，他的 Boca 是產區標竿。"
         },
         {
           "type": "single",
           "question": "Lessona DOC 為何是「Alto Piemonte 最神秘的產區」？",
           "options": [
+            "因為它的位置在地圖上看不見",
             "因為它完全不對外銷售",
             "面積極小（約十公頃上下）、產量極少，在國際市場上極難見到",
-            "因為它的位置在地圖上看不見",
             "因為它的生產方法是機密"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Lessona DOC 面積極小（約十公頃上下），是義大利面積最小的 DOC 之一，產量極少，在國際市場上極難見到，使它成為 Alto Piemonte 最難找到的稀有產區。"
         },
         {
@@ -217,11 +217,11 @@
           "question": "Alto Piemonte 對收藏家的核心吸引力是？",
           "options": [
             "品質遠高於 Barolo，但市場尚未認識到",
+            "産量比 Barolo 更大，更容易取得",
             "頂級酒款價格明顯低於 Barolo，陳年潛力相近，屬於被低估的產區",
-            "義大利政府提供投資補貼",
-            "産量比 Barolo 更大，更容易取得"
+            "義大利政府提供投資補貼"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Gattinara Riserva 等 Alto Piemonte 頂級酒款的價格明顯低於同等品質的 Barolo Riserva，陳年潛力（15–25 年）卻相近。Nervi-Conterno 加入後更提供了強大的市場信號，使它成為精明收藏家眼中被低估的產區。"
         }
       ]

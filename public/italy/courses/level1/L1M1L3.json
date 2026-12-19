@@ -5,32 +5,32 @@
     {
       "question": "義大利約有多少百分比的土地是丘陵地形？",
       "options": [
+        "約 50%",
         "約 23%",
         "約 35%",
-        "約 42%",
-        "約 50%"
+        "約 42%"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "義大利約 42% 的土地為丘陵地形，這是最適合葡萄種植的地形。"
     },
     {
       "question": "義大利北部主要是什麼氣候類型？",
       "options": [
-        "地中海氣候",
         "大陸性氣候",
+        "地中海氣候",
         "海洋性氣候",
         "熱帶氣候"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "義大利北部（如 Piemonte）主要是大陸性氣候，冬冷夏熱，晝夜溫差大。"
     },
     {
       "question": "火山土壤最常見於義大利哪些產區？",
       "options": [
+        "Lombardy 和 Friuli",
         "Piemonte 和 Veneto",
-        "Toscana 和 Umbria",
         "Sicily 和 Campania",
-        "Lombardy 和 Friuli"
+        "Toscana 和 Umbria"
       ],
       "answer": 2,
       "explanation": "Sicily 的 Etna 火山和 Campania 的 Vesuvius 火山區域擁有豐富的火山土壤。"
@@ -97,26 +97,26 @@
           "type": "single",
           "question": "貫穿義大利半島全境的主要山脈是？",
           "options": [
-            "A. 阿爾卑斯山",
-            "B. 亞平寧山脈",
-            "C. 多洛米底山",
+            "A. 亞平寧山脈",
+            "B. 多洛米底山",
+            "C. 阿爾卑斯山",
             "D. 比利牛斯山"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "亞平寧山脈（Apennines）從北到南貫穿整個義大利半島，像脊骨一樣影響全國的氣候和排水條件，是義大利最重要的地理特徵。"
         },
         {
           "type": "multiple",
           "question": "以下哪些自然因素影響義大利葡萄酒的地區風格差異？（多選）",
           "options": [
-            "A. 緯度（南北溫度差）",
-            "B. 海拔高度",
-            "C. 酒莊的品牌知名度",
+            "A. 海拔高度",
+            "B. 酒莊的品牌知名度",
+            "C. 緯度（南北溫度差）",
             "D. 土壤類型"
           ],
           "correct": [
             0,
-            1,
+            2,
             3
           ],
           "explanation": "緯度決定基礎氣溫；海拔每升高 100 公尺降溫約 0.6°C；土壤影響葡萄的礦物感和酸度。品牌知名度是市場因素，不影響自然風土條件。"
@@ -125,12 +125,12 @@
           "type": "single",
           "question": "Etna 火山土壤對當地葡萄酒最主要的貢獻是？",
           "options": [
-            "A. 大量水分供給",
-            "B. 降低環境氣溫",
-            "C. 賦予獨特礦物感和火山岩風味",
-            "D. 增加日照時間"
+            "A. 降低環境氣溫",
+            "B. 賦予獨特礦物感和火山岩風味",
+            "C. 增加日照時間",
+            "D. 大量水分供給"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "Etna 的火山土富含礦物質，賦予 Nerello Mascalese 等葡萄酒獨特的礦物感和火山岩風味，是當地葡萄酒區別於其他產區的核心特徵。"
         },
         {
@@ -139,8 +139,8 @@
           "options": [
             "A. 全年高溫乾燥",
             "B. 四季分明，夏熱冬冷，典型有秋霧（Nebbia）",
-            "C. 年雨量極少，接近沙漠氣候",
-            "D. 受熱帶氣流主導"
+            "C. 受熱帶氣流主導",
+            "D. 年雨量極少，接近沙漠氣候"
           ],
           "correct": 1,
           "explanation": "北部大陸性氣候四季分明，夏熱冬冷。秋霧（Nebbia）是皮埃蒙特典型的氣候特徵，Nebbiolo 品種名字即源自於此，有助於緩慢成熟和風味複雜度。"
@@ -149,14 +149,14 @@
           "type": "multiple",
           "question": "以下哪些是義大利重要的優質土壤類型？（多選）",
           "options": [
-            "A. 石灰岩土（Calcareous）",
+            "A. 永凍土（Permafrost）",
             "B. 火山土（Volcanic）",
-            "C. 永凍土（Permafrost）",
+            "C. 石灰岩土（Calcareous）",
             "D. 黏土（Clay）"
           ],
           "correct": [
-            0,
             1,
+            2,
             3
           ],
           "explanation": "義大利土壤多樣：石灰岩（Barolo、Chianti）提供排水和礦物感；火山土（Etna）賦予獨特礦物風味；黏土（Chianti、Umbria）保水性好使葡萄飽滿。義大利無永凍土。"

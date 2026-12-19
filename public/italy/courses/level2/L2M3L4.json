@@ -6,44 +6,44 @@
       "question": "Cirò DOC 的傳說與什麼有關？",
       "options": [
         "羅馬皇帝",
-        "古希臘奧運選手",
+        "文藝復興藝術家",
         "中世紀騎士",
-        "文藝復興藝術家"
+        "古希臘奧運選手"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "古希臘時期的名酒 Krimisa 據說是頒給古代奧運優勝者的獎品，名稱可能源自位於今日 Cirò 一帶的希臘殖民地 Cremissa。"
     },
     {
       "question": "Gaglioppo 的特性是？",
       "options": [
-        "低酸、低單寧",
-        "高酸、高單寧",
+        "國際品種",
         "白葡萄品種",
-        "國際品種"
+        "高酸、高單寧",
+        "低酸、低單寧"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Gaglioppo 是義大利最古老的品種之一，被視為 Calabria 原生，是 Calabria 的招牌與主要紅葡萄，酸度與單寧都高。"
     },
     {
       "question": "Greco di Bianco DOC 生產什麼風格的酒？",
       "options": [
-        "乾型白酒",
-        "風乾甜白酒（Passito）",
         "氣泡酒",
-        "粉紅酒"
+        "乾型白酒",
+        "粉紅酒",
+        "風乾甜白酒（Passito）"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Greco di Bianco DOC 是 Bianco 村周邊小巧而有聲望的風乾甜白酒產區：最低 95% Greco Bianco，酒精最低 14%，甜味由清新酸度平衡。它不是乾型酒。"
     },
     {
       "question": "'Nduja 是什麼？",
       "options": [
-        "一種葡萄品種",
         "Calabria 超辣抹醬香腸",
+        "一個 DOC 產區",
         "一種甜點",
-        "一個 DOC 產區"
+        "一種葡萄品種"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "'Nduja 是 Calabria 的超辣可塗抹豬肉香腸，以大量 Calabria 辣椒調味，可塗麵包食用，搭配 Cirò Rosso 完美。"
     }
   ],
@@ -151,48 +151,48 @@
           "type": "single",
           "question": "Cirò DOC 的傳說與什麼有關？",
           "options": [
+            "中世紀騎士",
             "羅馬皇帝",
             "古希臘奧運選手",
-            "中世紀騎士",
             "文藝復興藝術家"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "古希臘時期的名酒 Krimisa 據說是頒給古代奧運優勝者的獎品，名稱可能源自位於今日 Cirò 一帶的希臘殖民地 Cremissa。"
         },
         {
           "type": "single",
           "question": "Gaglioppo 的特性是？",
           "options": [
-            "低酸、低單寧",
             "高酸、高單寧",
+            "低酸、低單寧",
             "白葡萄品種",
             "國際品種"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Gaglioppo 是義大利最古老的品種之一，被視為 Calabria 原生，是 Calabria 的招牌與主要紅葡萄，酸度與單寧都高。"
         },
         {
           "type": "single",
           "question": "Greco di Bianco DOC 生產什麼風格的酒？",
           "options": [
-            "乾型白酒",
             "風乾甜白酒（Passito）",
             "氣泡酒",
-            "粉紅酒"
+            "粉紅酒",
+            "乾型白酒"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Greco di Bianco DOC 是 Bianco 村周邊小巧而有聲望的風乾甜白酒產區：最低 95% Greco Bianco，酒精最低 14%，甜味由清新酸度平衡。它不是乾型酒。"
         },
         {
           "type": "single",
           "question": "'Nduja 是什麼？",
           "options": [
-            "一種葡萄品種",
             "Calabria 超辣抹醬香腸",
-            "一種甜點",
-            "一個 DOC 產區"
+            "一種葡萄品種",
+            "一個 DOC 產區",
+            "一種甜點"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "'Nduja 是 Calabria 的超辣可塗抹豬肉香腸，以大量 Calabria 辣椒調味，可塗麵包食用，搭配 Cirò Rosso 完美。"
         },
         {
@@ -200,32 +200,32 @@
           "question": "Cirò DOC 以哪個品種為主要原料？",
           "options": [
             "A. Nerello Mascalese",
-            "B. Gaglioppo",
-            "C. Greco Nero",
-            "D. Magliocco"
+            "B. Magliocco",
+            "C. Gaglioppo",
+            "D. Greco Nero"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Cirò 是 Calabria 最古老、產量最大的 DOC：Rosso 與 Rosato 最低 80% Gaglioppo，Bianco 最低 80% Greco Bianco。"
         },
         {
           "type": "single",
           "question": "Greco Bianco 與哪個品種基因相同？",
           "options": [
-            "A. Campania 的 Greco",
-            "B. Malvasia di Lipari",
-            "C. Trebbiano Toscano",
-            "D. Fiano"
+            "A. Fiano",
+            "B. Campania 的 Greco",
+            "C. Malvasia di Lipari",
+            "D. Trebbiano Toscano"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Greco Bianco（又稱 Greco Bianco di Gerace）與 Malvasia di Lipari 基因相同，與 Campania 的 Greco 是不同品種。"
         },
         {
           "type": "single",
           "question": "Cirò Rosso Riserva 最少需要陳年多久？",
           "options": [
-            "A. 1 年",
+            "A. 3 年",
             "B. 2 年",
-            "C. 3 年",
+            "C. 1 年",
             "D. 5 年"
           ],
           "correct": 1,
@@ -235,12 +235,12 @@
           "type": "single",
           "question": "古希臘移民給 Calabria 取的名字是？",
           "options": [
-            "A. Magna Graecia",
-            "B. Lucania",
-            "C. Oenotria（葡萄樹之地）",
-            "D. Trinacria"
+            "A. Lucania",
+            "B. Oenotria（葡萄樹之地）",
+            "C. Trinacria",
+            "D. Magna Graecia"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "古希臘移民稱 Calabria 為 Oenotria（Enotria），意為「葡萄樹之地」。"
         },
         {
@@ -259,12 +259,12 @@
           "type": "single",
           "question": "Cirò Classico 子產區包含哪些市鎮？",
           "options": [
-            "A. 只有 Cirò",
-            "B. Cirò 與 Cirò Marina",
-            "C. Cirò、Melissa 與 Crotone",
-            "D. 整個 Crotone 省"
+            "A. Cirò 與 Cirò Marina",
+            "B. 整個 Crotone 省",
+            "C. 只有 Cirò",
+            "D. Cirò、Melissa 與 Crotone"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Cirò Classico 子產區只包括 Cirò 與 Cirò Marina 兩個市鎮。"
         }
       ]

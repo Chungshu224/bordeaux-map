@@ -6,22 +6,22 @@
       "question": "Barolo Boys 革命始於哪一年代？",
       "options": [
         "1960年代",
-        "1970年代",
         "1980年代",
-        "1990年代"
+        "1990年代",
+        "1970年代"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Barolo Boys 革命始於 1980 年代，Elio Altare 等現代派釀酒師引入法國橡木桶和新技術，挑戰傳統派。"
     },
     {
       "question": "傳統派 Barolo 主要使用什麼橡木桶？",
       "options": [
-        "法國小桶（225L Barrique）",
-        "美國橡木桶",
         "斯拉沃尼亞大桶（20-100 HL Botti）",
+        "美國橡木桶",
+        "法國小桶（225L Barrique）",
         "不鏽鋼桶"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "傳統派使用大型斯拉沃尼亞橡木桶（Botti），容量 20-100 HL，幾乎不增添橡木香氣，保留純淨風土表達。"
     },
     {
@@ -29,19 +29,19 @@
       "options": [
         "Cannubi",
         "Brunate",
-        "Francia（Serralunga d'Alba 的 Cascina Francia）",
-        "Bussia"
+        "Bussia",
+        "Francia（Serralunga d'Alba 的 Cascina Francia）"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Monfortino 的葡萄來自 Giacomo Conterno 位於 Serralunga d'Alba 的 Cascina Francia 葡萄園（Francia MGA），是傳奇中的傳奇酒款；Vigna Rionda 則是 Serralunga 另一個獨立的 MGA。"
     },
     {
       "question": "盲品時，如何快速判斷傳統派 vs 現代派 Barolo？",
       "options": [
-        "看產區標示",
-        "觀察顏色深度和橡木影響",
         "品嚐酸度",
-        "聞花香"
+        "觀察顏色深度和橡木影響",
+        "聞花香",
+        "看產區標示"
       ],
       "answer": 1,
       "explanation": "顏色深度（傳統派較淺）和橡木影響（現代派有明顯香草、巧克力）是最直接的判斷依據。"
@@ -110,21 +110,21 @@
           "question": "Barolo Boys 革命始於哪一年代？",
           "options": [
             "1960年代",
-            "1970年代",
             "1980年代",
-            "1990年代"
+            "1990年代",
+            "1970年代"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "Barolo Boys 革命始於 1980 年代，Elio Altare 等現代派釀酒師引入法國橡木桶和新技術，挑戰傳統派。"
         },
         {
           "type": "single",
           "question": "傳統派 Barolo 主要使用什麼橡木桶？",
           "options": [
-            "法國小桶（225L Barrique）",
             "美國橡木桶",
+            "不鏽鋼桶",
             "斯拉沃尼亞大桶（20-100 HL Botti）",
-            "不鏽鋼桶"
+            "法國小桶（225L Barrique）"
           ],
           "correct": 2,
           "explanation": "傳統派使用大型斯拉沃尼亞橡木桶（Botti），容量 20-100 HL，幾乎不增添橡木香氣，保留純淨風土表達。"
@@ -133,36 +133,36 @@
           "type": "single",
           "question": "Giacomo Conterno Monfortino 的葡萄來自哪個 MGA？",
           "options": [
-            "Cannubi",
             "Brunate",
-            "Francia（Serralunga d'Alba 的 Cascina Francia）",
-            "Bussia"
+            "Bussia",
+            "Cannubi",
+            "Francia（Serralunga d'Alba 的 Cascina Francia）"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "Monfortino 的葡萄來自 Giacomo Conterno 位於 Serralunga d'Alba 的 Cascina Francia 葡萄園（Francia MGA），是傳奇中的傳奇酒款；Vigna Rionda 則是 Serralunga 另一個獨立的 MGA。"
         },
         {
           "type": "single",
           "question": "盲品時，如何快速判斷傳統派 vs 現代派 Barolo？",
           "options": [
-            "看產區標示",
             "觀察顏色深度和橡木影響",
             "品嚐酸度",
-            "聞花香"
+            "聞花香",
+            "看產區標示"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "顏色深度（傳統派較淺）和橡木影響（現代派有明顯香草、巧克力）是最直接的判斷依據。"
         },
         {
           "type": "single",
           "question": "Luciano Sandrone 釀酒風格近年的轉變是？",
           "options": [
+            "改為全程不鏽鋼桶",
             "從傳統派轉為現代派",
             "萃取與橡木使用更節制，走向融合派（Cannubi Boschis 更名為 Aleste）",
-            "改為全程不鏽鋼桶",
             "放棄單一園釀造"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Sandrone 一向以 500 公升法國 tonneau（介於小桶與大桶之間）培養；近年萃取更溫和、橡木更節制，旗艦 Cannubi Boschis 自 2013 年份起更名為 Aleste，展現從現代派走向融合派的趨勢。"
         }
       ]

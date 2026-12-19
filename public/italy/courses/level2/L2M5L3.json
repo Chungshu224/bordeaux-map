@@ -5,8 +5,8 @@
     {
       "question": "義大利葡萄酒全球出口量最大的單一市場是？",
       "options": [
-        "日本",
         "德國",
+        "日本",
         "美國",
         "中國"
       ],
@@ -18,8 +18,8 @@
       "options": [
         "羅馬與米蘭",
         "倫敦與紐約",
-        "東京與首爾",
-        "北京與上海"
+        "北京與上海",
+        "東京與首爾"
       ],
       "answer": 1,
       "explanation": "Christie's 與 Sotheby's 的主要葡萄酒拍賣中心在倫敦與紐約，Hart Davis Hart 則以芝加哥為基地。這三個城市構成全球頂級義大利葡萄酒的主要流通市場。"
@@ -27,10 +27,10 @@
     {
       "question": "Liv-ex Fine Wine 100 指數主要追蹤什麼？",
       "options": [
-        "超市葡萄酒的零售價格",
+        "酒莊農業土地的地產價格",
         "頂級精品葡萄酒的市場交易價格",
-        "義大利 Prosecco 的出口量",
-        "酒莊農業土地的地產價格"
+        "超市葡萄酒的零售價格",
+        "義大利 Prosecco 的出口量"
       ],
       "answer": 1,
       "explanation": "Liv-ex Fine Wine 100 是全球頂級精品葡萄酒市場的主要價格指數，追蹤 100 款頂級酒款的交易價格（含義大利 Barolo、Brunello），是觀察精品酒市場走勢的重要工具。"
@@ -38,34 +38,34 @@
     {
       "question": "亞洲市場中近年成長最快的義大利酒類是？",
       "options": [
+        "調味 Vermouth",
         "廉價餐酒（Vino da Tavola）",
-        "Barolo、Brunello 等頂級 DOCG 酒款",
         "Prosecco 氣泡酒",
-        "調味 Vermouth"
+        "Barolo、Brunello 等頂級 DOCG 酒款"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "隨著亞洲高淨值消費者（HNWI）增加，Barolo、Brunello 等頂級 DOCG 酒款在香港、新加坡、中國大陸的需求明顯成長，成為亞洲拍賣市場的主要標的。"
     },
     {
       "question": "Wine-Searcher 和 Vivino 對義大利葡萄酒投資者的主要用途是？",
       "options": [
+        "取代拍賣行的二手交易平台",
         "進行線上期酒申購的唯一平台",
-        "查詢全球市場現貨均價和歷史價格趨勢，作為買賣決策的數據參考",
         "只適合普通消費者找餐廳配酒，不適合投資用途",
-        "取代拍賣行的二手交易平台"
+        "查詢全球市場現貨均價和歷史價格趨勢，作為買賣決策的數據參考"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Wine-Searcher 整合全球大量零售商的報價，可查詢特定酒款的全球均價分佈和歷史價格曲線；Vivino 則提供用戶評分、市場趨勢和庫存分佈，兩者合用是投資者評估市場價值的免費數據工具。"
     },
     {
       "question": "台灣市場對義大利葡萄酒的特殊偏好是？",
       "options": [
-        "偏好廉價 Prosecco 和日常 Pinot Grigio",
         "偏好 Barolo、Brunello 等高陳年潛力酒款，以及 Amarone，愛好者以學習型收藏為主",
+        "偏好南義濃郁紅酒，不關注北義 DOCG",
         "只接受有機和天然酒，拒絕使用橡木桶的傳統款",
-        "偏好南義濃郁紅酒，不關注北義 DOCG"
+        "偏好廉價 Prosecco 和日常 Pinot Grigio"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "台灣義大利酒市場以高素養愛好者為主，WSET 等葡萄酒教育普及，消費者對 Barolo、Brunello、Amarone 等具陳年潛力的頂級酒款有強烈偏好，且有系統性學習和收藏習慣，是亞洲少數以「知識型購買」為主的市場。"
     },
     {
@@ -73,8 +73,8 @@
       "options": [
         "可以免費無限期儲存所有葡萄酒",
         "在保稅倉內轉售時可延遲關稅和增值稅，降低跨境流通成本",
-        "只有拍賣行才能使用保稅倉，個人不可申請",
-        "保稅倉儲存的酒款自動獲得 100% 真偽保證"
+        "保稅倉儲存的酒款自動獲得 100% 真偽保證",
+        "只有拍賣行才能使用保稅倉，個人不可申請"
       ],
       "answer": 1,
       "explanation": "保稅倉（Bonded Warehouse）是指貨物在未繳納進口關稅和增值稅前存放的專業倉庫。葡萄酒在保稅倉內轉手交易可以「貨物不出倉」的方式完成，延遲稅務義務，大幅降低跨境投資的交易成本，是頂級葡萄酒投資者的標準操作模式。"
@@ -147,45 +147,45 @@
           "question": "義大利葡萄酒全球出口量最大的單一市場是？",
           "options": [
             "日本",
-            "德國",
             "美國",
-            "中國"
+            "中國",
+            "德國"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "美國是義大利葡萄酒最大的出口市場，約佔義大利葡萄酒出口金額的四分之一。"
         },
         {
           "type": "single",
           "question": "國際頂級葡萄酒拍賣行的主要交易城市是？",
           "options": [
-            "羅馬與米蘭",
             "倫敦與紐約",
-            "東京與首爾",
-            "北京與上海"
+            "羅馬與米蘭",
+            "北京與上海",
+            "東京與首爾"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Christie's 與 Sotheby's 的主要葡萄酒拍賣中心在倫敦與紐約，Hart Davis Hart 則以芝加哥為基地。"
         },
         {
           "type": "single",
           "question": "Liv-ex Fine Wine 100 指數主要追蹤什麼？",
           "options": [
-            "超市葡萄酒的零售價格",
-            "頂級精品葡萄酒的市場交易價格",
             "義大利 Prosecco 的出口量",
-            "酒莊農業土地的地產價格"
+            "超市葡萄酒的零售價格",
+            "酒莊農業土地的地產價格",
+            "頂級精品葡萄酒的市場交易價格"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Liv-ex Fine Wine 100 追蹤 100 款頂級酒款的交易價格，是觀察精品酒市場走勢的重要工具。"
         },
         {
           "type": "single",
           "question": "亞洲市場中近年成長最快的義大利酒類是？",
           "options": [
-            "廉價餐酒（Vino da Tavola）",
+            "調味 Vermouth",
             "Barolo、Brunello 等頂級 DOCG 酒款",
             "Prosecco 氣泡酒",
-            "調味 Vermouth"
+            "廉價餐酒（Vino da Tavola）"
           ],
           "correct": 1,
           "explanation": "隨著亞洲高淨值消費者（HNWI）增加，Barolo、Brunello 等頂級 DOCG 酒款的需求明顯成長，是亞洲拍賣市場的主要標的。"
@@ -195,11 +195,11 @@
           "question": "OWC 在葡萄酒拍賣中代表什麼，為何重要？",
           "options": [
             "Open Wine Competition（開放葡萄酒競賽）",
-            "Original Wooden Case（原廠木箱），代表出處較可信",
             "Official Wine Certificate（官方酒款認證）",
+            "Original Wooden Case（原廠木箱），代表出處較可信",
             "Outstanding Wine Collection（精選酒款目錄）"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "OWC（Original Wooden Case）是酒莊原裝出貨的木箱，保留完整的 OWC 代表酒款較可能未被拆封轉手、出處可信，在拍賣市場較受青睞。"
         },
         {
@@ -208,10 +208,10 @@
           "options": [
             "關稅",
             "依酒精度計算的菸酒稅",
-            "營業稅",
-            "葡萄園土地稅"
+            "葡萄園土地稅",
+            "營業稅"
           ],
-          "correct": 3,
+          "correct": 2,
           "explanation": "進口葡萄酒需繳納關稅、依酒精度計算的菸酒稅與營業稅；葡萄園土地稅與進口無關。實際稅率應以財政部關務署的最新規定為準。"
         }
       ]

@@ -16,10 +16,10 @@
     {
       "question": "Aglianico del Vulture DOC 的「Vulture」是指什麼？",
       "options": [
-        "義大利語「禿鷹」，代表高品質",
+        "拉丁語「力量」，描述 Aglianico 的強勁結構",
         "Basilicata 的 Monte Vulture 死火山，Aglianico 葡萄種植於火山斜坡",
         "一位釀酒師的名字",
-        "拉丁語「力量」，描述 Aglianico 的強勁結構"
+        "義大利語「禿鷹」，代表高品質"
       ],
       "answer": 1,
       "explanation": "Vulture 是 Basilicata 大區境內的死火山 Monte Vulture（海拔 1,327m）。Aglianico 葡萄種植於火山斜坡（海拔 300-700m），火山土壤賦予這款酒獨特的礦物感和結構感。"
@@ -27,30 +27,30 @@
     {
       "question": "Gaglioppo 是哪個大區的代表性品種？",
       "options": [
-        "Campania",
+        "Sicilia",
         "Basilicata",
-        "Calabria",
-        "Sicilia"
+        "Campania",
+        "Calabria"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Gaglioppo 是義大利南端 Calabria 大區的代表品種，主要產區為 Cirò DOC（Calabria 最重要的 DOC）。Cirò 被認為是義大利最古老的葡萄酒之一，歷史可追溯至古希臘殖民時代。"
     },
     {
       "question": "Negroamaro 的名稱含義是什麼？",
       "options": [
         "「紅色苦味」，描述品種特性",
-        "「黑色苦澀」，以深色和明顯苦澀收尾著稱",
         "「南方黑色」，描述種植地區",
+        "「黑色苦澀」，以深色和明顯苦澀收尾著稱",
         "「古老黑色」，描述葡萄的歷史"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Negroamaro 的名稱常被解釋為「Negro（黑色）+ Amaro（苦澀）」，描述品種最大特色：深黑色的果皮和釀成酒後微苦的收尾；另一說則認為源自拉丁語 niger 與希臘語 mavros，兩者皆意為「黑」。"
     },
     {
       "question": "Primitivo 和 Zinfandel 的關係是什麼？",
       "options": [
-        "完全沒有關係，只是外形相似",
         "Zinfandel 是 Primitivo 的後代品種",
+        "完全沒有關係，只是外形相似",
         "兩者是同一品種，起源於克羅地亞（Tribidrag/Crljenak），分別在義大利和美國發展",
         "Primitivo 是 Zinfandel 的改良版本"
       ],
@@ -60,21 +60,21 @@
     {
       "question": "Nerello Mascalese 在 Etna DOC 釀造中，哪個地理因素是最關鍵的風土元素？",
       "options": [
-        "地中海海洋氣候帶來的溫暖",
         "埃特納火山的高海拔（500-1000m）和火山玄武岩土壤",
         "西西里島的低降雨量",
+        "地中海海洋氣候帶來的溫暖",
         "人工灌溉系統帶來的穩定水分"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Etna DOC 的核心優勢是埃特納火山的高海拔（500-1,000m），帶來冷涼氣候（晝夜溫差大）、超長的生長季，和富含礦物質的火山玄武岩土壤——這三者共同造就了 Nerello Mascalese 的輕盈優雅與深邃礦物感。"
     },
     {
       "question": "南義原生品種中，哪一個是 Puglia 種植最廣泛的品種之一，以飽滿深色和易飲著稱？",
       "options": [
-        "Gaglioppo",
+        "Nerello Cappuccio",
         "Primitivo",
         "Negroamaro",
-        "Nerello Cappuccio"
+        "Gaglioppo"
       ],
       "answer": 2,
       "explanation": "Negroamaro 是 Puglia 種植最廣泛的品種之一，主要產區 Salice Salentino DOC（薩蘭托半島），以深黑色澤、飽滿果味和苦澀收尾著稱，是 Puglia 大區的「量產主力」也是「精品代表」。"
@@ -139,22 +139,22 @@
           "type": "single",
           "question": "Nerello Mascalese 被稱為「義大利 Pinot Noir」的原因是？",
           "options": [
-            "它是 Pinot Noir 的基因後代",
             "輕盈優雅、細膩單寧和極強的火山風土表達力",
             "主要產於北義寒冷氣候",
-            "以氣泡酒聞名"
+            "以氣泡酒聞名",
+            "它是 Pinot Noir 的基因後代"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Nerello Mascalese 雖種植於南義西西里火山，卻展現類似布根地 Pinot Noir 的輕盈優雅——淺寶石紅、細膩單寧、高酸度和極強的火山風土表達力（礦物感），因此得名「義大利 Pinot Noir」。"
         },
         {
           "type": "single",
           "question": "Taurasi DOCG 和 Aglianico del Vulture DOC 的主要風格差異是？",
           "options": [
-            "完全相同，是同一產區的不同命名",
+            "Vulture 酒體更厚重，Taurasi 更輕盈",
             "Taurasi 更厚重、黑色水果 + 焦油；Aglianico del Vulture 更優雅、火山礦物感更突出",
             "Taurasi 是白酒產區，Vulture 是紅酒產區",
-            "Vulture 酒體更厚重，Taurasi 更輕盈"
+            "完全相同，是同一產區的不同命名"
           ],
           "correct": 1,
           "explanation": "Taurasi（Campania，黏土石灰岩）風格更厚重、黑色水果 + 焦油；Aglianico del Vulture（Basilicata，火山凝灰岩）風格更優雅、火山礦物煙燻感更突出——是同品種最精彩的風土對比之一。"
@@ -163,60 +163,60 @@
           "type": "single",
           "question": "Gaglioppo 的 Cirò DOC 有什麼歷史意義？",
           "options": [
-            "義大利第一個獲得 DOC 的葡萄酒",
             "義大利最大的葡萄酒產區",
-            "歷史超過 2,700 年的古希臘殖民時代葡萄酒，相傳是奧林匹克運動員的勝利之酒",
-            "義大利最貴的葡萄酒"
+            "義大利第一個獲得 DOC 的葡萄酒",
+            "義大利最貴的葡萄酒",
+            "歷史超過 2,700 年的古希臘殖民時代葡萄酒，相傳是奧林匹克運動員的勝利之酒"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "Cirò DOC 是義大利最古老的葡萄酒之一，古希臘殖民者（Magna Graecia）在 Calabria 海岸種植 Gaglioppo，歷史超過 2,700 年，相傳是古代奧林匹克運動員的勝利獎酒。"
         },
         {
           "type": "single",
           "question": "Primitivo 和 Zinfandel 是什麼關係？",
           "options": [
-            "完全不同的品種",
             "Zinfandel 是 Primitivo 的後代",
-            "兩者是同一品種，DNA 研究確認均源自克羅地亞 Tribidrag",
-            "Primitivo 是 Zinfandel 的改良品種"
+            "Primitivo 是 Zinfandel 的改良品種",
+            "完全不同的品種",
+            "兩者是同一品種，DNA 研究確認均源自克羅地亞 Tribidrag"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "1994 年 UC Davis DNA 比對證實 Primitivo（義大利 Puglia）和 Zinfandel（美國加州）是同一品種，2001 年追溯至克羅地亞的 Crljenak Kaštelanski（古名 Tribidrag）。"
         },
         {
           "type": "single",
           "question": "Greco di Tufo 和 Fiano di Avellino 最主要的風格差異是？",
           "options": [
+            "Greco 甜型，Fiano 干型",
             "Greco 是紅品種，Fiano 是白品種",
-            "Greco 礦物感強、硫磺燧石感；Fiano 圓潤奶滑、蜂蜜榛果",
             "兩者風格幾乎相同",
-            "Greco 甜型，Fiano 干型"
+            "Greco 礦物感強、硫磺燧石感；Fiano 圓潤奶滑、蜂蜜榛果"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Greco di Tufo DOCG 以凝灰岩土壤賦予礦物感和硫磺燧石氣息；Fiano di Avellino DOCG 以圓潤奶滑、蜂蜜和榛果著稱——兩者是 Campania 白酒雙雄，風格形成完美互補。"
         },
         {
           "type": "single",
           "question": "Negroamaro 名稱的含義和最著名的酒款類型是？",
           "options": [
-            "「南方黑色」；以紅酒聞名",
             "「黑色苦澀」；以 Rosato 粉紅酒聞名（Leone de Castris 的 Five Roses）",
-            "「古老黑色」；以甜型酒聞名",
-            "「濃縮黑色」；以氣泡酒聞名"
+            "「濃縮黑色」；以氣泡酒聞名",
+            "「南方黑色」；以紅酒聞名",
+            "「古老黑色」；以甜型酒聞名"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Negroamaro 的名稱常被解釋為「Negro（黑色）+ Amaro（苦澀）」；Leone de Castris 的 Five Roses Rosato（1943 年，常被稱為義大利第一款裝瓶銷售的粉紅酒）是這個品種最著名的代表款。"
         },
         {
           "type": "single",
           "question": "Etna DOC 近年國際聲譽快速上升的主要原因是？",
           "options": [
-            "義大利政府補貼",
-            "先驅生產者投入、國際酒評高度評價，加上老藤與 Contrada 風土的稀缺性",
             "埃特納火山爆發提升知名度",
-            "西西里島成為旅遊勝地帶動葡萄酒銷售"
+            "義大利政府補貼",
+            "西西里島成為旅遊勝地帶動葡萄酒銷售",
+            "先驅生產者投入、國際酒評高度評價，加上老藤與 Contrada 風土的稀缺性"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "2000 年代起，Cornelissen、Terre Nere、Passopisciaro 等先驅生產者投入，國際酒評的高度評價引爆收藏家關注；加上埃特納老藤（樹齡 60–100 年）的稀缺性，以及 2011 年起正式標示的 Contrada 風土，頂級酒款的價格明顯上升。"
         }
       ]

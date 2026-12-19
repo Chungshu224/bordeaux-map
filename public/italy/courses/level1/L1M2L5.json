@@ -5,10 +5,10 @@
     {
       "question": "Franciacorta DOCG 採用什麼釀造法？",
       "options": [
-        "Charmat 法（罐中發酵）",
+        "Ancestrale 法",
         "Metodo Classico（傳統香檳法）",
         "Asti 法",
-        "Ancestrale 法"
+        "Charmat 法（罐中發酵）"
       ],
       "answer": 1,
       "explanation": "Franciacorta 採用與香檳相同的傳統釀造法（Metodo Classico），瓶中二次發酵。"
@@ -16,32 +16,32 @@
     {
       "question": "Franciacorta Satèn 的特色是？",
       "options": [
+        "甜型氣泡酒",
         "加入紅葡萄",
         "以 Chardonnay 為主、氣壓較低、口感綿密",
-        "陳年 60 個月",
-        "甜型氣泡酒"
+        "陳年 60 個月"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Satèn 是 Franciacorta 獨有的白中白風格，只能做成 Brut，氣壓最高 5 大氣壓，氣泡更柔軟綿密。"
     },
     {
       "question": "Franciacorta Riserva 至少需要陳年多久？",
       "options": [
-        "18 個月",
-        "24 個月",
+        "60 個月",
         "30 個月",
-        "60 個月"
+        "24 個月",
+        "18 個月"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Franciacorta Riserva 需要至少 60 個月（5 年）的陳年，是最高等級的 Franciacorta。"
     },
     {
       "question": "Valtellina 產區主要使用哪個葡萄品種？",
       "options": [
-        "Sangiovese",
-        "Nebbiolo",
         "Barbera",
-        "Corvina"
+        "Nebbiolo",
+        "Corvina",
+        "Sangiovese"
       ],
       "answer": 1,
       "explanation": "Valtellina 以 Nebbiolo（當地稱 Chiavennasca）為主，三個法定產區都須至少 90%。"
@@ -50,20 +50,20 @@
       "question": "Sforzato di Valtellina 的釀造方式與下列哪個產區類似？",
       "options": [
         "Barolo",
-        "Amarone",
+        "Chianti Classico",
         "Brunello di Montalcino",
-        "Chianti Classico"
+        "Amarone"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Sforzato di Valtellina 以風乾葡萄釀造（appassimento），與 Veneto 的 Amarone 類似，但成品是不甜型，比 Amarone 力量較弱、更優雅。"
     },
     {
       "question": "Valtellina Superiore DOCG 的五個子區中，哪一個酒款最有結構、陳年潛力最高？",
       "options": [
-        "Grumello",
-        "Inferno",
         "Sassella",
-        "Valgella"
+        "Inferno",
+        "Valgella",
+        "Grumello"
       ],
       "answer": 1,
       "explanation": "Inferno 意為「地獄」，因陡峭多岩、氣候較熱；酒最有結構、單寧最強，陳年潛力最高。Valgella 則是面積最大的子區。"
@@ -181,26 +181,26 @@
           "type": "single",
           "question": "Franciacorta 為何被稱為「義大利的香檳」？",
           "options": [
-            "A. 產自靠近法國的地區",
-            "B. 使用 Pinot Nero/Chardonnay，採傳統法（瓶中二次發酵）",
-            "C. 是義大利最昂貴的葡萄酒",
-            "D. 使用 Champagne 這個名稱"
+            "A. 使用 Champagne 這個名稱",
+            "B. 產自靠近法國的地區",
+            "C. 使用 Pinot Nero/Chardonnay，採傳統法（瓶中二次發酵）",
+            "D. 是義大利最昂貴的葡萄酒"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Franciacorta 以 Chardonnay、Pinot Nero、Pinot Bianco 釀造，採 Metodo Classico（傳統法）在瓶中二次發酵，被公認為義大利最好的傳統法氣泡酒。"
         },
         {
           "type": "multiple",
           "question": "Franciacorta DOCG 的陳年規定包括哪些？（多選）",
           "options": [
-            "A. 無年份款至少 18 個月酒渣陳年",
-            "B. 年份款至少 30 個月酒渣陳年",
-            "C. 無年份款只需 6 個月",
+            "A. 無年份款只需 6 個月",
+            "B. 無年份款至少 18 個月酒渣陳年",
+            "C. 年份款至少 30 個月酒渣陳年",
             "D. Riserva 需要至少 60 個月"
           ],
           "correct": [
-            0,
             1,
+            2,
             3
           ],
           "explanation": "Franciacorta 的酒渣陳年要求：無年份 ≥ 18 個月（比香檳的 12 個月更長）、年份款 ≥ 30 個月、Riserva ≥ 60 個月。"
@@ -209,21 +209,21 @@
           "type": "single",
           "question": "Valtellina 產區的葡萄酒用什麼品種，當地稱它為什麼？",
           "options": [
-            "A. Sangiovese，當地稱 Prugnolo",
-            "B. Nebbiolo，當地稱 Chiavennasca",
-            "C. Barbera，當地稱 Bonarda",
-            "D. Montepulciano，當地稱 Cordisco"
+            "A. Nebbiolo，當地稱 Chiavennasca",
+            "B. Sangiovese，當地稱 Prugnolo",
+            "C. Montepulciano，當地稱 Cordisco",
+            "D. Barbera，當地稱 Bonarda"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Valtellina 以 Nebbiolo 為核心品種，當地稱為 Chiavennasca。三個法定產區都須至少 90% Chiavennasca，風格比 Barolo 更精瘦、香氣更奔放。"
         },
         {
           "type": "single",
           "question": "Sforzato di Valtellina DOCG 的特別之處是？",
           "options": [
-            "A. 普通 Nebbiolo 干型酒",
+            "A. 義大利最甜的氣泡酒",
             "B. 以風乾葡萄釀成不甜型紅酒，酒精度至少 14%",
-            "C. 義大利最甜的氣泡酒",
+            "C. 普通 Nebbiolo 干型酒",
             "D. 用 Chardonnay 釀的白酒"
           ],
           "correct": 1,
@@ -249,10 +249,10 @@
           "type": "single",
           "question": "Lombardia 種植面積最廣的葡萄品種是？",
           "options": [
-            "A. Chardonnay",
+            "A. Nebbiolo",
             "B. Pinot Nero",
             "C. Croatina",
-            "D. Nebbiolo"
+            "D. Chardonnay"
           ],
           "correct": 2,
           "explanation": "依 ISTAT 2010 年資料，Croatina（16%）是種植最廣的品種，其次是 Pinot Nero（13%）與 Chardonnay（12%）。Croatina 在 Oltrepò Pavese 被稱為 Bonarda。"
@@ -261,48 +261,48 @@
           "type": "single",
           "question": "關於 Franciacorta Satèn，下列何者正確？",
           "options": [
-            "A. 必須含至少 35% Pinot Nero",
-            "B. 只能做成 Brut，氣壓最高 5 大氣壓",
-            "C. 只需 18 個月酒渣陳年",
-            "D. 可以做成 Demi-Sec"
+            "A. 可以做成 Demi-Sec",
+            "B. 只需 18 個月酒渣陳年",
+            "C. 只能做成 Brut，氣壓最高 5 大氣壓",
+            "D. 必須含至少 35% Pinot Nero"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Satèn 是以 Chardonnay 為主的白中白，只能做成 Brut，氣壓最高 5 大氣壓（一般 Franciacorta 至少 6），無年份款至少 24 個月酒渣陳年。至少 35% Pinot Nero 是 Rosé 的規定。"
         },
         {
           "type": "single",
           "question": "Valtellina Superiore 五個子區中，哪一個面積最大、位置最東？",
           "options": [
-            "A. Sassella",
+            "A. Valgella",
             "B. Inferno",
             "C. Maroggia",
-            "D. Valgella"
+            "D. Sassella"
           ],
-          "correct": 3,
+          "correct": 0,
           "explanation": "Valgella 是面積最大、位置最東的子區，酒柔和、花香、早熟。Maroggia 則是最新（2002 年）也最小的子區。"
         },
         {
           "type": "single",
           "question": "義大利面積最小的 DOCG 是？",
           "options": [
-            "A. Moscato di Scanzo",
-            "B. Sforzato di Valtellina",
-            "C. Oltrepò Pavese Metodo Classico",
-            "D. Curtefranca"
+            "A. Curtefranca",
+            "B. Oltrepò Pavese Metodo Classico",
+            "C. Moscato di Scanzo",
+            "D. Sforzato di Valtellina"
           ],
-          "correct": 0,
+          "correct": 2,
           "explanation": "Moscato di Scanzo DOCG 僅限 Bergamo 東北方 Scanzorosciate 鎮周邊，是義大利面積最小的 DOCG，也是少數甜型紅 passito。Curtefranca 是 DOC。"
         },
         {
           "type": "single",
           "question": "Oltrepò Pavese Metodo Classico DOCG 至少須含多少 Pinot Nero？",
           "options": [
-            "A. 35%",
-            "B. 50%",
-            "C. 70%",
-            "D. 100%"
+            "A. 70%",
+            "B. 35%",
+            "C. 100%",
+            "D. 50%"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "至少 70% Pinot Nero，其餘最多 30% 可用 Chardonnay、Pinot Bianco 或 Pinot Grigio；至少 85% Pinot Nero 才可在酒標上標示「Pinot Nero」。"
         }
       ]

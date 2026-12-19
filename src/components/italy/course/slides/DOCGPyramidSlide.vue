@@ -100,7 +100,7 @@ const defaultTiers = [
     width: 80,
     color: '#C7B299',
     borderColor: '#A38E78',
-    count: '118 個 IGT',
+    count: '約 118 個 IGT',
     summary: '1992 年 Goria 法案建立的中間等級，相當於法國 IGP。允許更大的釀造彈性（國際品種、創新混釀），現代 Super Tuscan 多以此等級發行（如 Sassicaia 後期升 DOC）。',
     rules: [
       '須來自指定地理範圍（區域或大區）',
@@ -124,7 +124,7 @@ const defaultTiers = [
     width: 60,
     color: '#D4A574',
     borderColor: '#A87A48',
-    count: '334 個 DOC',
+    count: '約 330 個 DOC',
     summary: '1963 年建立，相當於法國 AOC。對產區、品種、產量、釀造法、最低酒精度有嚴格規定。是義大利中堅級別，許多經典酒款（Soave、Valpolicella、Chianti 部分）屬此等級。',
     rules: [
       '葡萄須 100% 來自指定 DOC 產區',
@@ -150,7 +150,7 @@ const defaultTiers = [
     width: 40,
     color: '#B8860B',
     borderColor: '#7B5C00',
-    count: '74 個 DOCG',
+    count: '約 77 個 DOCG',
     summary: '義大利最高等級，1980 年首批建立。每瓶酒頸需貼政府認證封條（粉紅色紅酒、淺綠色白酒）。每批次需經兩次官方品評。包括 Barolo、Brunello di Montalcino、Amarone、Chianti Classico 等所有義大利最知名酒款。',
     rules: [
       '所有 DOC 規範 + 更嚴格產量限制',

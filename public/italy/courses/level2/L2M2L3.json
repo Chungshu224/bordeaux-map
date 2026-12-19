@@ -5,32 +5,32 @@
     {
       "question": "Frascati 產自羅馬的哪個區域？",
       "options": [
-        "羅馬市中心",
         "Castelli Romani 火山丘陵",
         "Adriatic 海岸",
+        "羅馬市中心",
         "Alps 山區"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Frascati 產自羅馬東南方的 Castelli Romani（羅馬丘）火山丘陵地區。"
     },
     {
       "question": "Est! Est!! Est!!! di Montefiascone 的傳說中，僕人為何寫下三個「Est」？",
       "options": [
+        "產量很多",
         "酒非常貴",
-        "酒非常好喝",
         "酒館很大",
-        "產量很多"
+        "酒非常好喝"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "傳說中僕人 Martin 對 Montefiascone 的酒感到驚艷，寫下「Est! Est!! Est!!!」（是！是！是！）表達對酒的讚賞。"
     },
     {
       "question": "Lazio 唯一的紅酒 DOCG 是？",
       "options": [
-        "Frascati",
-        "Cesanese del Piglio",
         "Marino",
-        "Est! Est!! Est!!!"
+        "Cesanese del Piglio",
+        "Est! Est!! Est!!!",
+        "Frascati"
       ],
       "answer": 1,
       "explanation": "Cesanese del Piglio 在 2008 年升級為 DOCG，是 Lazio 唯一的紅酒 DOCG；最低 90% Cesanese Comune 和/或 Cesanese d’Affile。"
@@ -38,12 +38,12 @@
     {
       "question": "羅馬四大經典義大利麵中，Carbonara 最適合搭配哪種酒？",
       "options": [
-        "Brunello di Montalcino",
-        "Frascati Superiore",
         "Barolo",
-        "Amarone"
+        "Amarone",
+        "Frascati Superiore",
+        "Brunello di Montalcino"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Carbonara 的蛋黃和豬頰肉較油膩，Frascati Superiore 的酸度能切割油脂、清爽口腔。"
     }
   ],
@@ -156,22 +156,22 @@
           "type": "single",
           "question": "Frascati 產自羅馬的哪個區域？",
           "options": [
-            "羅馬市中心",
-            "Castelli Romani 火山丘陵",
             "Adriatic 海岸",
-            "Alps 山區"
+            "羅馬市中心",
+            "Alps 山區",
+            "Castelli Romani 火山丘陵"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Frascati 產自羅馬東南方的 Castelli Romani（羅馬丘）火山丘陵地區。"
         },
         {
           "type": "single",
           "question": "Est! Est!! Est!!! di Montefiascone 的傳說中，僕人為何寫下三個「Est」？",
           "options": [
-            "酒非常貴",
-            "酒非常好喝",
             "酒館很大",
-            "產量很多"
+            "酒非常好喝",
+            "產量很多",
+            "酒非常貴"
           ],
           "correct": 1,
           "explanation": "傳說中僕人 Martin 對 Montefiascone 的酒感到驚艷，寫下「Est! Est!! Est!!!」（是！是！是！）表達對酒的讚賞。"
@@ -180,12 +180,12 @@
           "type": "single",
           "question": "Lazio 唯一的紅酒 DOCG 是？",
           "options": [
-            "Frascati",
-            "Cesanese del Piglio",
+            "Est! Est!! Est!!!",
             "Marino",
-            "Est! Est!! Est!!!"
+            "Cesanese del Piglio",
+            "Frascati"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Cesanese del Piglio 在 2008 年升級為 DOCG，是 Lazio 唯一的紅酒 DOCG；最低 90% Cesanese Comune 和/或 Cesanese d’Affile。"
         },
         {
@@ -194,8 +194,8 @@
           "options": [
             "Brunello di Montalcino",
             "Frascati Superiore",
-            "Barolo",
-            "Amarone"
+            "Amarone",
+            "Barolo"
           ],
           "correct": 1,
           "explanation": "Carbonara 的蛋黃和豬頰肉較油膩，Frascati Superiore 的酸度能切割油脂、清爽口腔。"
@@ -204,8 +204,8 @@
           "type": "single",
           "question": "Frascati DOC 的主要產地位於哪個城市附近？",
           "options": [
-            "A. Napoli",
-            "B. Firenze",
+            "A. Firenze",
+            "B. Napoli",
             "C. Roma",
             "D. Siena"
           ],
@@ -216,12 +216,12 @@
           "type": "single",
           "question": "Lazio 種植最廣的 Malvasia 是哪一個？",
           "options": [
-            "A. Malvasia Bianca Lunga",
-            "B. Malvasia di Candia Aromatica",
-            "C. Malvasia Bianca di Candia",
-            "D. Malvasia del Lazio"
+            "A. Malvasia Bianca di Candia",
+            "B. Malvasia Bianca Lunga",
+            "C. Malvasia del Lazio",
+            "D. Malvasia di Candia Aromatica"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "Malvasia Bianca di Candia 是 Lazio 種植面積最大的品種：生長旺盛、產量高，酒質中性、酒體飽滿、酒精度高。Malvasia del Lazio 則被視為原生、品質更高。"
         },
         {
@@ -229,9 +229,9 @@
           "question": "Malvasia del Lazio 又被稱為什麼？",
           "options": [
             "A. Malvasia Puntinata",
-            "B. Malvasia Istriana",
-            "C. Malvasia Nera",
-            "D. Malvasia di Lipari"
+            "B. Malvasia Nera",
+            "C. Malvasia di Lipari",
+            "D. Malvasia Istriana"
           ],
           "correct": 0,
           "explanation": "Malvasia del Lazio 果皮上有深色斑點，因此又稱 Malvasia Puntinata（「帶點的」）；它是 Muscat of Alexandria 與 Schiava Grossa 的自然雜交。"
@@ -240,36 +240,36 @@
           "type": "single",
           "question": "Lazio 第一個獲得 DOC 的產區是？",
           "options": [
-            "A. Frascati",
-            "B. Est! Est!! Est!!! di Montefiascone",
-            "C. Cesanese del Piglio",
-            "D. Marino"
+            "A. Marino",
+            "B. Cesanese del Piglio",
+            "C. Est! Est!! Est!!! di Montefiascone",
+            "D. Frascati"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Est! Est!! Est!!! di Montefiascone 在 1966 年成為 Lazio 第一個 DOC；它只產白酒，以 Trebbiano Toscano 為主。"
         },
         {
           "type": "single",
           "question": "與 Frascati DOC 同一產區的甜酒 DOCG 是？",
           "options": [
-            "A. Aleatico di Gradoli",
+            "A. Cannellino di Frascati",
             "B. Frascati Superiore",
-            "C. Cannellino di Frascati",
+            "C. Aleatico di Gradoli",
             "D. Moscato di Terracina"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "Cannellino di Frascati DOCG 與 Frascati DOC 同一產區，傳統上以貴腐葡萄釀造，如今多為晚摘葡萄，甜美細緻、由酸度平衡。"
         },
         {
           "type": "single",
           "question": "關於 Frascati Superiore DOCG，以下哪一項正確？",
           "options": [
-            "A. 最低酒精度較高，但最高產量與 Frascati DOC 相同",
-            "B. 所有酒款都必須陳年至少 12 個月",
-            "C. 產量更低、酒精更高；只有 Riserva 須陳年至少 12 個月",
+            "A. 所有酒款都必須陳年至少 12 個月",
+            "B. 產量更低、酒精更高；只有 Riserva 須陳年至少 12 個月",
+            "C. 最低酒精度較高，但最高產量與 Frascati DOC 相同",
             "D. 只能使用 Trebbiano"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "Frascati Superiore DOCG 規範比 DOC 更嚴：最高產量更低、最低酒精度更高；只有 Riserva 須最少陳年 12 個月。"
         }
       ]

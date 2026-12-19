@@ -5,43 +5,43 @@
     {
       "question": "Liguria 最具代表性的白葡萄品種是？",
       "options": [
-        "Pinot Grigio",
-        "Trebbiano",
+        "Chardonnay",
         "Vermentino",
-        "Chardonnay"
+        "Pinot Grigio",
+        "Trebbiano"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Vermentino 佔 Liguria 種植面積 20% 以上，是種植最廣的品種，帶芳香草本、接骨木花、西洋梨與礦物鹹味尾韻。"
     },
     {
       "question": "Cinque Terre 五漁村的主要白葡萄品種是？",
       "options": [
-        "Vermentino",
-        "Bosco",
         "Pinot Grigio",
-        "Trebbiano"
+        "Trebbiano",
+        "Bosco",
+        "Vermentino"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Cinque Terre DOC 只產白酒，Bosco 至少 40%，Albarola 及/或 Vermentino 最多 40%；Bosco 賦予結構。"
     },
     {
       "question": "Sciacchetrà 是什麼類型的酒？",
       "options": [
-        "氣泡酒",
+        "橘酒",
         "紅酒",
-        "風乾甜白酒",
-        "橘酒"
+        "氣泡酒",
+        "風乾甜白酒"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Sciacchetrà 是 Cinque Terre 的風乾甜白酒，葡萄在通風架上逐漸脫水，最低酒精 13.5%，不得早於隔年 11 月上市。"
     },
     {
       "question": "Liguria 葡萄園的主要特色是？",
       "options": [
-        "平原地形",
+        "高海拔山區",
         "陡峭海岸梯田",
-        "火山土壤",
-        "高海拔山區"
+        "平原地形",
+        "火山土壤"
       ],
       "answer": 1,
       "explanation": "Liguria 沒有平地可種葡萄，葡萄園都在陡峭的海岸梯田或內陸坡地，因此被稱為「英雄式」葡萄種植。"
@@ -156,22 +156,22 @@
           "type": "single",
           "question": "Liguria 最具代表性的白葡萄品種是？",
           "options": [
-            "Pinot Grigio",
-            "Trebbiano",
             "Vermentino",
-            "Chardonnay"
+            "Chardonnay",
+            "Trebbiano",
+            "Pinot Grigio"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "Vermentino 佔 Liguria 種植面積 20% 以上，是種植最廣的品種，帶芳香草本、接骨木花、西洋梨與礦物鹹味尾韻。"
         },
         {
           "type": "single",
           "question": "Cinque Terre 五漁村的主要白葡萄品種是？",
           "options": [
-            "Vermentino",
-            "Bosco",
             "Pinot Grigio",
-            "Trebbiano"
+            "Bosco",
+            "Trebbiano",
+            "Vermentino"
           ],
           "correct": 1,
           "explanation": "Cinque Terre DOC 只產白酒，Bosco 至少 40%，Albarola 及/或 Vermentino 最多 40%；Bosco 賦予結構。"
@@ -181,32 +181,32 @@
           "question": "Sciacchetrà 是什麼類型的酒？",
           "options": [
             "氣泡酒",
-            "紅酒",
             "風乾甜白酒",
-            "橘酒"
+            "橘酒",
+            "紅酒"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "Sciacchetrà 是 Cinque Terre 的風乾甜白酒，葡萄在通風架上逐漸脫水，最低酒精 13.5%，不得早於隔年 11 月上市。"
         },
         {
           "type": "single",
           "question": "Liguria 葡萄園的主要特色是？",
           "options": [
-            "平原地形",
             "陡峭海岸梯田",
+            "平原地形",
             "火山土壤",
             "高海拔山區"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Liguria 沒有平地可種葡萄，葡萄園都在陡峭的海岸梯田或內陸坡地，因此被稱為「英雄式」葡萄種植。"
         },
         {
           "type": "single",
           "question": "Liguria 的 Vermentino 搭配哪類料理最佳？",
           "options": [
-            "A. 紅肉燉煮",
+            "A. 甜點與乳酪",
             "B. 海鮮與橄欖油料理",
-            "C. 甜點與乳酪",
+            "C. 紅肉燉煮",
             "D. 濃郁肉醬麵食"
           ],
           "correct": 1,
@@ -216,12 +216,12 @@
           "type": "single",
           "question": "Liguria 第一個獲得 DOC 的葡萄酒是？",
           "options": [
-            "A. Cinque Terre",
-            "B. Rossese di Dolceacqua",
-            "C. Colli di Luni",
-            "D. Riviera Ligure di Ponente"
+            "A. Colli di Luni",
+            "B. Riviera Ligure di Ponente",
+            "C. Cinque Terre",
+            "D. Rossese di Dolceacqua"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Rossese di Dolceacqua 在 1972 年成為 Liguria 第一個 DOC，拿破崙也曾表達讚賞。"
         },
         {
@@ -229,23 +229,23 @@
           "question": "DNA 研究證實 Rossese 與哪個品種基因相同？",
           "options": [
             "A. Grenache",
-            "B. Tibouren",
+            "B. Sangiovese",
             "C. Dolcetto",
-            "D. Sangiovese"
+            "D. Tibouren"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Rossese 與法國的 Tibouren 基因相同，但還無法確定它源自義大利還是法國。"
         },
         {
           "type": "single",
           "question": "Ormeasco 是哪個品種在 Liguria 的名稱？",
           "options": [
-            "A. Nebbiolo",
-            "B. Barbera",
-            "C. Dolcetto",
-            "D. Grenache"
+            "A. Barbera",
+            "B. Nebbiolo",
+            "C. Grenache",
+            "D. Dolcetto"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "Ormeasco 是 Dolcetto 在 Liguria 的名稱，用於 Ormeasco di Pornassio DOC，比 Piemonte 的 Dolcetto 更帶草本、更輕盈。"
         },
         {
@@ -253,9 +253,9 @@
           "question": "Colli di Luni DOC 與哪個大區共享？",
           "options": [
             "A. Piemonte",
-            "B. Emilia-Romagna",
+            "B. Lombardia",
             "C. Toscana",
-            "D. Lombardia"
+            "D. Emilia-Romagna"
           ],
           "correct": 2,
           "explanation": "Colli di Luni 是 Liguria 與 Toscana 共享的跨區 DOC，紅酒以 Sangiovese 為基底，Vermentino 至少 90%。"
@@ -266,8 +266,8 @@
           "options": [
             "A. Cinque Terre 的甜白酒",
             "B. Ormeasco di Pornassio 的粉紅酒",
-            "C. 一種梯田",
-            "D. Rossese 的 MGA"
+            "C. Rossese 的 MGA",
+            "D. 一種梯田"
           ],
           "correct": 1,
           "explanation": "Sciac-trà 是 Ormeasco di Pornassio 短暫浸皮的果香粉紅酒，不要與 Cinque Terre 的甜白酒 Sciacchetrà 混淆。"

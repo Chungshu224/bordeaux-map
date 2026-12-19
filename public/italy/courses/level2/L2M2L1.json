@@ -5,45 +5,45 @@
     {
       "question": "Verdicchio 的兩大 DOCG 中，哪個酒體更強、陳年潛力更佳？",
       "options": [
-        "Verdicchio dei Castelli di Jesi",
         "Verdicchio di Matelica",
-        "都一樣",
-        "兩者都不能陳年"
+        "Verdicchio dei Castelli di Jesi",
+        "兩者都不能陳年",
+        "都一樣"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Verdicchio di Matelica 位於內陸山谷，海拔更高，日夜溫差大，釀出的酒酸度更高、結構更強，陳年潛力更佳。"
     },
     {
       "question": "Cònero DOCG／Rosso Cònero DOC 主要使用哪個葡萄品種？",
       "options": [
-        "Sangiovese",
         "Montepulciano",
         "Nebbiolo",
-        "Barbera"
+        "Barbera",
+        "Sangiovese"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Cònero DOCG 與 Rosso Cònero DOC 都以最低 85% 的 Montepulciano 為主，可少量混入 Sangiovese；多數 Cònero Riserva 是 100% Montepulciano。"
     },
     {
       "question": "Verdicchio Riserva 陳年後會發展出什麼氣息？",
       "options": [
-        "巧克力",
-        "咖啡",
         "石油氣息（類似 Riesling）",
+        "咖啡",
+        "巧克力",
         "煙燻"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "頂級的 Verdicchio Riserva 能陳年 10-20 年，發展出蜂蜜、堅果、石油氣息，類似德國 Riesling 的陳年特徵。"
     },
     {
       "question": "Lacrima di Morro d'Alba 最大的特點是？",
       "options": [
-        "高單寧",
         "極芳香（紫羅蘭、玫瑰）",
         "高酒精度",
-        "能長期陳年"
+        "能長期陳年",
+        "高單寧"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Lacrima di Morro d'Alba 是義大利最芳香的紅葡萄品種之一，以濃郁的紫羅蘭、玫瑰、黑櫻桃香氣聞名。"
     }
   ],
@@ -211,21 +211,21 @@
           "type": "single",
           "question": "Verdicchio 的兩大 DOCG 中，哪個酒體更強、陳年潛力更佳？",
           "options": [
-            "Verdicchio dei Castelli di Jesi",
-            "Verdicchio di Matelica",
+            "兩者都不能陳年",
             "都一樣",
-            "兩者都不能陳年"
+            "Verdicchio dei Castelli di Jesi",
+            "Verdicchio di Matelica"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Verdicchio di Matelica 位於內陸山谷，海拔更高，日夜溫差大，釀出的酒酸度更高、結構更強，陳年潛力更佳。"
         },
         {
           "type": "single",
           "question": "Cònero DOCG／Rosso Cònero DOC 主要使用哪個葡萄品種？",
           "options": [
-            "Sangiovese",
-            "Montepulciano",
             "Nebbiolo",
+            "Montepulciano",
+            "Sangiovese",
             "Barbera"
           ],
           "correct": 1,
@@ -235,72 +235,72 @@
           "type": "single",
           "question": "Verdicchio Riserva 陳年後會發展出什麼氣息？",
           "options": [
-            "巧克力",
             "咖啡",
             "石油氣息（類似 Riesling）",
+            "巧克力",
             "煙燻"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "頂級的 Verdicchio Riserva 能陳年 10-20 年，發展出蜂蜜、堅果、石油氣息，類似德國 Riesling 的陳年特徵。"
         },
         {
           "type": "single",
           "question": "Lacrima di Morro d'Alba 最大的特點是？",
           "options": [
-            "高單寧",
             "極芳香（紫羅蘭、玫瑰）",
             "高酒精度",
+            "高單寧",
             "能長期陳年"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Lacrima di Morro d'Alba 是義大利最芳香的紅葡萄品種之一，以濃郁的紫羅蘭、玫瑰、黑櫻桃香氣聞名。"
         },
         {
           "type": "single",
           "question": "Castelli di Jesi Verdicchio Riserva DOCG 最少需陳年多久？",
           "options": [
-            "A. 6 個月",
-            "B. 12 個月",
-            "C. 18 個月",
-            "D. 24 個月"
+            "A. 18 個月",
+            "B. 24 個月",
+            "C. 6 個月",
+            "D. 12 個月"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "IWS：Castelli di Jesi Verdicchio Riserva DOCG 與 Verdicchio di Matelica Riserva DOCG 都需最少陳年 18 個月，常在木桶中陳年。"
         },
         {
           "type": "single",
           "question": "以下哪一個品種「不是」Marche 原生品種？",
           "options": [
-            "A. Passerina",
-            "B. Verdicchio",
-            "C. Pecorino",
-            "D. Lacrima"
+            "A. Pecorino",
+            "B. Lacrima",
+            "C. Passerina",
+            "D. Verdicchio"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Verdicchio 與 Veneto 的 Trebbiano di Soave、Turbiana 基因相同，因此不是 Marche 原生品種；Passerina、Pecorino、Lacrima 都是在地原生品種。"
         },
         {
           "type": "single",
           "question": "關於 Vernaccia di Serrapetrona DOCG，以下哪一項「錯誤」？",
           "options": [
-            "A. 是義大利唯一只生產紅色氣泡酒的 DOCG",
-            "B. 以傳統法（瓶中二次發酵）釀造",
-            "C. 一部分葡萄必須經過風乾",
-            "D. 要經過三次發酵"
+            "A. 以傳統法（瓶中二次發酵）釀造",
+            "B. 要經過三次發酵",
+            "C. 是義大利唯一只生產紅色氣泡酒的 DOCG",
+            "D. 一部分葡萄必須經過風乾"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Vernaccia di Serrapetrona DOCG 要求至少 40% 葡萄風乾並經三次發酵，但並不是以傳統法（瓶中二次發酵）釀造。"
         },
         {
           "type": "single",
           "question": "Offida Rosso DOCG 允許使用哪些品種？",
           "options": [
-            "A. Montepulciano 與 Sangiovese",
-            "B. 只能用 Montepulciano",
-            "C. Montepulciano 與 Cabernet Sauvignon",
-            "D. 只能用 Sangiovese"
+            "A. 只能用 Sangiovese",
+            "B. Montepulciano 與 Cabernet Sauvignon",
+            "C. 只能用 Montepulciano",
+            "D. Montepulciano 與 Sangiovese"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "Offida Rosso DOCG 以最低 85% Montepulciano 為主，可搭配 Cabernet Sauvignon；最少陳年 24 個月（含 12 個月木桶、3 個月瓶陳）。"
         },
         {
@@ -308,11 +308,11 @@
           "question": "關於 Matelica 產區，以下哪一項「錯誤」？",
           "options": [
             "A. 位於內陸",
-            "B. 氣候比 Castelli di Jesi 更大陸性、更冷涼",
-            "C. 位於東西走向的山谷",
-            "D. 位於 Castelli di Jesi 的西南方"
+            "B. 位於東西走向的山谷",
+            "C. 位於 Castelli di Jesi 的西南方",
+            "D. 氣候比 Castelli di Jesi 更大陸性、更冷涼"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "Matelica 位於 Marche 唯一南北走向（與海岸平行）的山谷；Marche 其他河谷大多是東西走向、垂直於海岸。"
         },
         {
@@ -320,9 +320,9 @@
           "question": "哪一家酒莊以雙耳陶罐（anfora）造型瓶讓 Verdicchio 走紅？",
           "options": [
             "A. Bucci",
-            "B. Garofoli",
+            "B. Umani Ronchi",
             "C. Fazi Battaglia",
-            "D. Umani Ronchi"
+            "D. Garofoli"
           ],
           "correct": 2,
           "explanation": "1950-60 年代，Fazi Battaglia 以 anfora 造型瓶讓 Verdicchio dei Castelli di Jesi 大受歡迎。"

@@ -79,36 +79,36 @@
           "type": "single",
           "question": "Franciacorta 在義大利高端料理中，最常見的搭配場景是？",
           "options": [
-            "A. 搭配甜型提拉米蘇甜點",
-            "B. 搭配生蠔、精緻海鮮，或作為全程晚宴配酒",
-            "C. 搭配飽滿燉牛肉",
-            "D. 搭配辣味卡拉布里亞香腸"
+            "A. 搭配辣味卡拉布里亞香腸",
+            "B. 搭配飽滿燉牛肉",
+            "C. 搭配甜型提拉米蘇甜點",
+            "D. 搭配生蠔、精緻海鮮，或作為全程晚宴配酒"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Franciacorta 的細膩氣泡和礦物感使它適合精緻海鮮（生蠔、龍蝦），且複雜度夠強，可以全程陪伴多道式晚宴。它是義大利版的「香檳功能」，而非甜點或濃郁料理的選擇。"
         },
         {
           "type": "single",
           "question": "Tuscany 的 Vin Santo 最傳統的在地甜點搭配是？",
           "options": [
-            "A. 提拉米蘇（Tiramisu）",
-            "B. Cannoli（西西里起司甜筒）",
-            "C. Cantucci 杏仁脆餅（浸入 Vin Santo 食用）",
-            "D. Panna Cotta（奶酪）"
+            "A. Panna Cotta（奶酪）",
+            "B. Cantucci 杏仁脆餅（浸入 Vin Santo 食用）",
+            "C. Cannoli（西西里起司甜筒）",
+            "D. 提拉米蘇（Tiramisu）"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "把 Cantucci 杏仁硬餅浸入 Vin Santo 是 Tuscany 最傳統的甜點文化——甜酒軟化硬餅，硬餅吸收甜酒的核果焦糖香氣，是在地飲食文化的純粹體現。"
         },
         {
           "type": "single",
           "question": "商務宴請選酒，以下哪個策略最正確？",
           "options": [
-            "A. 選最貴的 Barolo，展現品味",
-            "B. 選最奇特的橘酒，讓對方印象深刻",
-            "C. 選中性不帶爭議的酒款（如 Pinot Grigio、Soave），讓酒不搶話題",
-            "D. 只選甜酒，因為甜酒人人喜歡"
+            "A. 選最奇特的橘酒，讓對方印象深刻",
+            "B. 選最貴的 Barolo，展現品味",
+            "C. 只選甜酒，因為甜酒人人喜歡",
+            "D. 選中性不帶爭議的酒款（如 Pinot Grigio、Soave），讓酒不搶話題"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "商務場合的核心是「讓人際溝通順暢」，酒是背景而非主角。選過強勁或過特殊的酒款可能引發爭議或讓客人不適應。中性、大家都熟悉的酒款是最安全也最專業的選擇。"
         },
         {
@@ -127,15 +127,15 @@
           "type": "multiple",
           "question": "以下哪些關於甜酒配餐的說法是正確的？（多選）",
           "options": [
-            "A. Moscato d'Asti 可以配 Gorgonzola 藍紋起司（甜配鹹對比）",
-            "B. 甜酒永遠只能配甜點，不能配鹹食",
-            "C. Passito di Pantelleria 配西西里 Cannoli 甜點是在地傳統搭配",
-            "D. 微甜 Lambrusco 可以配帕爾瑪火腿（甜配鹹）"
+            "A. Passito di Pantelleria 配西西里 Cannoli 甜點是在地傳統搭配",
+            "B. 微甜 Lambrusco 可以配帕爾瑪火腿（甜配鹹）",
+            "C. Moscato d'Asti 可以配 Gorgonzola 藍紋起司（甜配鹹對比）",
+            "D. 甜酒永遠只能配甜點，不能配鹹食"
           ],
           "correct": [
             0,
-            2,
-            3
+            1,
+            2
           ],
           "explanation": "甜酒配鹹食是傳統智慧而非禁忌：Moscato 配 Gorgonzola（鹹甜對比）、Passito 配 Cannoli（在地搭配）、Lambrusco 微甜配火腿（甜度平衡鹹肥）都是正確的。只有「甜酒只能配甜點」這個說法是錯的——甜酒也能創造精彩的鹹甜對比搭配。"
         }
@@ -146,10 +146,10 @@
     {
       "question": "Franciacorta 最常見的高端搭配場景是？",
       "options": [
-        "配提拉米蘇",
+        "配辣香腸",
         "配生蠔、精緻海鮮或全程晚宴",
         "配燉牛肉",
-        "配辣香腸"
+        "配提拉米蘇"
       ],
       "answer": 1,
       "explanation": "Franciacorta 的細膩氣泡和礦物感使它適合精緻海鮮，且可全程陪伴多道式晚宴。"
@@ -157,12 +157,12 @@
     {
       "question": "Vin Santo 最傳統的在地甜點搭配是？",
       "options": [
-        "提拉米蘇",
-        "Cannoli",
         "Cantucci 杏仁脆餅浸入 Vin Santo",
+        "Cannoli",
+        "提拉米蘇",
         "Panna Cotta"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "把 Cantucci 浸入 Vin Santo 是 Tuscany 最純粹的在地甜點文化。"
     },
     {
@@ -179,12 +179,12 @@
     {
       "question": "關於甜酒配餐，以下哪個說法是錯的？",
       "options": [
-        "Moscato 可配 Gorgonzola 藍紋起司",
-        "甜酒只能配甜點，絕不能配鹹食",
         "微甜 Lambrusco 可配帕爾瑪火腿",
-        "Passito 配 Cannoli 是西西里傳統搭配"
+        "Passito 配 Cannoli 是西西里傳統搭配",
+        "Moscato 可配 Gorgonzola 藍紋起司",
+        "甜酒只能配甜點，絕不能配鹹食"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "甜酒配鹹食是傳統智慧，Moscato 配藍紋起司和微甜酒配火腿都是正確的搭配。"
     }
   ]

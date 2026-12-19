@@ -5,45 +5,45 @@
     {
       "question": "Molise 與 Abruzzo 的關係是？",
       "options": [
+        "兩者仍是同一個大區",
         "沒有關係",
-        "Molise 在 1963 年從 Abruzzo 分離獨立",
         "Abruzzo 從 Molise 分離",
-        "兩者仍是同一個大區"
+        "Molise 在 1963 年從 Abruzzo 分離獨立"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Molise 直到 1963 年才從 Abruzzo 分離成為獨立大區，這也是為什麼 Molise 品牌認知度較低的原因之一。"
     },
     {
       "question": "Tintilia 是什麼？",
       "options": [
-        "一種白葡萄品種",
         "Molise 的代表性紅葡萄品種",
         "一種甜點",
+        "一種白葡萄品種",
         "一個 DOC 產區"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Tintilia 是 Molise 的招牌紅葡萄，被視為原生（但沒有確切證據，也有人認為來自西班牙）；顏色深、酒體飽滿、酸度明顯、單寧細緻。"
     },
     {
       "question": "Molise 種植最廣的葡萄品種是？",
       "options": [
-        "Tintilia",
         "Trebbiano Abruzzese",
-        "Montepulciano",
-        "Aglianico"
+        "Tintilia",
+        "Aglianico",
+        "Montepulciano"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "受 Abruzzo 影響，Montepulciano 是 Molise 種植最廣的品種，紅葡萄佔 70% 以上；Trebbiano Abruzzese 則是種植最廣的白葡萄。"
     },
     {
       "question": "Molise 最知名的酒莊是？",
       "options": [
-        "Antinori",
-        "Gaja",
         "Di Majo Norante",
-        "Valentini"
+        "Valentini",
+        "Gaja",
+        "Antinori"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Di Majo Norante 位於靠近海岸的 Campomarino，是 Molise 最知名的酒莊，也是 IWS 測驗的考點。"
     }
   ],
@@ -151,44 +151,44 @@
           "type": "single",
           "question": "Molise 與 Abruzzo 的關係是？",
           "options": [
-            "沒有關係",
-            "Molise 在 1963 年從 Abruzzo 分離獨立",
             "Abruzzo 從 Molise 分離",
-            "兩者仍是同一個大區"
+            "沒有關係",
+            "兩者仍是同一個大區",
+            "Molise 在 1963 年從 Abruzzo 分離獨立"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Molise 直到 1963 年才從 Abruzzo 分離成為獨立大區，這也是為什麼 Molise 品牌認知度較低的原因之一。"
         },
         {
           "type": "single",
           "question": "Tintilia 是什麼？",
           "options": [
-            "一種白葡萄品種",
             "Molise 的代表性紅葡萄品種",
             "一種甜點",
-            "一個 DOC 產區"
+            "一個 DOC 產區",
+            "一種白葡萄品種"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Tintilia 是 Molise 的招牌紅葡萄，被視為原生（但沒有確切證據，也有人認為來自西班牙）；顏色深、酒體飽滿、酸度明顯、單寧細緻。"
         },
         {
           "type": "single",
           "question": "Molise 種植最廣的葡萄品種是？",
           "options": [
-            "Tintilia",
-            "Trebbiano Abruzzese",
             "Montepulciano",
-            "Aglianico"
+            "Tintilia",
+            "Aglianico",
+            "Trebbiano Abruzzese"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "受 Abruzzo 影響，Montepulciano 是 Molise 種植最廣的品種，紅葡萄佔 70% 以上；Trebbiano Abruzzese 則是種植最廣的白葡萄。"
         },
         {
           "type": "single",
           "question": "Molise 最知名的酒莊是？",
           "options": [
-            "Antinori",
             "Gaja",
+            "Antinori",
             "Di Majo Norante",
             "Valentini"
           ],
@@ -199,10 +199,10 @@
           "type": "single",
           "question": "Molise 最重要的原生品種是？",
           "options": [
-            "A. Aglianico",
+            "A. Greco",
             "B. Tintilia",
-            "C. Primitivo",
-            "D. Greco"
+            "C. Aglianico",
+            "D. Primitivo"
           ],
           "correct": 1,
           "explanation": "Tintilia 是 Molise 最具代表性的原生紅葡萄，專屬的 Tintilia del Molise DOC 要求最低 95% Tintilia。"
@@ -212,11 +212,11 @@
           "question": "Tintilia del Molise DOC 的規範是？",
           "options": [
             "A. 最低 85% Tintilia，Riserva 1 年",
-            "B. 最低 95% Tintilia，Riserva 最少 2 年",
+            "B. 100% Tintilia，沒有 Riserva",
             "C. 最低 60% Tintilia，與 Montepulciano 混釀",
-            "D. 100% Tintilia，沒有 Riserva"
+            "D. 最低 95% Tintilia，Riserva 最少 2 年"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Tintilia del Molise DOC 是 2011 年設立的較新 DOC：最低 95% Tintilia，Riserva 最少陳年 2 年。"
         },
         {
@@ -224,8 +224,8 @@
           "question": "哪個 DOC 幾乎涵蓋整個 Molise，產量也最大？",
           "options": [
             "A. Biferno",
-            "B. Pentro di Isernia",
-            "C. Tintilia del Molise",
+            "B. Tintilia del Molise",
+            "C. Pentro di Isernia",
             "D. Molise DOC"
           ],
           "correct": 3,
@@ -235,22 +235,22 @@
           "type": "single",
           "question": "想找以 Trebbiano Toscano 為主的白酒混釀，最可能來自哪個 DOC？",
           "options": [
-            "A. Biferno",
-            "B. Tintilia del Molise",
-            "C. Pentro di Isernia",
-            "D. Molise DOC"
+            "A. Tintilia del Molise",
+            "B. Pentro di Isernia",
+            "C. Molise DOC",
+            "D. Biferno"
           ],
-          "correct": 0,
+          "correct": 3,
           "explanation": "Biferno DOC 以 Molise 主要河流 Biferno 河為名，白酒以 Trebbiano Toscano 為主；想找單一品種 Cabernet Sauvignon 則看 Molise DOC，單一品種 Tintilia 則看 Tintilia del Molise DOC。"
         },
         {
           "type": "single",
           "question": "Molise 的地形以什麼為主？",
           "options": [
-            "A. 寬廣平原",
+            "A. 沙灘",
             "B. 山地",
-            "C. 丘陵",
-            "D. 沙灘"
+            "C. 寬廣平原",
+            "D. 丘陵"
           ],
           "correct": 1,
           "explanation": "Molise 位於南 Apennine 山脈東側，地形以山地為主，只有一小段 Adriatic 海岸線；沿海土壤為砂與黏土，內陸為石灰岩與泥灰岩。"
@@ -259,12 +259,12 @@
           "type": "single",
           "question": "Molise 的傳統整枝系統是？",
           "options": [
-            "A. Alberello",
-            "B. Guyot",
-            "C. Pergola Abruzzese",
-            "D. Sylvoz"
+            "A. Guyot",
+            "B. Pergola Abruzzese",
+            "C. Sylvoz",
+            "D. Alberello"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "受 Abruzzo 影響，Molise 的傳統整枝系統是 Pergola Abruzzese 棚架；新葡萄園多採 Cordone Speronato。"
         }
       ]

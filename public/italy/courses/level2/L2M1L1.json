@@ -6,44 +6,44 @@
       "question": "根據 DNA 研究，Termeno/Tramin 種植了幾百年的「Traminer」其實是哪個品種？",
       "options": [
         "Gewürztraminer",
-        "Savagnin Blanc",
+        "Sylvaner",
         "Riesling",
-        "Sylvaner"
+        "Savagnin Blanc"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Traminer 長久以來被認為源自 Termeno/Tramin，但這裡種了幾百年的其實是 Savagnin Blanc；Gewürztraminer 是它帶芳香、粉紅果皮的突變（Savagnin Rose）。Alto Adige 今天只種 Gewürztraminer。"
     },
     {
       "question": "Trento DOC 採用什麼釀造法？",
       "options": [
-        "Charmat 法",
-        "Metodo Classico（傳統香檳法）",
+        "Transfer 法",
         "Asti 法",
-        "Transfer 法"
+        "Metodo Classico（傳統香檳法）",
+        "Charmat 法"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Trento DOC 涵蓋 Trentino 所有的傳統法（Metodo Classico）氣泡酒，1993 年成立，是義大利第一個專門用於傳統法氣泡酒的 DOC。"
     },
     {
       "question": "Trentino 最具代表性的紅葡萄品種是？",
       "options": [
-        "Nebbiolo",
-        "Sangiovese",
         "Teroldego",
+        "Sangiovese",
+        "Nebbiolo",
         "Corvina"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Teroldego 被稱為「Trentino 的王子」，是 Trentino 最重要的紅葡萄，原生於 Campo Rotaliano；Teroldego Rotaliano DOC 為 100% Teroldego。"
     },
     {
       "question": "Alto Adige 在 1919 年之前屬於哪個帝國？",
       "options": [
-        "羅馬帝國",
         "拜占庭帝國",
         "奧匈帝國",
-        "神聖羅馬帝國"
+        "神聖羅馬帝國",
+        "羅馬帝國"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Alto Adige 自 14 世紀起歸 Habsburg 王室，一直與奧地利相連，直到第一次世界大戰結束，1919 年割讓給義大利王國。"
     }
   ],
@@ -166,12 +166,12 @@
           "type": "single",
           "question": "根據 DNA 研究，Termeno/Tramin 種植了幾百年的「Traminer」其實是哪個品種？",
           "options": [
+            "Riesling",
             "Gewürztraminer",
             "Savagnin Blanc",
-            "Riesling",
             "Sylvaner"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Traminer 長久以來被認為源自 Termeno/Tramin，但這裡種了幾百年的其實是 Savagnin Blanc；Gewürztraminer 是它帶芳香、粉紅果皮的突變（Savagnin Rose）。Alto Adige 今天只種 Gewürztraminer。"
         },
         {
@@ -179,59 +179,59 @@
           "question": "Trento DOC 採用什麼釀造法？",
           "options": [
             "Charmat 法",
+            "Transfer 法",
             "Metodo Classico（傳統香檳法）",
-            "Asti 法",
-            "Transfer 法"
+            "Asti 法"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Trento DOC 涵蓋 Trentino 所有的傳統法（Metodo Classico）氣泡酒，1993 年成立，是義大利第一個專門用於傳統法氣泡酒的 DOC。"
         },
         {
           "type": "single",
           "question": "Trentino 最具代表性的紅葡萄品種是？",
           "options": [
-            "Nebbiolo",
             "Sangiovese",
             "Teroldego",
+            "Nebbiolo",
             "Corvina"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "Teroldego 被稱為「Trentino 的王子」，是 Trentino 最重要的紅葡萄，原生於 Campo Rotaliano；Teroldego Rotaliano DOC 為 100% Teroldego。"
         },
         {
           "type": "single",
           "question": "Alto Adige 在 1919 年之前屬於哪個帝國？",
           "options": [
-            "羅馬帝國",
-            "拜占庭帝國",
+            "神聖羅馬帝國",
             "奧匈帝國",
-            "神聖羅馬帝國"
+            "拜占庭帝國",
+            "羅馬帝國"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "Alto Adige 自 14 世紀起歸 Habsburg 王室，一直與奧地利相連，直到第一次世界大戰結束，1919 年割讓給義大利王國。"
         },
         {
           "type": "single",
           "question": "Trento DOC Riserva 至少要在酒渣上陳年多久？",
           "options": [
-            "A. 15 個月",
+            "A. 60 個月",
             "B. 24 個月",
-            "C. 36 個月",
-            "D. 60 個月"
+            "C. 15 個月",
+            "D. 36 個月"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "Trento DOC 無年份至少 15 個月、年份（millesimato）至少 24 個月、Riserva（必須是年份酒）至少 36 個月。"
         },
         {
           "type": "single",
           "question": "Valle Isarco/Eisacktal 的主要土壤是？",
           "options": [
-            "A. 石灰岩與白堊土",
-            "B. 風化片岩、片麻岩與板岩",
-            "C. 火山玄武岩",
-            "D. 海相黏土"
+            "A. 風化片岩、片麻岩與板岩",
+            "B. 火山玄武岩",
+            "C. 海相黏土",
+            "D. 石灰岩與白堊土"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Valle Isarco 以富含雲母與石英的風化片岩、片麻岩與板岩為主；石灰岩與白雲岩在南部的 Bassa Atesina。"
         },
         {
@@ -239,9 +239,9 @@
           "question": "Santa Maddalena/St. Magdalener 專門生產哪個品種？",
           "options": [
             "A. Lagrein",
-            "B. Pinot Nero",
+            "B. Teroldego",
             "C. Schiava",
-            "D. Teroldego"
+            "D. Pinot Nero"
           ],
           "correct": 2,
           "explanation": "Santa Maddalena 位於 Bolzano 北側山坡，是 Alto Adige DOC 的副產區，被視為 Schiava 的歷史家鄉與最具聲望的產區。"
@@ -251,35 +251,35 @@
           "question": "Trentino 與 Alto Adige 的主要傳統整枝法是？",
           "options": [
             "A. Alberello",
-            "B. Pergola Trentina",
-            "C. Tendone",
-            "D. Sylvoz"
+            "B. Sylvoz",
+            "C. Pergola Trentina",
+            "D. Tendone"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Pergola Trentina 是當地傳統的棚架式整枝；1990 年代起 Guyot 等垂直整枝越來越常見。"
         },
         {
           "type": "single",
           "question": "Trentino Vino Santo 使用哪個品種釀造？",
           "options": [
-            "A. Moscato Giallo",
-            "B. Nosiola",
+            "A. Trebbiano",
+            "B. Moscato Giallo",
             "C. Müller Thurgau",
-            "D. Trebbiano"
+            "D. Nosiola"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Vino Santo 以 Nosiola 釀造：葡萄在通風的高處房間風乾 5-6 個月並感染貴腐菌，至少陳年 3 年，多數生產者陳年 7-10 年。"
         },
         {
           "type": "single",
           "question": "根據 DNA 研究，Lagrein 與哪個品種有親子關係？",
           "options": [
-            "A. Teroldego",
-            "B. Pinot Nero",
-            "C. Schiava",
-            "D. Marzemino"
+            "A. Pinot Nero",
+            "B. Marzemino",
+            "C. Teroldego",
+            "D. Schiava"
           ],
-          "correct": 0,
+          "correct": 2,
           "explanation": "DNA 研究證實 Lagrein 是 Teroldego 的後代；Teroldego 則與 Syrah 的親本 Dureza 有親緣關係。"
         }
       ]

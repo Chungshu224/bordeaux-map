@@ -5,43 +5,43 @@
     {
       "question": "Montepulciano d'Abruzzo 與 Vino Nobile di Montepulciano 的差別是？",
       "options": [
-        "相同酒款，不同名稱",
         "品種和產區都不同",
         "只有產區不同",
+        "相同酒款，不同名稱",
         "只有陳年時間不同"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Montepulciano d'Abruzzo 使用 Montepulciano 品種，產自 Abruzzo；Vino Nobile di Montepulciano 使用 Sangiovese 品種，產自 Tuscany。"
     },
     {
       "question": "Montepulciano d'Abruzzo 的最高品質分級是？",
       "options": [
-        "Classico",
-        "Superiore",
+        "Gran Selezione",
         "Colline Teramane DOCG",
-        "Gran Selezione"
+        "Superiore",
+        "Classico"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Montepulciano d'Abruzzo Colline Teramane 在 2003 年升級為 DOCG：最低 90% Montepulciano，最少陳年 1 年、Riserva 3 年。Abruzzo 的另一個 DOCG 是 2019 年的 Terre Tollesi / Tullum。"
     },
     {
       "question": "Cerasuolo d'Abruzzo 的特點是？",
       "options": [
+        "深色粉紅酒（用 Montepulciano 釀造）",
         "甜型白酒",
         "加烈酒",
-        "深色粉紅酒（用 Montepulciano 釀造）",
         "氣泡酒"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Cerasuolo 源自方言 cerasa（櫻桃），以最低 85% Montepulciano 釀成，顏色比一般粉紅酒更深，風格複雜、鹹鮮、有結構。它是靜態粉紅酒，不是氣泡酒。"
     },
     {
       "question": "Trebbiano d'Abruzzo 與 Trebbiano Toscano 的關係是？",
       "options": [
-        "相同品種",
+        "Trebbiano Toscano 不能用於 Trebbiano d'Abruzzo",
         "不同品種，但常被混淆且常混植",
         "Trebbiano Abruzzese 就是 Bombino Bianco",
-        "Trebbiano Toscano 不能用於 Trebbiano d'Abruzzo"
+        "相同品種"
       ],
       "answer": 1,
       "explanation": "Trebbiano Abruzzese 與 Trebbiano Toscano 是不同品種，但常被混淆，也常與 Bombino Bianco 混植；Trebbiano d'Abruzzo DOC 允許三者（合計最低 85%）。Trebbiano Abruzzese 過去被認為與 Bombino Bianco 相同，其實不然。"
@@ -157,10 +157,10 @@
           "type": "single",
           "question": "Montepulciano d'Abruzzo 與 Vino Nobile di Montepulciano 的差別是？",
           "options": [
-            "相同酒款，不同名稱",
+            "只有陳年時間不同",
             "品種和產區都不同",
-            "只有產區不同",
-            "只有陳年時間不同"
+            "相同酒款，不同名稱",
+            "只有產區不同"
           ],
           "correct": 1,
           "explanation": "Montepulciano d'Abruzzo 使用 Montepulciano 品種，產自 Abruzzo；Vino Nobile di Montepulciano 使用 Sangiovese 品種，產自 Tuscany。"
@@ -169,20 +169,20 @@
           "type": "single",
           "question": "Montepulciano d'Abruzzo 的最高品質分級是？",
           "options": [
+            "Colline Teramane DOCG",
             "Classico",
             "Superiore",
-            "Colline Teramane DOCG",
             "Gran Selezione"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "Montepulciano d'Abruzzo Colline Teramane 在 2003 年升級為 DOCG：最低 90% Montepulciano，最少陳年 1 年、Riserva 3 年。Abruzzo 的另一個 DOCG 是 2019 年的 Terre Tollesi / Tullum。"
         },
         {
           "type": "single",
           "question": "Cerasuolo d'Abruzzo 的特點是？",
           "options": [
-            "甜型白酒",
             "加烈酒",
+            "甜型白酒",
             "深色粉紅酒（用 Montepulciano 釀造）",
             "氣泡酒"
           ],
@@ -194,11 +194,11 @@
           "question": "Trebbiano d'Abruzzo 與 Trebbiano Toscano 的關係是？",
           "options": [
             "相同品種",
+            "Trebbiano Toscano 不能用於 Trebbiano d'Abruzzo",
             "不同品種，但常被混淆且常混植",
-            "Trebbiano Abruzzese 就是 Bombino Bianco",
-            "Trebbiano Toscano 不能用於 Trebbiano d'Abruzzo"
+            "Trebbiano Abruzzese 就是 Bombino Bianco"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Trebbiano Abruzzese 與 Trebbiano Toscano 是不同品種，但常被混淆，也常與 Bombino Bianco 混植；Trebbiano d'Abruzzo DOC 允許三者（合計最低 85%）。Trebbiano Abruzzese 過去被認為與 Bombino Bianco 相同，其實不然。"
         },
         {
@@ -206,45 +206,45 @@
           "question": "Montepulciano d'Abruzzo 的主要品種是？",
           "options": [
             "A. Sangiovese",
-            "B. Montepulciano",
-            "C. Trebbiano",
-            "D. Primitivo"
+            "B. Trebbiano",
+            "C. Primitivo",
+            "D. Montepulciano"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Montepulciano d'Abruzzo 以 Montepulciano 品種（非 Vino Nobile di Montepulciano 的 Sangiovese）釀造。"
         },
         {
           "type": "single",
           "question": "Abruzzo 的傳統整枝系統是？",
           "options": [
-            "A. Alberello",
-            "B. Pergola Abruzzese",
-            "C. Guyot",
-            "D. Sylvoz"
+            "A. Sylvoz",
+            "B. Guyot",
+            "C. Pergola Abruzzese",
+            "D. Alberello"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Pergola Abruzzese 是 Abruzzo 的傳統棚架整枝系統，至今仍最普遍；新植葡萄園多採成排的 Cordone Speronato。Alberello 不是 Abruzzo 使用的系統。"
         },
         {
           "type": "single",
           "question": "Abruzzo 大部分葡萄園位於哪裡？",
           "options": [
-            "A. 沿海平原",
-            "B. 高山區",
-            "C. 沿海與中段丘陵帶",
-            "D. 內陸盆地"
+            "A. 高山區",
+            "B. 內陸盆地",
+            "C. 沿海平原",
+            "D. 沿海與中段丘陵帶"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "Abruzzo 以山地為主，沒有廣大的沿海平原；葡萄園集中在沿海丘陵帶（海相黏土）與中段丘陵帶（泥灰岩、砂岩、黏土）。"
         },
         {
           "type": "single",
           "question": "Pecorino 是 Abruzzo 原生的白葡萄。這個說法？",
           "options": [
-            "A. 正確",
+            "A. 錯誤：它原生於 Toscana",
             "B. 錯誤：它被認為原生於 Marche 南部、與 Abruzzo 交界處",
-            "C. 錯誤：它是紅葡萄",
-            "D. 錯誤：它原生於 Toscana"
+            "C. 正確",
+            "D. 錯誤：它是紅葡萄"
           ],
           "correct": 1,
           "explanation": "Pecorino 是白葡萄，被認為原生於 Marche 南部、與 Abruzzo 交界處；天然高糖、高酸，近年人氣與種植面積都在增加。"
@@ -265,10 +265,10 @@
           "type": "single",
           "question": "哪個 Montepulciano d'Abruzzo 子產區要求 100% Montepulciano？",
           "options": [
-            "A. Teate",
-            "B. Terre dei Vestini",
+            "A. Alto Tirino",
+            "B. Teate",
             "C. Casauria / Terre di Casauria",
-            "D. Alto Tirino"
+            "D. Terre dei Vestini"
           ],
           "correct": 2,
           "explanation": "Casauria（Terre di Casauria）位於 Chieti 西南的 Aterno-Pescara 河沿岸，要求 100% Montepulciano；Alto Tirino 與 Terre dei Peligni 最低 95%，Terre dei Vestini 與 Teate 最低 90%。"

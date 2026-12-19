@@ -5,21 +5,21 @@
     {
       "question": "義大利出口量最大的白葡萄酒是？",
       "options": [
-        "Trebbiano",
         "Pinot Grigio",
-        "Garganega",
-        "Vermentino"
+        "Vermentino",
+        "Trebbiano",
+        "Garganega"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Pinot Grigio 是義大利出口量最大的白葡萄酒，在全球市場非常受歡迎。"
     },
     {
       "question": "Soave 主要使用哪個葡萄品種釀造？",
       "options": [
-        "Pinot Grigio",
+        "Verdicchio",
         "Trebbiano",
         "Garganega",
-        "Verdicchio"
+        "Pinot Grigio"
       ],
       "answer": 2,
       "explanation": "Soave（尤其是 Soave Classico DOC）主要使用 Garganega 葡萄釀造，以杏仁香聞名。"
@@ -29,8 +29,8 @@
       "options": [
         "Vermentino",
         "Verdicchio",
-        "Garganega",
-        "Trebbiano"
+        "Trebbiano",
+        "Garganega"
       ],
       "answer": 1,
       "explanation": "Verdicchio dei Castelli di Jesi 傳統上使用雙耳瓶（Anfora，常被形容為魚形瓶）包裝，非常具有辨識度。"
@@ -38,12 +38,12 @@
     {
       "question": "Vermentino 的特色風味是？",
       "options": [
-        "杏仁、白桃",
-        "檸檬、礦物、海鹽",
         "柑橘、海風、香草",
+        "檸檬、礦物、海鹽",
+        "杏仁、白桃",
         "青蘋果、梨子"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Vermentino 生長於海岸產區，帶有明顯的柑橘、海風和鹹鮮感，是其獨特之處。"
     }
   ],
@@ -498,12 +498,12 @@
           "type": "single",
           "question": "哪個義大利白葡萄品種是全球出口最多、最受國際消費者歡迎的？",
           "options": [
-            "A. Trebbiano",
-            "B. Garganega",
-            "C. Pinot Grigio",
-            "D. Verdicchio"
+            "A. Verdicchio",
+            "B. Pinot Grigio",
+            "C. Trebbiano",
+            "D. Garganega"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "Pinot Grigio 是義大利出口最多的白葡萄品種，北部（尤其 Friuli）的清爽版本風格討喜，暢銷美國、英國等市場，是義大利白酒的國際形象代表。"
         },
         {
@@ -511,14 +511,14 @@
           "question": "以下關於 Trebbiano（Ugni Blanc）的描述哪些是正確的？（多選）",
           "options": [
             "A. 義大利種植面積最大的白葡萄品種之一",
-            "B. 風格清淡，多用於調配",
+            "B. 釀出的酒通常極為濃郁複雜",
             "C. 法國名稱是 Ugni Blanc，用於干邑基酒",
-            "D. 釀出的酒通常極為濃郁複雜"
+            "D. 風格清淡，多用於調配"
           ],
           "correct": [
             0,
-            1,
-            2
+            2,
+            3
           ],
           "explanation": "Trebbiano 是義大利最廣植的白葡萄，本身風味清淡，多用於調配。在法國稱為 Ugni Blanc，是 Cognac（干邑）的核心基酒品種。通常不以濃郁複雜著稱。"
         },
@@ -526,39 +526,39 @@
           "type": "single",
           "question": "Verdicchio 最著名的產區在哪個州？",
           "options": [
-            "A. Veneto",
+            "A. Piemonte",
             "B. Tuscany",
-            "C. Marche",
-            "D. Piemonte"
+            "C. Veneto",
+            "D. Marche"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "Verdicchio 是 Marche 州的代表性白葡萄，以 Verdicchio dei Castelli di Jesi DOC 最為著名，酒體清脆，帶有草本和杏仁苦味的收尾，是義大利中部最有特色的白酒之一。"
         },
         {
           "type": "single",
           "question": "Garganega 是哪個著名白酒的核心品種？",
           "options": [
-            "A. Pinot Grigio delle Venezie",
-            "B. Soave DOC",
-            "C. Trebbiano d'Abruzzo",
-            "D. Vermentino di Sardegna"
+            "A. Vermentino di Sardegna",
+            "B. Pinot Grigio delle Venezie",
+            "C. Soave DOC",
+            "D. Trebbiano d'Abruzzo"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Garganega 是 Veneto 的 Soave DOC 核心品種（法規要求至少 70%），帶有白花、杏仁和蜂蜜香氣，Soave Classico 版本尤為優秀，可媲美頂級白布根地。"
         },
         {
           "type": "multiple",
           "question": "關於 Vermentino，以下哪些是正確的？（多選）",
           "options": [
-            "A. 主要產自 Sardinia 和 Liguria",
+            "A. 和 Nebbiolo 並稱皮埃蒙特代表品種",
             "B. 帶有海風礦物感和清爽草本味",
             "C. 非常適合搭配海鮮",
-            "D. 和 Nebbiolo 並稱皮埃蒙特代表品種"
+            "D. 主要產自 Sardinia 和 Liguria"
           ],
           "correct": [
-            0,
             1,
-            2
+            2,
+            3
           ],
           "explanation": "Vermentino 是 Sardinia（Vermentino di Gallura DOCG）和 Liguria 的特色白葡萄，靠海種植帶有礦鹽感，是搭配海鮮的絕佳選擇。它與皮埃蒙特無關。"
         }

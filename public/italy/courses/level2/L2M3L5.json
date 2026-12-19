@@ -5,45 +5,45 @@
     {
       "question": "Cannonau 與哪個國際品種是同一品種？",
       "options": [
-        "Cabernet Sauvignon",
         "Grenache / Garnacha",
         "Merlot",
-        "Syrah"
+        "Syrah",
+        "Cabernet Sauvignon"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Cannonau 與西班牙的 Garnacha（法國稱 Grenache）基因相同，是 Sardegna 的旗艦紅葡萄，大本營在 Nuoro。"
     },
     {
       "question": "Vermentino di Gallura 有什麼特別之處？",
       "options": [
-        "產量最大",
-        "Sardegna 唯一的 DOCG",
         "酒精度最低",
-        "只產紅酒"
+        "產量最大",
+        "只產紅酒",
+        "Sardegna 唯一的 DOCG"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Vermentino di Gallura 是 Sardegna 唯一的 DOCG，也是 Vermentino 最重要的產區，涵蓋東北部的歷史區域 Gallura。"
     },
     {
       "question": "Carignano del Sulcis 的特點是？",
       "options": [
-        "沒有老藤",
-        "擁有非常老的未嫁接自根葡萄樹",
         "只產白酒",
-        "產量極大"
+        "沒有老藤",
+        "產量極大",
+        "擁有非常老的未嫁接自根葡萄樹"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Sulcis 沿海鬆散的沙質土壤上保留了非常老的未嫁接 Alberello 葡萄樹；根瘤蚜難以在沙中生存。"
     },
     {
       "question": "Bottarga 是什麼？",
       "options": [
-        "一種起司",
-        "鹽漬風乾的烏魚子",
+        "一種甜點",
         "一種葡萄品種",
-        "一種甜點"
+        "一種起司",
+        "鹽漬風乾的烏魚子"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Bottarga 是鹽漬風乾的烏魚子，是 Sardegna 的特產，常刨絲拌義大利麵（Spaghetti alla Bottarga），搭配 Vermentino 很合適。"
     }
   ],
@@ -152,23 +152,23 @@
           "question": "Cannonau 與哪個國際品種是同一品種？",
           "options": [
             "Cabernet Sauvignon",
-            "Grenache / Garnacha",
             "Merlot",
+            "Grenache / Garnacha",
             "Syrah"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Cannonau 與西班牙的 Garnacha（法國稱 Grenache）基因相同，是 Sardegna 的旗艦紅葡萄，大本營在 Nuoro。"
         },
         {
           "type": "single",
           "question": "Vermentino di Gallura 有什麼特別之處？",
           "options": [
+            "只產紅酒",
             "產量最大",
             "Sardegna 唯一的 DOCG",
-            "酒精度最低",
-            "只產紅酒"
+            "酒精度最低"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Vermentino di Gallura 是 Sardegna 唯一的 DOCG，也是 Vermentino 最重要的產區，涵蓋東北部的歷史區域 Gallura。"
         },
         {
@@ -176,21 +176,21 @@
           "question": "Carignano del Sulcis 的特點是？",
           "options": [
             "沒有老藤",
-            "擁有非常老的未嫁接自根葡萄樹",
+            "產量極大",
             "只產白酒",
-            "產量極大"
+            "擁有非常老的未嫁接自根葡萄樹"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Sulcis 沿海鬆散的沙質土壤上保留了非常老的未嫁接 Alberello 葡萄樹；根瘤蚜難以在沙中生存。"
         },
         {
           "type": "single",
           "question": "Bottarga 是什麼？",
           "options": [
-            "一種起司",
+            "一種甜點",
             "鹽漬風乾的烏魚子",
             "一種葡萄品種",
-            "一種甜點"
+            "一種起司"
           ],
           "correct": 1,
           "explanation": "Bottarga 是鹽漬風乾的烏魚子，是 Sardegna 的特產，常刨絲拌義大利麵（Spaghetti alla Bottarga），搭配 Vermentino 很合適。"
@@ -199,22 +199,22 @@
           "type": "single",
           "question": "Vermentino di Gallura DOCG 是哪裡的唯一 DOCG？",
           "options": [
-            "A. Sicilia",
-            "B. Sardegna",
-            "C. Calabria",
-            "D. Campania"
+            "A. Campania",
+            "B. Sicilia",
+            "C. Sardegna",
+            "D. Calabria"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Vermentino di Gallura DOCG 是 Sardegna 全島唯一的 DOCG，位於東北部的 Gallura。"
         },
         {
           "type": "single",
           "question": "Sardegna 的傳統葡萄整枝方式是？",
           "options": [
-            "A. Tendone",
+            "A. Pergola",
             "B. Alberello",
-            "C. Pergola",
-            "D. Cordone speronato"
+            "C. Cordone speronato",
+            "D. Tendone"
           ],
           "correct": 1,
           "explanation": "Alberello（矮叢式）是 Sardegna 的傳統整枝法，典型產區是 Gallura、Mandrolisai 與 Sulcis。"
@@ -223,24 +223,24 @@
           "type": "single",
           "question": "Cannonau di Sardegna Riserva 的最低陳年規定是？",
           "options": [
-            "A. 1 年，其中 6 個月在木桶",
-            "B. 2 年，其中至少 6 個月在木桶",
-            "C. 2 年，其中至少 1 年在木桶",
-            "D. 3 年，其中至少 2 年在木桶"
+            "A. 2 年，其中至少 1 年在木桶",
+            "B. 3 年，其中至少 2 年在木桶",
+            "C. 1 年，其中 6 個月在木桶",
+            "D. 2 年，其中至少 6 個月在木桶"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Riserva 最少陳年 2 年，其中至少 6 個月在木桶；2 年中至少 1 年在木桶是 Classico 的規定。"
         },
         {
           "type": "single",
           "question": "哪一個產區以白葡萄 Torbato 為特色？",
           "options": [
-            "A. Alghero DOC",
-            "B. Isola dei Nuraghi IGT",
+            "A. Isola dei Nuraghi IGT",
+            "B. Alghero DOC",
             "C. Sardegna Semidano DOC",
             "D. Mandrolisai DOC"
           ],
-          "correct": 0,
+          "correct": 1,
           "explanation": "Alghero DOC 是 Alghero 鎮周邊的小產區，以兩個稀有品種的單一品種酒為特色：Torbato（白，乾型或氣泡）與 Cagnulari（紅）。"
         },
         {
@@ -259,12 +259,12 @@
           "type": "single",
           "question": "以下哪一個不是 Cannonau di Sardegna Classico 的官方子產區？",
           "options": [
-            "A. Oliena",
+            "A. Sulcis",
             "B. Jerzu",
-            "C. Capo Ferrato",
-            "D. Sulcis"
+            "C. Oliena",
+            "D. Capo Ferrato"
           ],
-          "correct": 3,
+          "correct": 0,
           "explanation": "Classico 有三個官方子產區：Oliena、Jerzu、Capo Ferrato。Sulcis 是西南部 Carignano 的產區。"
         }
       ]

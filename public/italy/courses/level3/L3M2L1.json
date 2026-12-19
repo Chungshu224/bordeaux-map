@@ -5,21 +5,21 @@
     {
       "question": "Barolo MGA 制度正式實施是在哪一年？",
       "options": [
-        "1990",
-        "2000",
         "2010",
+        "2000",
+        "1990",
         "2015"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Barolo MGA 制度於 2010 年正式實施，共有 170 個葡萄園獲得 MGA 認證。"
     },
     {
       "question": "Giacomo Conterno 的旗艦酒款 Monfortino 來自哪個 MGA？",
       "options": [
-        "Cannubi",
+        "Bussia",
         "Brunate",
         "Francia（Serralunga d'Alba 的 Cascina Francia）",
-        "Bussia"
+        "Cannubi"
       ],
       "answer": 2,
       "explanation": "Monfortino 來自 Giacomo Conterno 位於 Serralunga d'Alba 的 Cascina Francia 葡萄園，即 Francia MGA（約 6 公頃，由 Conterno 獨有）；Vigna Rionda 則是 Serralunga 另一個獨立的傳奇 MGA。"
@@ -27,23 +27,23 @@
     {
       "question": "Barbaresco 的官方 MGA 數量是多少？",
       "options": [
-        "33 個",
-        "66 個",
         "100 個",
-        "170 個"
+        "170 個",
+        "33 個",
+        "66 個"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Barbaresco 有 66 個官方 MGA，遠少於 Barolo 的 170 個。"
     },
     {
       "question": "酒標上標示 MGA 時，MGA 名稱的字體有何限制？",
       "options": [
-        "不可大於生產者名稱",
         "不可大於產區名稱",
-        "不可大於年份數字",
-        "沒有限制"
+        "沒有限制",
+        "不可大於生產者名稱",
+        "不可大於年份數字"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "法規規定 MGA 名稱不可大於產區名稱（如 Barolo），以防止誤導消費者。"
     }
   ],
@@ -114,36 +114,36 @@
           "type": "single",
           "question": "Barolo MGA 制度正式實施是在哪一年？",
           "options": [
-            "1990",
-            "2000",
             "2010",
-            "2015"
+            "1990",
+            "2015",
+            "2000"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "Barolo MGA 制度於 2010 年正式實施，共有 170 個葡萄園獲得 MGA 認證。"
         },
         {
           "type": "single",
           "question": "Giacomo Conterno 的旗艦酒款 Monfortino 來自哪個 MGA？",
           "options": [
-            "Cannubi",
-            "Brunate",
+            "Bussia",
             "Francia（Serralunga d'Alba 的 Cascina Francia）",
-            "Bussia"
+            "Cannubi",
+            "Brunate"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "Monfortino 來自 Giacomo Conterno 位於 Serralunga d'Alba 的 Cascina Francia 葡萄園，即 Francia MGA（約 6 公頃，由 Conterno 獨有）；Vigna Rionda 則是 Serralunga 另一個獨立的傳奇 MGA。"
         },
         {
           "type": "single",
           "question": "Barbaresco 的官方 MGA 數量是多少？",
           "options": [
-            "33 個",
             "66 個",
             "100 個",
-            "170 個"
+            "170 個",
+            "33 個"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Barbaresco 有 66 個官方 MGA，遠少於 Barolo 的 170 個。"
         },
         {
@@ -162,9 +162,9 @@
           "type": "single",
           "question": "MGA 系統中「MGA」代表什麼？",
           "options": [
-            "Master Grand Appellation",
-            "Menzione Geografica Aggiuntiva（附加地理名稱）",
             "Massimo Grado Artigianale",
+            "Menzione Geografica Aggiuntiva（附加地理名稱）",
+            "Master Grand Appellation",
             "Metodo Geografico Avanzato"
           ],
           "correct": 1,

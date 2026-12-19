@@ -5,45 +5,45 @@
     {
       "question": "Umbria 第一個 DOCG 是？",
       "options": [
-        "Montefalco Sagrantino",
-        "Torgiano Rosso Riserva",
         "Orvieto",
-        "Montefalco Rosso"
+        "Montefalco Sagrantino",
+        "Montefalco Rosso",
+        "Torgiano Rosso Riserva"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Torgiano Rosso Riserva 原屬 Umbria 第一個 DOC Torgiano（1968），1990 年獨立為 Umbria 第一個 DOCG；Montefalco Sagrantino 則在 1992 年升格。"
     },
     {
       "question": "Sagrantino di Montefalco Passito 的釀造方式是？",
       "options": [
         "普通發酵",
-        "葡萄風乾後發酵",
+        "冰凍葡萄發酵",
         "加烈酒",
-        "冰凍葡萄發酵"
+        "葡萄風乾後發酵"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Passito 版本將葡萄風乾（Appassimento）至少 2 個月後發酵，最少陳年 37 個月（不強制木桶），是 Sagrantino 的傳統風格。"
     },
     {
       "question": "Orvieto DOC 以哪些品種為主？",
       "options": [
-        "Trebbiano 與 Verdicchio",
         "Grechetto 和/或 Procanico（Trebbiano Toscano）",
+        "Trebbiano 與 Verdicchio",
         "Verdicchio",
         "Malvasia"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Orvieto 規定 Grechetto 和/或 Procanico（Trebbiano Toscano）合計至少 60%，常搭配 Malvasia Bianca Lunga、Verdello、Drupeggio。"
     },
     {
       "question": "Montefalco Rosso 與 Sagrantino di Montefalco 的主要差別是？",
       "options": [
-        "產區不同",
-        "Rosso 是 Sangiovese + Sagrantino 混釀",
         "陳年時間相同",
-        "單寧含量相同"
+        "產區不同",
+        "單寧含量相同",
+        "Rosso 是 Sangiovese + Sagrantino 混釀"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Montefalco Rosso 以 Sangiovese（60-80%）為主、Sagrantino 佔 10-25%，最少陳年 18 個月；Montefalco Sagrantino DOCG 則是 100% Sagrantino、陳年 37 個月。"
     }
   ],
@@ -156,24 +156,24 @@
           "type": "single",
           "question": "Umbria 第一個 DOCG 是？",
           "options": [
-            "Montefalco Sagrantino",
             "Torgiano Rosso Riserva",
             "Orvieto",
-            "Montefalco Rosso"
+            "Montefalco Rosso",
+            "Montefalco Sagrantino"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Torgiano Rosso Riserva 原屬 Umbria 第一個 DOC Torgiano（1968），1990 年獨立為 Umbria 第一個 DOCG；Montefalco Sagrantino 則在 1992 年升格。"
         },
         {
           "type": "single",
           "question": "Sagrantino di Montefalco Passito 的釀造方式是？",
           "options": [
+            "加烈酒",
             "普通發酵",
             "葡萄風乾後發酵",
-            "加烈酒",
             "冰凍葡萄發酵"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Passito 版本將葡萄風乾（Appassimento）至少 2 個月後發酵，最少陳年 37 個月（不強制木桶），是 Sagrantino 的傳統風格。"
         },
         {
@@ -181,11 +181,11 @@
           "question": "Orvieto DOC 以哪些品種為主？",
           "options": [
             "Trebbiano 與 Verdicchio",
+            "Malvasia",
             "Grechetto 和/或 Procanico（Trebbiano Toscano）",
-            "Verdicchio",
-            "Malvasia"
+            "Verdicchio"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Orvieto 規定 Grechetto 和/或 Procanico（Trebbiano Toscano）合計至少 60%，常搭配 Malvasia Bianca Lunga、Verdello、Drupeggio。"
         },
         {
@@ -193,11 +193,11 @@
           "question": "Montefalco Rosso 與 Sagrantino di Montefalco 的主要差別是？",
           "options": [
             "產區不同",
-            "Rosso 是 Sangiovese + Sagrantino 混釀",
             "陳年時間相同",
-            "單寧含量相同"
+            "單寧含量相同",
+            "Rosso 是 Sangiovese + Sagrantino 混釀"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Montefalco Rosso 以 Sangiovese（60-80%）為主、Sagrantino 佔 10-25%，最少陳年 18 個月；Montefalco Sagrantino DOCG 則是 100% Sagrantino、陳年 37 個月。"
         },
         {
@@ -205,71 +205,71 @@
           "question": "Sagrantino di Montefalco DOCG 是以哪種特色聞名的？",
           "options": [
             "A. 清爽酸度",
-            "B. 極高單寧與陳年潛力",
-            "C. 細緻花香",
-            "D. 低酒精輕盈風格"
+            "B. 細緻花香",
+            "C. 低酒精輕盈風格",
+            "D. 極高單寧與陳年潛力"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Sagrantino 果皮厚、多酚含量極高，是義大利單寧最強勁的品種之一；Montefalco Sagrantino DOCG 最少需陳年 37 個月才能上市。"
         },
         {
           "type": "single",
           "question": "在 Umbria，Trebbiano Toscano 又被稱為什麼？",
           "options": [
-            "A. Grechetto di Todi",
-            "B. Trebbiano Spoletino",
-            "C. Procanico",
-            "D. Pignoletto"
+            "A. Pignoletto",
+            "B. Procanico",
+            "C. Grechetto di Todi",
+            "D. Trebbiano Spoletino"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "Umbria（尤其 Orvieto）把 Trebbiano Toscano 稱為 Procanico；Trebbiano Spoletino 是另一個 Umbria 原生品種，Grechetto di Todi 則是 Pignoletto。"
         },
         {
           "type": "single",
           "question": "誰奠定了 Umbria 現代葡萄栽培與釀酒的基礎？",
           "options": [
-            "A. Giorgio Lungarotti",
+            "A. Arnaldo Caprai",
             "B. Piero Antinori",
             "C. Riccardo Cotarella",
-            "D. Arnaldo Caprai"
+            "D. Giorgio Lungarotti"
           ],
-          "correct": 0,
+          "correct": 3,
           "explanation": "Giorgio Lungarotti 是戰後義大利葡萄酒業最重要的人物之一：1962 年推出 Rubesco，並推動 Torgiano 在 1968 年成為 Umbria 第一個 DOC。Arnaldo Caprai 則在 1990 年代帶動 Sagrantino 人氣。"
         },
         {
           "type": "single",
           "question": "Umbria 歷史上的葡萄整枝方式是？",
           "options": [
-            "A. Alberello",
-            "B. Cordone Speronato",
-            "C. Alberata",
-            "D. Pergola"
+            "A. Pergola",
+            "B. Alberata",
+            "C. Alberello",
+            "D. Cordone Speronato"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "Umbria 傳統上讓葡萄攀附在樹上（alberata），並與其他作物混種（coltura promiscua）；alberello 灌木式並非 Umbria 的傳統。"
         },
         {
           "type": "single",
           "question": "Colli Martani DOC 的主要品種是？",
           "options": [
-            "A. Grechetto、Sangiovese、Sagrantino",
-            "B. Grechetto、Sangiovese、Trebbiano Toscano",
-            "C. Sangiovese、Sagrantino、Trebbiano Spoletino",
-            "D. Grechetto、Sangiovese、Vernaccia Nera"
+            "A. Grechetto、Sangiovese、Vernaccia Nera",
+            "B. Sangiovese、Sagrantino、Trebbiano Spoletino",
+            "C. Grechetto、Sangiovese、Trebbiano Toscano",
+            "D. Grechetto、Sangiovese、Sagrantino"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Colli Martani 是 Grechetto 的故鄉，另有 Trebbiano Toscano 與 Sangiovese（以及 Vernaccia Nera 和國際品種）；子產區為 Grechetto di Todi 與 Vernaccia di Cannara。"
         },
         {
           "type": "single",
           "question": "哪一個 Umbria 產區的條件有利於貴腐（muffa nobile）發展？",
           "options": [
-            "A. Montefalco",
-            "B. Torgiano",
-            "C. Orvieto",
-            "D. Spoleto"
+            "A. Orvieto",
+            "B. Spoleto",
+            "C. Montefalco",
+            "D. Torgiano"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "Orvieto 受 Tevere、Paglia 河與 Bolsena、Corbara 湖影響，是義大利少數能在樹上發展貴腐的地方，並有 Muffa Nobile 甜型。"
         }
       ]

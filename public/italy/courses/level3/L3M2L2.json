@@ -5,45 +5,45 @@
     {
       "question": "Barolo Riserva 的最低陳年要求是多少？",
       "options": [
-        "38 個月",
         "50 個月",
         "62 個月",
-        "72 個月"
+        "72 個月",
+        "38 個月"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Barolo Riserva 需要至少 62 個月陳年（5年+），比基本款的 38 個月多 24 個月。"
     },
     {
       "question": "\"Superiore\" 術語主要強調什麼？",
       "options": [
-        "更長的陳年時間",
-        "更高的酒精度（葡萄成熟度）",
+        "有機認證",
         "單一葡萄園",
-        "有機認證"
+        "更長的陳年時間",
+        "更高的酒精度（葡萄成熟度）"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Superiore 主要強調更高的酒精度（通常 +0.5-1% ABV），代表更成熟的葡萄，通常也有更長的陳年要求。"
     },
     {
       "question": "氣泡酒甜度術語中，哪一個比 Brut 更甜？",
       "options": [
-        "Extra Brut",
         "Brut Nature",
         "Extra Dry",
-        "Dosaggio Zero"
+        "Dosaggio Zero",
+        "Extra Brut"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Extra Dry（12-17 g/L）比 Brut（6-12 g/L）更甜，這是歷史遺留的命名問題，容易造成誤解。"
     },
     {
       "question": "Chianti Classico Gran Selezione 要求葡萄必須來自哪裡？",
       "options": [
         "任何 Chianti Classico 產區",
+        "有機認證葡萄園",
         "酒莊自有葡萄園",
-        "指定的 MGA",
-        "有機認證葡萄園"
+        "指定的 MGA"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Gran Selezione（2014 年首度上市）要求葡萄必須來自酒莊自有葡萄園，且陳年至少 30 個月；2021 年起更要求 Sangiovese 至少 90%，並可標示 UGA 村莊名稱，是 Chianti Classico 的最高等級。"
     }
   ],
@@ -127,60 +127,60 @@
           "type": "single",
           "question": "Barolo Riserva 的最低陳年要求是多少？",
           "options": [
-            "38 個月",
-            "50 個月",
             "62 個月",
-            "72 個月"
+            "50 個月",
+            "72 個月",
+            "38 個月"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "Barolo Riserva 需要至少 62 個月陳年（5年+），比基本款的 38 個月多 24 個月。"
         },
         {
           "type": "single",
           "question": "\"Superiore\" 術語主要強調什麼？",
           "options": [
+            "有機認證",
             "更長的陳年時間",
             "更高的酒精度（葡萄成熟度）",
-            "單一葡萄園",
-            "有機認證"
+            "單一葡萄園"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Superiore 主要強調更高的酒精度（通常 +0.5-1% ABV），代表更成熟的葡萄，通常也有更長的陳年要求。"
         },
         {
           "type": "single",
           "question": "氣泡酒甜度術語中，哪一個比 Brut 更甜？",
           "options": [
-            "Extra Brut",
             "Brut Nature",
-            "Extra Dry",
-            "Dosaggio Zero"
+            "Dosaggio Zero",
+            "Extra Brut",
+            "Extra Dry"
           ],
-          "correct": 2,
+          "correct": 3,
           "explanation": "Extra Dry（12-17 g/L）比 Brut（6-12 g/L）更甜，這是歷史遺留的命名問題，容易造成誤解。"
         },
         {
           "type": "single",
           "question": "Chianti Classico Gran Selezione 要求葡萄必須來自哪裡？",
           "options": [
+            "有機認證葡萄園",
             "任何 Chianti Classico 產區",
-            "酒莊自有葡萄園",
             "指定的 MGA",
-            "有機認證葡萄園"
+            "酒莊自有葡萄園"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Gran Selezione（2014 年首度上市）要求葡萄必須來自酒莊自有葡萄園，且陳年至少 30 個月；2021 年起更要求 Sangiovese 至少 90%，並可標示 UGA 村莊名稱，是 Chianti Classico 的最高等級。"
         },
         {
           "type": "single",
           "question": "義大利酒標上 \"Classico\" 的意義是？",
           "options": [
-            "古典配方釀造",
-            "DOC/DOCG 核心歷史產區的葡萄",
             "陳年超過 5 年",
-            "僅以手工採收"
+            "古典配方釀造",
+            "僅以手工採收",
+            "DOC/DOCG 核心歷史產區的葡萄"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "\"Classico\" 標示表示葡萄來自 DOC/DOCG 的核心歷史原產地（如 Soave Classico、Chianti Classico），通常代表更高品質的傳統精華產區。"
         }
       ]

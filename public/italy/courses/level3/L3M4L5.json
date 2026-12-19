@@ -5,45 +5,45 @@
     {
       "question": "根據「神秘酒款 1 號」品飲筆記（顏色淺帶橙邊、玫瑰與焦油香氣、極高酸度與單寧），這款酒最可能是？",
       "options": [
-        "Sangiovese（Chianti Classico）",
         "Nebbiolo（Barolo）",
         "Aglianico（Taurasi）",
+        "Sangiovese（Chianti Classico）",
         "Barbera（Barbera d'Alba）"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "「玫瑰與焦油（Roses and Tar）」是 Nebbiolo 最經典的香氣標誌，加上淺色橙邊與極高酸度/單寧的結構，完美符合 Barolo 的特徵。"
     },
     {
       "question": "根據「神秘酒款 2 號」品飲筆記（洋甘菊、白桃、圓潤口感、苦杏仁尾韻），這款酒最可能是？",
       "options": [
-        "Pinot Grigio（Delle Venezie）",
-        "Verdicchio（Castelli di Jesi）",
         "Garganega（Soave）",
-        "Sauvignon Blanc（Alto Adige）"
+        "Verdicchio（Castelli di Jesi）",
+        "Sauvignon Blanc（Alto Adige）",
+        "Pinot Grigio（Delle Venezie）"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "洋甘菊與白桃香氣，加上圓潤的口感與經典的苦杏仁尾韻，是 Garganega（Soave）的標準盲品特徵。Pinot Grigio 更清淡，Verdicchio 酸度更高且帶茴香。"
     },
     {
       "question": "根據「神秘酒款 3 號」品飲筆記（細緻氣泡、成熟黃蘋果、強烈烤麵包/布里歐香氣、圓潤口感），這款酒最可能是？",
       "options": [
         "Prosecco（Valdobbiadene）",
-        "Asti（Moscato d'Asti）",
+        "Franciacorta",
         "Trento DOC",
-        "Franciacorta"
+        "Asti（Moscato d'Asti）"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "強烈的烤麵包味排除了查馬法的 Prosecco 和 Asti。成熟黃蘋果果香與圓潤奶油般的口感，指向氣候較溫暖的 Franciacorta，而非高酸冷冽的 Trento DOC。"
     },
     {
       "question": "盲品時，如果遇到一款顏色深邃不透光、帶有黑莓、火山灰與煙燻香氣、單寧極其強烈厚實的紅酒，最可能是哪個品種？",
       "options": [
-        "Nebbiolo",
-        "Sangiovese",
         "Aglianico",
-        "Corvina"
+        "Nebbiolo",
+        "Corvina",
+        "Sangiovese"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "深邃的顏色、黑色水果、火山煙燻氣息以及極其強烈的單寧，是南部霸主 Aglianico（如 Taurasi）的經典特徵。"
     }
   ],
@@ -97,10 +97,10 @@
           "type": "single",
           "question": "「神秘酒款 1 號」（淺色橙邊、玫瑰焦油香氣、極高酸度與單寧）最可能是？",
           "options": [
-            "Sangiovese（Chianti Classico）",
+            "Barbera（Barbera d'Alba）",
             "Nebbiolo（Barolo）",
-            "Aglianico（Taurasi）",
-            "Barbera（Barbera d'Alba）"
+            "Sangiovese（Chianti Classico）",
+            "Aglianico（Taurasi）"
           ],
           "correct": 1,
           "explanation": "「玫瑰 + 焦油（Roses and Tar）」是 Nebbiolo 最經典的香氣標誌，加上淺色橙邊與極高酸度/單寧，完美符合 Barolo 的特徵。"
@@ -110,31 +110,31 @@
           "question": "「神秘酒款 2 號」（洋甘菊、白桃、圓潤口感、苦杏仁尾韻）最可能是？",
           "options": [
             "Pinot Grigio（Delle Venezie）",
-            "Verdicchio（Castelli di Jesi）",
             "Garganega（Soave）",
-            "Sauvignon Blanc（Alto Adige）"
+            "Sauvignon Blanc（Alto Adige）",
+            "Verdicchio（Castelli di Jesi）"
           ],
-          "correct": 2,
+          "correct": 1,
           "explanation": "洋甘菊與白桃香氣，加上圓潤的口感與苦杏仁尾韻，是 Garganega（Soave）的標準盲品特徵。Pinot Grigio 更清淡，Verdicchio 酸度更高且帶茴香。"
         },
         {
           "type": "single",
           "question": "「神秘酒款 3 號」（細緻氣泡、成熟黃蘋果、強烈烤麵包/布里歐香氣、圓潤口感）最可能是？",
           "options": [
-            "Prosecco（Valdobbiadene）",
             "Asti（Moscato d'Asti）",
+            "Franciacorta",
             "Trento DOC",
-            "Franciacorta"
+            "Prosecco（Valdobbiadene）"
           ],
-          "correct": 3,
+          "correct": 1,
           "explanation": "強烈的烤麵包味 → 傳統法（排除查馬法的 Prosecco/Asti）。成熟黃蘋果與圓潤口感 → Franciacorta（Lombardy 較溫暖），而非高酸冷冽的 Trento DOC。"
         },
         {
           "type": "single",
           "question": "顏色深邃不透光、黑莓火山灰煙燻香氣、單寧極其強烈厚實，最可能是哪個品種？",
           "options": [
-            "Nebbiolo",
             "Sangiovese",
+            "Nebbiolo",
             "Aglianico",
             "Corvina"
           ],
@@ -146,11 +146,11 @@
           "question": "盲品中最危險的心理偏誤是？",
           "options": [
             "過度依賴視覺排除年份線索",
-            "確認偏誤（Confirmation Bias）：先入為主後只找支持假設的證據",
+            "混淆酒體與酸度",
             "低估香氣揮發速度",
-            "混淆酒體與酸度"
+            "確認偏誤（Confirmation Bias）：先入為主後只找支持假設的證據"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "確認偏誤是盲品最危險的心理陷阱：一旦認定品種（如 Nebbiolo），會不自覺地只尋找支持證據而忽略矛盾線索。SAT 系統的作用之一就是強迫品鑑者收集所有數據後再下結論。"
         }
       ]

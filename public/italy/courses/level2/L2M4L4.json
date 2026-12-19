@@ -5,42 +5,42 @@
     {
       "question": "為什麼義大利品種難以國際化？",
       "options": [
+        "消費者不喜歡",
         "品種太稀有",
         "風土依賴性強、克隆複雜、知識門檻高、需長期陳年",
-        "政府禁止出口",
-        "消費者不喜歡"
+        "政府禁止出口"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "義大利品種國際化困難源於：對風土要求極端（離開原產地難以複製）、克隆眾多且差異大、消費者認知度低、許多品種需要多年陳年（不符合新世界即飲市場）。"
     },
     {
       "question": "美國加州哪個產區的 Sangiovese 最成功？",
       "options": [
-        "Sonoma Valley",
         "Napa Valley（Atlas Peak）",
+        "Paso Robles",
         "Central Valley",
-        "Paso Robles"
+        "Sonoma Valley"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Napa Valley 的 Atlas Peak 產區（高海拔、火山土壤）是加州 Sangiovese 最具代表性的產區，條件較接近 Tuscany。"
     },
     {
       "question": "Argentina 的 Bonarda 經 DNA 研究證實是哪個品種？",
       "options": [
-        "義大利北部的 Croatina",
-        "Douce Noir（加州稱 Charbono）",
         "Barbera",
-        "Dolcetto"
+        "Dolcetto",
+        "Douce Noir（加州稱 Charbono）",
+        "義大利北部的 Croatina"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "DNA 研究證實，Argentina 的「Bonarda」其實是源自法國 Savoie 的 Douce Noir（加州稱 Charbono），既不是 Piemonte 的 Bonarda，也不是 Oltrepò Pavese 被稱為 Bonarda 的 Croatina。這是常見的名稱混淆。"
     },
     {
       "question": "Prosecco 全球化成功的關鍵因素不包括？",
       "options": [
-        "價格親民",
-        "風格易飲、果香豐富",
         "品牌命名簡單易記",
+        "風格易飲、果香豐富",
+        "價格親民",
         "需要長期陳年"
       ],
       "answer": 3,
@@ -117,34 +117,34 @@
           "type": "single",
           "question": "為什麼義大利品種難以國際化？",
           "options": [
-            "品種太稀有",
             "風土依賴性強、克隆複雜、知識門檻高、需長期陳年",
-            "政府禁止出口",
-            "消費者不喜歡"
+            "消費者不喜歡",
+            "品種太稀有",
+            "政府禁止出口"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "義大利品種國際化困難源於：對風土要求極端（離開原產地難以複製）、克隆眾多且差異大、消費者認知度低、許多品種需要多年陳年（不符合新世界即飲市場）。"
         },
         {
           "type": "single",
           "question": "美國加州哪個產區的 Sangiovese 最成功？",
           "options": [
-            "Sonoma Valley",
             "Napa Valley（Atlas Peak）",
+            "Paso Robles",
             "Central Valley",
-            "Paso Robles"
+            "Sonoma Valley"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Napa Valley 的 Atlas Peak 產區（高海拔、火山土壤）是加州 Sangiovese 最具代表性的產區，條件較接近 Tuscany。"
         },
         {
           "type": "single",
           "question": "Argentina 的 Bonarda 經 DNA 研究證實是哪個品種？",
           "options": [
-            "義大利北部的 Croatina",
+            "Dolcetto",
             "Douce Noir（加州稱 Charbono）",
-            "Barbera",
-            "Dolcetto"
+            "義大利北部的 Croatina",
+            "Barbera"
           ],
           "correct": 1,
           "explanation": "DNA 研究證實，Argentina 的「Bonarda」其實是源自法國 Savoie 的 Douce Noir（加州稱 Charbono），既不是 Piemonte 的 Bonarda，也不是 Oltrepò Pavese 被稱為 Bonarda 的 Croatina。這是常見的名稱混淆。"
@@ -153,22 +153,22 @@
           "type": "single",
           "question": "Prosecco 全球化成功的關鍵因素不包括？",
           "options": [
-            "價格親民",
-            "風格易飲、果香豐富",
             "品牌命名簡單易記",
-            "需要長期陳年"
+            "價格親民",
+            "需要長期陳年",
+            "風格易飲、果香豐富"
           ],
-          "correct": 3,
+          "correct": 2,
           "explanation": "Prosecco 成功因素：價格親民、風格易飲（不需教育消費者）、品牌命名簡單、場合定位明確（慶祝、派對）、產區保護。Prosecco 是即飲型氣泡酒，不需陳年。"
         },
         {
           "type": "single",
           "question": "Greco di Tufo DOCG 最著名的土壤類型是？",
           "options": [
-            "A. 黏土",
+            "A. 砂質土",
             "B. 富硫磺的火山凝灰岩 (tufo)",
             "C. 石灰岩",
-            "D. 砂質土"
+            "D. 黏土"
           ],
           "correct": 1,
           "explanation": "Greco di Tufo 的 tufo 指含火山礦物的凝灰岩土壤，賦予酒款獨特的礦物感與煙燻風格。"

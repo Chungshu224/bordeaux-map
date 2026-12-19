@@ -6,40 +6,40 @@
       "question": "按出口「金額」計算，義大利葡萄酒最大的單一市場是？",
       "options": [
         "德國",
+        "日本",
         "美國",
-        "英國",
-        "日本"
+        "英國"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "美國是義大利葡萄酒最大的價值市場，對 Super Tuscans、Barolo 以及 Prosecco 和 Pinot Grigio 有龐大需求，約佔義大利葡萄酒出口總值的四分之一。"
     },
     {
       "question": "義大利出口量最大的氣泡酒品類是？",
       "options": [
-        "Asti Spumante",
-        "Franciacorta",
+        "Lambrusco",
         "Prosecco",
-        "Lambrusco"
+        "Franciacorta",
+        "Asti Spumante"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Prosecco 是義大利出口量最大的氣泡酒，也是全球最暢銷的氣泡酒之一，主要產自 Veneto 與 Friuli 的 Prosecco DOC，頂級則為 Conegliano Valdobbiadene Prosecco Superiore DOCG。"
     },
     {
       "question": "按出口「體積」計算，哪個國家通常是義大利葡萄酒最大的進口國？",
       "options": [
-        "美國",
-        "德國",
         "英國",
-        "法國"
+        "法國",
+        "德國",
+        "美國"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "德國是義大利葡萄酒最大的體積市場，主要進口平價散裝酒和日常餐酒，體積佔比龐大，但平均單價較低。"
     },
     {
       "question": "義大利哪個大區是全球最暢銷氣泡酒 Prosecco 的主要產地？",
       "options": [
-        "Piemonte",
         "Toscana",
+        "Piemonte",
         "Veneto",
         "Sicilia"
       ],
@@ -96,36 +96,36 @@
           "type": "single",
           "question": "按出口「金額」計算，義大利葡萄酒最大的單一市場是？",
           "options": [
-            "德國",
-            "美國",
             "英國",
-            "日本"
+            "日本",
+            "美國",
+            "德國"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "美國是義大利葡萄酒最大的價值市場，約佔出口總值的四分之一，對 Super Tuscans、Barolo 以及 Prosecco 和 Pinot Grigio 有龐大需求。"
         },
         {
           "type": "single",
           "question": "義大利出口量最大的氣泡酒品類是？",
           "options": [
-            "Asti Spumante",
-            "Franciacorta",
             "Prosecco",
+            "Franciacorta",
+            "Asti Spumante",
             "Lambrusco"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "Prosecco 是義大利出口量最大的氣泡酒，也是全球最暢銷的氣泡酒之一，主要產自 Veneto 大區（部分產自 Friuli），是 Aperol Spritz 雞尾酒文化的核心材料。"
         },
         {
           "type": "single",
           "question": "按出口「體積」計算，哪個國家通常是義大利葡萄酒最大的進口國？",
           "options": [
-            "美國",
-            "德國",
             "英國",
-            "法國"
+            "美國",
+            "法國",
+            "德國"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "德國是義大利葡萄酒最大的體積市場，主要進口平價散裝酒和日常餐酒，體積佔比龐大，但平均單價較低——與美國「金額最大」形成對比。"
         },
         {
@@ -133,9 +133,9 @@
           "question": "義大利哪個大區是全球最暢銷氣泡酒 Prosecco 的主要產地？",
           "options": [
             "Piemonte",
-            "Toscana",
+            "Sicilia",
             "Veneto",
-            "Sicilia"
+            "Toscana"
           ],
           "correct": 2,
           "explanation": "Veneto 大區是 Prosecco 的主要產地，特別是 Conegliano Valdobbiadene Prosecco Superiore DOCG，是義大利氣泡酒出口的核心引擎。"
@@ -144,12 +144,12 @@
           "type": "single",
           "question": "哪個地區被義大利酒業視為最具潛力的「新興市場」？",
           "options": [
-            "亞洲（中日韓）",
             "南美洲",
+            "澳大利亞",
             "非洲",
-            "澳大利亞"
+            "亞洲（中日韓）"
           ],
-          "correct": 0,
+          "correct": 3,
           "explanation": "亞洲（特別是中國、日本、韓國）對義大利文化和美食高度認同，增速在所有市場中最快，是義大利酒業未來最看重的成長市場。"
         }
       ]

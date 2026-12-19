@@ -5,45 +5,45 @@
     {
       "question": "盲品中，哪種特徵組合最能指向義大利北部（Piedmont/Trentino）產區？",
       "options": [
+        "中酸＋奶油橡木＋無礦物感",
         "低酸＋厚重酒體＋黑果",
         "高酸＋精緻單寧＋礦物感＋紅色水果",
-        "低單寧＋熱帶水果＋高酒精",
-        "中酸＋奶油橡木＋無礦物感"
+        "低單寧＋熱帶水果＋高酒精"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "北義（尤其 Piedmont 和 Trentino）的冷涼氣候造就高酸度、精緻單寧、礦物感，以及紅色水果香氣——這與南義的低酸高酒精形成鮮明對比。"
     },
     {
       "question": "Tuscany（Chianti Classico/Brunello）在盲品中最具識別度的風土特徵是？",
       "options": [
-        "黑色水果＋煙燻＋火山礦物",
         "酸櫻桃＋乾燥草本＋托斯卡納泥土感",
+        "大量橡木桶香草＋高殘糖",
         "花香主導＋低酸低單寧",
-        "大量橡木桶香草＋高殘糖"
+        "黑色水果＋煙燻＋火山礦物"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Tuscany 以 Sangiovese 為主，酸櫻桃＋乾燥草本（迷迭香、百里香）＋托斯卡納赤褐泥土（galestro/alberese）帶來的粉塵單寧感是最具辨識度的風土特徵。"
     },
     {
       "question": "哪個義大利產區的白酒最具代表性的「苦杏仁尾韻＋礦物感」，來自火山凝灰岩（Volcanic Tuff）土壤？",
       "options": [
-        "Campania（Greco di Tufo）",
         "Friuli（Pinot Grigio）",
         "Trentino（Müller-Thurgau）",
+        "Campania（Greco di Tufo）",
         "Lombardy（Franciacorta）"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Campania 的 Greco di Tufo 和 Fiano di Avellino 生長在火山凝灰岩土壤上，帶來獨特礦物感＋苦杏仁尾韻，是南義白酒最具產區風土識別度的特徵。"
     },
     {
       "question": "識別 Piemonte 風土時，哪種香氣是 Langhe（Barolo/Barbaresco）的關鍵識別符號？",
       "options": [
         "胡椒與煙燻",
-        "焦油＋玫瑰＋枯葉（Nebbiolo 三重奏）",
         "熱帶水果與巧克力",
-        "青草與白花"
+        "青草與白花",
+        "焦油＋玫瑰＋枯葉（Nebbiolo 三重奏）"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Nebbiolo 在 Langhe（Barolo/Barbaresco）的風土識別符號是「焦油＋玫瑰（新鮮時）→ 枯葉/蘑菇（陳年時）」三重奏，配合高酸度和精細單寧作為佐證。"
     }
   ],
@@ -97,12 +97,12 @@
           "type": "single",
           "question": "盲品中，哪種特徵組合最能指向義大利北部（Piedmont/Trentino）產區？",
           "options": [
-            "低酸＋厚重酒體＋黑果",
-            "高酸＋精緻單寧＋礦物感＋紅色水果",
             "低單寧＋熱帶水果＋高酒精",
-            "中酸＋奶油橡木＋無礦物感"
+            "低酸＋厚重酒體＋黑果",
+            "中酸＋奶油橡木＋無礦物感",
+            "高酸＋精緻單寧＋礦物感＋紅色水果"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "北義冷涼氣候造就高酸度、精緻單寧、礦物感，以及紅色水果香氣——這與南義的低酸高酒精形成鮮明對比，是盲品中最可靠的南北區分線索。"
         },
         {
@@ -110,11 +110,11 @@
           "question": "Tuscany（Chianti Classico/Brunello）在盲品中最具識別度的風土特徵是？",
           "options": [
             "黑色水果＋煙燻＋火山礦物",
+            "大量橡木桶香草＋高殘糖",
             "酸櫻桃＋乾燥草本＋托斯卡納泥土粉塵感",
-            "花香主導＋低酸低單寧",
-            "大量橡木桶香草＋高殘糖"
+            "花香主導＋低酸低單寧"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Tuscany 以 Sangiovese 為主，酸櫻桃＋乾燥草本（迷迭香、百里香）＋Galestro 片狀泥灰岩帶來的粉塵質感單寧是最具識別度的托斯卡納風土特徵。"
         },
         {
@@ -122,9 +122,9 @@
           "question": "哪個義大利產區的白酒帶有「苦杏仁尾韻＋礦物感」，因生長在火山凝灰岩土壤上？",
           "options": [
             "Campania（Greco di Tufo）",
-            "Friuli（Pinot Grigio）",
             "Trentino（Müller-Thurgau）",
-            "Lombardy（Franciacorta）"
+            "Lombardy（Franciacorta）",
+            "Friuli（Pinot Grigio）"
           ],
           "correct": 0,
           "explanation": "Campania 的 Greco di Tufo 和 Fiano di Avellino 生長在火山凝灰岩土壤上，帶來獨特礦物感＋苦杏仁尾韻，是南義白酒最具產區風土識別度的特徵。"
@@ -133,12 +133,12 @@
           "type": "single",
           "question": "Etna（西西里火山）的 Nerello Mascalese 在盲品中最容易被誤判為哪個產區的酒款？",
           "options": [
-            "Barolo（Nebbiolo）",
-            "Chianti Classico（Sangiovese）",
             "Burgundy（Pinot Noir）",
+            "Chianti Classico（Sangiovese）",
+            "Barolo（Nebbiolo）",
             "Taurasi（Aglianico）"
           ],
-          "correct": 2,
+          "correct": 0,
           "explanation": "Etna 高海拔（600-1000m）火山帶來高酸、精緻單寧、礦物感，Nerello Mascalese 顏色也偏淺——這些特徵讓它經常被誤判為 Burgundy Pinot Noir。"
         },
         {
@@ -146,11 +146,11 @@
           "question": "識別 Piemonte Langhe（Barolo/Barbaresco）的關鍵香氣標誌是？",
           "options": [
             "胡椒與煙燻（更像 Campania）",
+            "青草與白花（更像 Alto Adige）",
             "焦油＋玫瑰（年輕）→ 枯葉/蘑菇（陳年）",
-            "熱帶水果與巧克力（更像 Puglia）",
-            "青草與白花（更像 Alto Adige）"
+            "熱帶水果與巧克力（更像 Puglia）"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Nebbiolo 在 Langhe 的風土識別符號是「焦油＋玫瑰（新鮮時）→ 枯葉/蘑菇（陳年時）」三重奏，配合高酸度和精細單寧作為佐證，是 Langhe 最具辨識度的風土特徵組合。"
         }
       ]

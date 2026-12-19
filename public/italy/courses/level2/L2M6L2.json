@@ -53,36 +53,36 @@
           "type": "single",
           "question": "Marche 的 Brodetto di Pesce（番茄海鮮燉）最符合地域性原則的搭配是？",
           "options": [
-            "A. Barolo（Piemonte）",
-            "B. Verdicchio dei Castelli di Jesi（Marche 白酒）",
-            "C. Primitivo di Manduria（Puglia）",
+            "A. Primitivo di Manduria（Puglia）",
+            "B. Barolo（Piemonte）",
+            "C. Verdicchio dei Castelli di Jesi（Marche 白酒）",
             "D. Sagrantino di Montefalco（Umbria）"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Verdicchio 是 Marche 在地品種，其礦物感完美呼應亞得里亞海鮮味，高酸度對抗番茄酸度——是教科書級的在地搭配。"
         },
         {
           "type": "single",
           "question": "為何 Sagrantino di Montefalco 必須搭配野豬燉肉等濃郁料理，而不適合清淡白魚？",
           "options": [
-            "A. 因為 Sagrantino 顏色太深，視覺上不搭配白魚",
-            "B. 因為 Sagrantino 名列義大利單寧最高的品種，清淡料理無法平衡其強勁澀感",
-            "C. 因為 Sagrantino 必須在 Umbria 喝",
+            "A. 因為 Sagrantino 必須在 Umbria 喝",
+            "B. 因為 Sagrantino 顏色太深，視覺上不搭配白魚",
+            "C. 因為 Sagrantino 名列義大利單寧最高的品種，清淡料理無法平衡其強勁澀感",
             "D. 因為 Sagrantino 太甜，配魚會顯得奇怪"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Sagrantino 的超高單寧需要肉類蛋白質來結合並軟化，清淡白魚缺乏蛋白質和油脂，會讓 Sagrantino 的澀感更加明顯難以入口。重量必須匹配。"
         },
         {
           "type": "single",
           "question": "Sardinia 的烤海鱸（Branzino al Forno）最道地的搭配是？",
           "options": [
-            "A. Cannonau di Sardegna（紅酒）",
-            "B. Vermentino di Gallura DOCG（白酒）",
-            "C. Nero d'Avola（西西里紅酒）",
-            "D. Soave（Veneto 白酒）"
+            "A. Vermentino di Gallura DOCG（白酒）",
+            "B. Cannonau di Sardegna（紅酒）",
+            "C. Soave（Veneto 白酒）",
+            "D. Nero d'Avola（西西里紅酒）"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "Vermentino di Gallura 是薩丁尼亞唯一 DOCG 白酒，其海風礦物感與烤海鱸的海鮮鮮甜完美互映——「海風配海魚」是地域搭配的最佳典範。"
         },
         {
@@ -101,15 +101,15 @@
           "type": "multiple",
           "question": "以下哪些是正確的中南義餐酒搭配？（多選）",
           "options": [
-            "A. Vin Santo（甜酒）浸 Cantucci（杏仁餅）——Tuscany 傳統甜點搭配",
-            "B. Puglia 的 Orecchiette（耳型麵）配苦菜，搭 Negroamaro（苦對苦對比搭配）",
-            "C. Campania 的 Fiano di Avellino 配拿坡里海鮮義大利麵",
-            "D. Brunello di Montalcino 配拿坡里 Margherita 披薩"
+            "A. Puglia 的 Orecchiette（耳型麵）配苦菜，搭 Negroamaro（苦對苦對比搭配）",
+            "B. Vin Santo（甜酒）浸 Cantucci（杏仁餅）——Tuscany 傳統甜點搭配",
+            "C. Brunello di Montalcino 配拿坡里 Margherita 披薩",
+            "D. Campania 的 Fiano di Avellino 配拿坡里海鮮義大利麵"
           ],
           "correct": [
             0,
             1,
-            2
+            3
           ],
           "explanation": "Vin Santo 甜度高於 Cantucci，符合甜度法則；Negroamaro 草本苦韻呼應苦菜，是苦味對比智慧；Fiano 的礦物果香完美配海鮮。Brunello 過於飽滿，配 Margherita 披薩會壓制番茄和起司，且屬於不同產區——應選 Chianti 或 Fiano。"
         }
@@ -131,10 +131,10 @@
     {
       "question": "為何 Sagrantino 不適合清淡白魚？",
       "options": [
-        "顏色不搭",
-        "單寧極高，清淡料理無法平衡其澀感",
         "必須在 Umbria 喝",
-        "太甜"
+        "單寧極高，清淡料理無法平衡其澀感",
+        "太甜",
+        "顏色不搭"
       ],
       "answer": 1,
       "explanation": "Sagrantino 超高單寧需要蛋白質結合，清淡白魚無力駕馭。"
@@ -142,23 +142,23 @@
     {
       "question": "Sardinia 烤海鱸最道地的搭配是？",
       "options": [
-        "Cannonau 紅酒",
-        "Vermentino di Gallura",
         "Nero d'Avola",
-        "Soave"
+        "Soave",
+        "Cannonau 紅酒",
+        "Vermentino di Gallura"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Vermentino di Gallura 海風礦物感與海魚鮮甜互映，是「海風配海魚」的典範。"
     },
     {
       "question": "Tuscany 的 Vin Santo 最傳統的甜點搭配是？",
       "options": [
-        "提拉米蘇",
-        "Panna Cotta",
         "Cantucci 杏仁餅（浸入 Vin Santo）",
+        "Panna Cotta",
+        "提拉米蘇",
         "Cannoli"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "把 Cantucci 浸入 Vin Santo，是 Tuscany 最傳統的在地甜點文化，完全符合甜度法則。"
     }
   ]

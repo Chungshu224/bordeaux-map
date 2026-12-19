@@ -5,21 +5,21 @@
     {
       "question": "哪個品種被稱為「義大利之王」，釀造 Barolo 和 Barbaresco？",
       "options": [
-        "Sangiovese",
         "Nebbiolo",
-        "Barbera",
-        "Montepulciano"
+        "Sangiovese",
+        "Montepulciano",
+        "Barbera"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Nebbiolo 是義大利最偉大的紅葡萄品種，用於釀造 Barolo 和 Barbaresco 等頂級酒款。"
     },
     {
       "question": "Barbera 的主要特色是？",
       "options": [
-        "高單寧、低酸度",
+        "低單寧、低酸度",
         "低單寧、高酸度",
         "高單寧、高酸度",
-        "低單寧、低酸度"
+        "高單寧、低酸度"
       ],
       "answer": 1,
       "explanation": "Barbera 的獨特之處在於低單寧配合高酸度，使其非常適合日常飲用和配餐。"
@@ -27,19 +27,19 @@
     {
       "question": "哪個品種是義大利種植最廣的紅葡萄？",
       "options": [
-        "Nebbiolo",
-        "Sangiovese",
+        "Nero d'Avola",
         "Barbera",
-        "Nero d'Avola"
+        "Nebbiolo",
+        "Sangiovese"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Sangiovese 是義大利種植最廣泛的紅葡萄品種，尤其在托斯卡納地區。"
     },
     {
       "question": "Nero d'Avola 主要產自哪個產區？",
       "options": [
-        "Piemonte",
         "Tuscany",
+        "Piemonte",
         "Veneto",
         "Sicily"
       ],
@@ -116,27 +116,27 @@
           "type": "single",
           "question": "以下哪個描述最準確地說明了 Nebbiolo 的特性？",
           "options": [
-            "A. 低單寧低酸，果香豐沛，適合年輕飲用",
-            "B. 高酸高單寧但酒色偏淺寶石紅，邊緣帶磚橙色",
+            "A. 低單寧高酸，清爽易飲",
+            "B. 低單寧低酸，果香豐沛，適合年輕飲用",
             "C. 高酸高單寧，酒色極深如墨，不透光",
-            "D. 低單寧高酸，清爽易飲"
+            "D. 高酸高單寧但酒色偏淺寶石紅，邊緣帶磚橙色"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "Nebbiolo 矛盾之處在於：高酸高單寧（很有力道），但酒色卻偏淺寶石紅，隨陳年出現磚橙色邊緣。年輕時單寧極澀，需長期陳年才能軟化到最佳狀態。"
         },
         {
           "type": "multiple",
           "question": "關於 Sangiovese，以下哪些描述是正確的？（多選）",
           "options": [
-            "A. 義大利種植面積最廣的紅葡萄品種",
-            "B. 高酸中高單寧的特性",
-            "C. 代表酒款：Chianti 和 Brunello di Montalcino",
-            "D. 主要種植在皮埃蒙特"
+            "A. 高酸中高單寧的特性",
+            "B. 主要種植在皮埃蒙特",
+            "C. 義大利種植面積最廣的紅葡萄品種",
+            "D. 代表酒款：Chianti 和 Brunello di Montalcino"
           ],
           "correct": [
             0,
-            1,
-            2
+            2,
+            3
           ],
           "explanation": "Sangiovese 是義大利種植最廣的紅葡萄，以高酸、中高單寧著稱，是 Chianti、Brunello di Montalcino 等酒款的核心品種。它主要種植在中部義大利，皮埃蒙特罕見。"
         },
@@ -156,12 +156,12 @@
           "type": "single",
           "question": "Montepulciano d'Abruzzo（酒名）和 Vino Nobile di Montepulciano（酒名）的關鍵差異是？",
           "options": [
-            "A. 兩者完全相同，只是名稱不同",
-            "B. 前者是 Abruzzo 州的 Montepulciano 品種；後者是托斯卡納地名 Montepulciano，品種是 Sangiovese",
-            "C. 前者在托斯卡納；後者在 Abruzzo",
-            "D. 兩者品種和產地都一樣"
+            "A. 兩者品種和產地都一樣",
+            "B. 前者在托斯卡納；後者在 Abruzzo",
+            "C. 兩者完全相同，只是名稱不同",
+            "D. 前者是 Abruzzo 州的 Montepulciano 品種；後者是托斯卡納地名 Montepulciano，品種是 Sangiovese"
           ],
-          "correct": 1,
+          "correct": 3,
           "explanation": "典型的名稱陷阱！Montepulciano d'Abruzzo 是來自 Abruzzo 的 Montepulciano 品種紅酒；Vino Nobile di Montepulciano 是托斯卡納小鎮 Montepulciano 的酒，核心品種是 Sangiovese（當地稱 Prugnolo Gentile）。"
         },
         {
@@ -169,13 +169,13 @@
           "question": "關於 Nero d'Avola，以下哪些描述是正確的？（多選）",
           "options": [
             "A. 主要產自西西里",
-            "B. 濃郁豐沛，帶有成熟黑果和巧克力",
-            "C. 是義大利北部的代表品種",
-            "D. 在地中海炎熱氣候下表現出色"
+            "B. 是義大利北部的代表品種",
+            "C. 在地中海炎熱氣候下表現出色",
+            "D. 濃郁豐沛，帶有成熟黑果和巧克力"
           ],
           "correct": [
             0,
-            1,
+            2,
             3
           ],
           "explanation": "Nero d'Avola 是西西里島最著名的紅葡萄品種，在炎熱的地中海型氣候中充分成熟，釀出濃郁豐沛的紅酒，帶有成熟黑莓、黑棗和可可風味。它是南部而不是北部的代表品種。"

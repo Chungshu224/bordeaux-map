@@ -5,12 +5,12 @@
     {
       "question": "Nebbiolo 為什麼幾乎只在 Piemonte 表現卓越？",
       "options": [
-        "對風土要求極端（海拔、朝向、土壤、氣候）",
-        "容易種植",
         "早熟品種",
-        "適應性強"
+        "適應性強",
+        "對風土要求極端（海拔、朝向、土壤、氣候）",
+        "容易種植"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Nebbiolo 對風土要求極端：需要合適的海拔、向陽的朝向（南至西南）、石灰質泥灰岩土壤（Tortonian/Serravallian）與漫長的生長季，只在 Piemonte 特定區域完美表現。"
     },
     {
@@ -18,8 +18,8 @@
       "options": [
         "低酸高單寧",
         "酸度高、單寧低",
-        "甜型",
-        "適合陳年 30 年"
+        "適合陳年 30 年",
+        "甜型"
       ],
       "answer": 1,
       "explanation": "Barbera 酸度高、單寧低，這種特性讓它成為義大利料理的完美配酒。"
@@ -27,23 +27,23 @@
     {
       "question": "Sangiovese Grosso 主要用於哪個 DOCG？",
       "options": [
+        "Barbaresco",
         "Chianti Classico",
         "Brunello di Montalcino",
-        "Barolo",
-        "Barbaresco"
+        "Barolo"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Montalcino 的 Sangiovese（當地稱 Brunello，傳統上歸為 Grosso）是 Brunello di Montalcino DOCG 唯一允許的品種，酒款濃縮、單寧高，需陳年 5 年（Riserva 6 年）。"
     },
     {
       "question": "為什麼 Aglianico 被稱為「南方的 Nebbiolo」？",
       "options": [
         "顏色相似",
-        "單寧、酸度極高、需長時間陳年",
+        "價格相似",
         "產量相似",
-        "價格相似"
+        "單寧、酸度極高、需長時間陳年"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Aglianico 與 Nebbiolo 相似之處在於：單寧、酸度極高，需要長時間陳年，都是各自地區最高貴的品種，結構複雜、陳年潛力驚人。"
     }
   ],
@@ -131,12 +131,12 @@
           "type": "single",
           "question": "Nebbiolo 為什麼幾乎只在 Piemonte 表現卓越？",
           "options": [
-            "對風土要求極端（海拔、朝向、土壤、氣候）",
-            "容易種植",
             "早熟品種",
-            "適應性強"
+            "容易種植",
+            "適應性強",
+            "對風土要求極端（海拔、朝向、土壤、氣候）"
           ],
-          "correct": 0,
+          "correct": 3,
           "explanation": "Nebbiolo 對風土要求極端：需要合適的海拔、向陽的朝向（南至西南）、石灰質泥灰岩土壤（Tortonian/Serravallian）與漫長的生長季，只在 Piemonte 特定區域完美表現。"
         },
         {
@@ -156,35 +156,35 @@
           "question": "Sangiovese Grosso 主要用於哪個 DOCG？",
           "options": [
             "Chianti Classico",
-            "Brunello di Montalcino",
             "Barolo",
+            "Brunello di Montalcino",
             "Barbaresco"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Montalcino 的 Sangiovese（當地稱 Brunello，傳統上歸為 Grosso）是 Brunello di Montalcino DOCG 唯一允許的品種，酒款濃縮、單寧高，需陳年 5 年（Riserva 6 年）。"
         },
         {
           "type": "single",
           "question": "為什麼 Aglianico 被稱為「南方的 Nebbiolo」？",
           "options": [
-            "顏色相似",
-            "單寧、酸度極高、需長時間陳年",
+            "價格相似",
             "產量相似",
-            "價格相似"
+            "單寧、酸度極高、需長時間陳年",
+            "顏色相似"
           ],
-          "correct": 1,
+          "correct": 2,
           "explanation": "Aglianico 與 Nebbiolo 相似之處在於：單寧、酸度極高，需要長時間陳年，都是各自地區最高貴的品種，結構複雜、陳年潛力驚人。"
         },
         {
           "type": "single",
           "question": "Barolo 的「傳統派」與「現代派」的主要釀造差異是？",
           "options": [
-            "A. 葡萄品種不同",
-            "B. 橡木桶種類與浸皮時間",
-            "C. 採收時間不同",
-            "D. 種植密度不同"
+            "A. 橡木桶種類與浸皮時間",
+            "B. 葡萄品種不同",
+            "C. 種植密度不同",
+            "D. 採收時間不同"
           ],
-          "correct": 1,
+          "correct": 0,
           "explanation": "傳統派使用大型舊式 Slavonian 橡木桶長期陳年；現代派則縮短浸皮時間，並使用法國小橡木桶（barrique）。"
         }
       ]
