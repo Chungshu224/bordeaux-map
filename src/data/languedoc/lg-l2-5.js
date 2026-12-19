@@ -16,7 +16,7 @@ export const lessonContent = [
     highlights: [
       { id: 1, icon: "⚗️", title: "mutage", content: "在發酵途中加入 5–10% 葡萄烈酒（至少 95% abv）中止發酵，保留糖分（Wine With Seth）" },
       { id: 2, icon: "📍", title: "五個 AOP", content: "Banyuls、Banyuls Grand Cru、Maury、Rivesaltes、Muscat de Rivesaltes（Wine With Seth）" },
-      { id: 3, icon: "🕰️", title: "三種熟成路線", content: "一般分為保持新鮮果香的還原式熟成，與接觸空氣、日曬形成 rancio 的氧化式熟成（風格一般說法）" }
+      { id: 3, icon: "🕰️", title: "兩種熟成路線", content: "一般分為保持新鮮果香的還原式熟成，與接觸空氣、日曬形成 rancio 的氧化式熟成（風格一般說法）" }
     ],
     content: "<div class=\"content-overview\"><p class=\"lead-text\">VDN 的「風格」其實由熟成方式決定。</p></div>"
   },
