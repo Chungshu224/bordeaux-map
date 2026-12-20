@@ -11,7 +11,7 @@ export const usotherLearningState = reactive({
   userProgress: {
     level1: { completed: 0, total: 6 },
     level2: { completed: 0, total: 8 },
-    level3: { completed: 0, total: 7 }
+    level3: { completed: 0, total: 8 }
   },
   achievements: []
 })
@@ -188,7 +188,8 @@ export const usotherLearningLevels = {
         "title": "風土與新興產區",
         "lessonIds": [
           "us-l3-3",
-          "us-l3-4"
+          "us-l3-4",
+          "us-l3-8"
         ]
       },
       {
@@ -225,6 +226,12 @@ export const usotherLearningLevels = {
         "title": "其他新興產區",
         "description": "Idaho、Virginia 與 Texas 簡述",
         "duration": 18
+      },
+      {
+        "id": "us-l3-8",
+        "title": "墨西哥葡萄酒概覽",
+        "description": "北美補充：歷史、主要產區、品種與代表生產者，以及已查證的法規範圍",
+        "duration": 15
       },
       {
         "id": "us-l3-5",

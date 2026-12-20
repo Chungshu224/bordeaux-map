@@ -524,6 +524,7 @@ export const lessonModuleLoaders = {
   'us-l3-5': () => import('./usother/us-l3-5.js'),
   'us-l3-6': () => import('./usother/us-l3-6.js'),
   'us-l3-7': () => import('./usother/us-l3-7.js'),
+  'us-l3-8': () => import('./usother/us-l3-8.js'),
   // Argentina（框架版：Level 1–3，14 課空殼）
   'ar-l1-1': () => import('./argentina/ar-l1-1.js'),
   'ar-l1-2': () => import('./argentina/ar-l1-2.js'),

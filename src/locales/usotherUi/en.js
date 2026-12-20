@@ -1,5 +1,7 @@
 // 美國其他產區課程 UI／資料顯示字典（key 為繁體中文原文）
 export default {
+  "墨西哥葡萄酒概覽": "Mexican wine overview",
+  "北美補充：歷史、主要產區、品種與代表生產者，以及已查證的法規範圍": "North America supplement: history, main regions, varieties and producers, and the verified scope of regulation",
   "{done}/{total} 課程完成": "{done}/{total} lessons completed",
   "{done}/{total} 完成": "{done}/{total} done",
   "{n} 分鐘": "{n} min",
