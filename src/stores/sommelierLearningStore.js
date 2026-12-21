@@ -12,7 +12,7 @@ export const sommelierLearningState = reactive({
     level1: { completed: 0, total: 5 },
     level2: { completed: 0, total: 5 },
     level3: { completed: 0, total: 4 },
-    level4: { completed: 0, total: 3 }
+    level4: { completed: 0, total: 4 }
   },
   achievements: []
 })
@@ -217,6 +217,13 @@ export const sommelierLearningLevels = {
         "lessonIds": [
           "sm-l4-3"
         ]
+      },
+      {
+        "id": "SM4M3",
+        "title": "產區補充",
+        "lessonIds": [
+          "sm-l4-5"
+        ]
       }
     ],
     "lessons": [
@@ -237,6 +244,12 @@ export const sommelierLearningLevels = {
         "title": "CMS 綜合模擬",
         "description": "結合選擇題與簡答題，橫跨服務、搭配、烈酒、清酒與啤酒",
         "duration": 30
+      },
+      {
+        "id": "sm-l4-5",
+        "title": "產區細節補充（二）",
+        "description": "Alsace 瓶型與菜餚、Bandol、奧勒岡、玻璃塞與袋裝酒、掛樹時間",
+        "duration": 20
       }
     ]
   }
