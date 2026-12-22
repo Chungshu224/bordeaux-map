@@ -51,6 +51,8 @@ export default {
   "CMS 綜合模擬": "CMS mock exam",
   "結合選擇題與簡答題，橫跨服務、搭配、烈酒、清酒與啤酒": "Combines multiple-choice and short-answer questions across service, pairing, spirits, sake and beer",
   "產區補充": "Regional supplement",
+  "產區細節補充": "Regional detail supplement",
+  "勃艮第 Villages 級 AOC、Crémant d'Alsace、Club Trésors de Champagne、澳洲 GI 層級與 Scott Henry 棚架": "Burgundy's Villages AOCs, Crémant d'Alsace, Club Trésors de Champagne, Australia's GI hierarchy and the Scott Henry trellis",
   "產區細節補充（二）": "Regional detail supplement II",
   "Alsace 瓶型與菜餚、Bandol、奧勒岡、玻璃塞與袋裝酒、掛樹時間": "Alsace bottle and dishes, Bandol, Oregon producers, glass closures and bag-in-box, hang time",
   "實務": "Practice",
