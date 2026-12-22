@@ -12,7 +12,7 @@ export const sommelierLearningState = reactive({
     level1: { completed: 0, total: 5 },
     level2: { completed: 0, total: 5 },
     level3: { completed: 0, total: 4 },
-    level4: { completed: 0, total: 3 }
+    level4: { completed: 0, total: 4 }
   },
   achievements: []
 })
@@ -217,6 +217,13 @@ export const sommelierLearningLevels = {
         "lessonIds": [
           "sm-l4-3"
         ]
+      },
+      {
+        "id": "SM4M3",
+        "title": "產區補充",
+        "lessonIds": [
+          "sm-l4-4"
+        ]
       }
     ],
     "lessons": [
@@ -237,6 +244,12 @@ export const sommelierLearningLevels = {
         "title": "CMS 綜合模擬",
         "description": "結合選擇題與簡答題，橫跨服務、搭配、烈酒、清酒與啤酒",
         "duration": 30
+      },
+      {
+        "id": "sm-l4-4",
+        "title": "產區細節補充",
+        "description": "勃艮第 Villages 級 AOC、Crémant d'Alsace、Club Trésors de Champagne、澳洲 GI 層級與 Scott Henry 棚架",
+        "duration": 20
       }
     ]
   }
