@@ -417,6 +417,7 @@ export const lessonModuleLoaders = {
   'sm-l4-3': () => import('./sommelier/sm-l4-3.js'),
   'sm-l4-4': () => import('./sommelier/sm-l4-4.js'),
   'sm-l4-5': () => import('./sommelier/sm-l4-5.js'),
+  'sm-l4-6': () => import('./sommelier/sm-l4-6.js'),
   // 普羅旺斯與科西嘉（框架版：Level 1–3，18 課空殼）
   'pv-l1-1': () => import('./provence/pv-l1-1.js'),
   'pv-l1-2': () => import('./provence/pv-l1-2.js'),

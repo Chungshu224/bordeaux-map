@@ -12,7 +12,7 @@ export const sommelierLearningState = reactive({
     level1: { completed: 0, total: 5 },
     level2: { completed: 0, total: 5 },
     level3: { completed: 0, total: 4 },
-    level4: { completed: 0, total: 5 }
+    level4: { completed: 0, total: 6 }
   },
   achievements: []
 })
@@ -223,7 +223,8 @@ export const sommelierLearningLevels = {
         "title": "產區補充",
         "lessonIds": [
           "sm-l4-4",
-          "sm-l4-5"
+          "sm-l4-5",
+          "sm-l4-6"
         ]
       }
     ],
@@ -256,6 +257,12 @@ export const sommelierLearningLevels = {
         "id": "sm-l4-5",
         "title": "產區細節補充（二）",
         "description": "Alsace 瓶型與菜餚、Bandol、奧勒岡、玻璃塞與袋裝酒、掛樹時間",
+        "duration": 20
+      },
+      {
+        "id": "sm-l4-6",
+        "title": "產區細節補充（三）",
+        "description": "義大利東北 Prosecco 酒廠、西班牙 Galicia 與 Castilla y León、加州北岸生產者",
         "duration": 20
       }
     ]

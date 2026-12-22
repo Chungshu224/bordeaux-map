@@ -55,6 +55,8 @@ export default {
   "勃艮第 Villages 級 AOC、Crémant d'Alsace、Club Trésors de Champagne、澳洲 GI 層級與 Scott Henry 棚架": "Burgundy's Villages AOCs, Crémant d'Alsace, Club Trésors de Champagne, Australia's GI hierarchy and the Scott Henry trellis",
   "產區細節補充（二）": "Regional detail supplement II",
   "Alsace 瓶型與菜餚、Bandol、奧勒岡、玻璃塞與袋裝酒、掛樹時間": "Alsace bottle and dishes, Bandol, Oregon producers, glass closures and bag-in-box, hang time",
+  "產區細節補充（三）": "Regional detail supplement III",
+  "義大利東北 Prosecco 酒廠、西班牙 Galicia 與 Castilla y León、加州北岸生產者": "Prosecco producers of north-east Italy, Galicia and Castilla y León, North Coast California producers",
   "實務": "Practice",
   "侍酒服務・烈酒・清酒與啤酒・CMS 備考": "Service · Spirits · Sake and beer · CMS prep",
   "侍酒師實務": "Sommelier Practice",
