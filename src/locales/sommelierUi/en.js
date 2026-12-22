@@ -53,6 +53,8 @@ export default {
   "產區補充": "Regional supplement",
   "產區細節補充": "Regional detail supplement",
   "勃艮第 Villages 級 AOC、Crémant d'Alsace、Club Trésors de Champagne、澳洲 GI 層級與 Scott Henry 棚架": "Burgundy's Villages AOCs, Crémant d'Alsace, Club Trésors de Champagne, Australia's GI hierarchy and the Scott Henry trellis",
+  "產區細節補充（二）": "Regional detail supplement II",
+  "Alsace 瓶型與菜餚、Bandol、奧勒岡、玻璃塞與袋裝酒、掛樹時間": "Alsace bottle and dishes, Bandol, Oregon producers, glass closures and bag-in-box, hang time",
   "實務": "Practice",
   "侍酒服務・烈酒・清酒與啤酒・CMS 備考": "Service · Spirits · Sake and beer · CMS prep",
   "侍酒師實務": "Sommelier Practice",
