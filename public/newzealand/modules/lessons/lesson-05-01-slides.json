@@ -294,12 +294,12 @@
       "id": 11,
       "type": "timeline",
       "title": "灌溉管理時間線",
-      "events": [
-        { "period": "萌芽至開花前", "description": "充足供水，促進生長", "importance": "中" },
-        { "period": "開花期", "description": "減少灌溉，避免落花", "importance": "高" },
-        { "period": "坐果至轉色前", "description": "開始調虧灌溉，控制產量", "importance": "高" },
-        { "period": "轉色至成熟", "description": "精準控制水分脅迫，提升品質", "importance": "極高" },
-        { "period": "採收前 1-2 週", "description": "停止或最小化灌溉", "importance": "高" }
+      "items": [
+        { "year": "萌芽至開花前", "text": "充足供水，促進生長", "importance": "中" },
+        { "year": "開花期", "text": "減少灌溉，避免落花", "importance": "高" },
+        { "year": "坐果至轉色前", "text": "開始調虧灌溉，控制產量", "importance": "高" },
+        { "year": "轉色至成熟", "text": "精準控制水分脅迫，提升品質", "importance": "極高" },
+        { "year": "採收前 1-2 週", "text": "停止或最小化灌溉", "importance": "高" }
       ],
       "icon": "💧",
       "quiz": {
