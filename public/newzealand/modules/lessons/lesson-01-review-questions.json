@@ -3,29 +3,29 @@
     {
       "id": "q1",
       "question": "紐西蘭最知名的白葡萄品種是哪一種？",
-      "options": ["Chardonnay", "Sauvignon Blanc", "Riesling", "Gewürztraminer"],
-      "correct": 1,
+      "options": ["Chardonnay", "Riesling", "Sauvignon Blanc", "Gewürztraminer"],
+      "correct": 2,
       "explanation": "Sauvignon Blanc 是紐西蘭最具代表性的白葡萄品種，特別以 Marlborough 的風格聞名國際。"
     },
     {
       "id": "q2",
       "question": "哪一個產區以 Pinot Noir 最為著名？",
-      "options": ["Marlborough", "Hawke's Bay", "Central Otago", "Nelson"],
-      "correct": 2,
+      "options": ["Central Otago", "Hawke's Bay", "Marlborough", "Nelson"],
+      "correct": 0,
       "explanation": "Central Otago 以生產高品質的 Pinot Noir 而聞名，該地氣候涼爽並具有大幅日夜溫差。"
     },
     {
       "id": "q3",
       "question": "紐西蘭葡萄園普遍採用哪種環境政策或認證以強調可持續？",
-      "options": ["Organic NZ", "Sustainable Winegrowing New Zealand (SWNZ)", "GlobalGAP", "Fairtrade"],
-      "correct": 1,
+      "options": ["Organic NZ", "Fairtrade", "GlobalGAP", "Sustainable Winegrowing New Zealand (SWNZ)"],
+      "correct": 3,
       "explanation": "Sustainable Winegrowing New Zealand (SWNZ) 是紐西蘭常見的永續葡萄栽培認證，許多葡萄園採用此標準。"
     },
     {
       "id": "q4",
       "question": "紐西蘭的葡萄種植最早可追溯到哪一年？",
-      "options": ["1819", "1851", "1900", "1973"],
-      "correct": 0,
+      "options": ["1851", "1819", "1900", "1973"],
+      "correct": 1,
       "explanation": "1819 年傳教士 Samuel Marsden 在北島 Kerikeri 種下第一批葡萄藤，標誌著紐西蘭葡萄栽培的起點。"
     },
     {
@@ -38,15 +38,15 @@
     {
       "id": "q6",
       "question": "造成紐西蘭葡萄酒清新風格的主要氣候因素是？",
-      "options": ["高溫乾燥", "海洋性氣候與日夜溫差", "熱帶氣候", "長期霜凍"],
-      "correct": 1,
+      "options": ["海洋性氣候與日夜溫差", "高溫乾燥", "熱帶氣候", "長期霜凍"],
+      "correct": 0,
       "explanation": "海洋性氣候與顯著的日夜溫差能保留酸度並平衡糖分，造就紐西蘭葡萄酒清新而明亮的風格。"
     },
     {
       "id": "q7",
       "question": "若標示酒標上的單一品種（varietal），通常在紐西蘭需達到約多少比例？",
-      "options": ["50%", "75%", "85%", "100%"],
-      "correct": 2,
+      "options": ["50%", "75%", "100%", "85%"],
+      "correct": 3,
       "explanation": "若酒標標示單一品種，通常需至少 85% 來自該品種，以確保標示的可信性。"
     },
     {
@@ -66,15 +66,15 @@
     {
       "id": "q10",
       "question": "Pinot Noir 的成熟期與下列哪一項最相關？",
-      "options": ["高溫發酵", "土壤 pH", "成熟時的日照和溫差", "酒精度"],
-      "correct": 2,
+      "options": ["成熟時的日照和溫差", "土壤 pH", "高溫發酵", "酒精度"],
+      "correct": 0,
       "explanation": "Pinot Noir 對生長季的日照與日夜溫差非常敏感，影響成熟與風味發展。"
     },
     {
       "id": "q11",
       "question": "紐西蘭的主要出口市場通常包含下列哪一個國家？",
-      "options": ["俄羅斯", "美國", "蒙古", "巴西"],
-      "correct": 1,
+      "options": ["俄羅斯", "巴西", "蒙古", "美國"],
+      "correct": 3,
       "explanation": "紐西蘭葡萄酒的主要出口市場包含英國、美國、澳洲等，美國為重要市場之一。"
     },
     {
@@ -94,43 +94,43 @@
     {
       "id": "q14",
       "question": "Central Otago 的地理特徵對葡萄釀造有何影響？",
-      "options": ["熱帶低海拔", "大幅日夜溫差與山谷地形", "沿海高濕度", "土壤鹽分高"],
-      "correct": 1,
+      "options": ["大幅日夜溫差與山谷地形", "熱帶低海拔", "沿海高濕度", "土壤鹽分高"],
+      "correct": 0,
       "explanation": "Central Otago 有顯著的日夜溫差與山谷地形，利於 Pinot Noir 等品種發展集中的風味。"
     },
     {
       "id": "q15",
       "question": "若希望酒款呈現奶油與乳化口感，釀造師常使用下列哪種手法？",
-      "options": ["高溫發酵", "橡木桶發酵或進行乳酸菌發酵(MLF)", "瞬間過濾", "添加糖"],
-      "correct": 1,
+      "options": ["高溫發酵", "添加糖", "瞬間過濾", "橡木桶發酵或進行乳酸菌發酵(MLF)"],
+      "correct": 3,
       "explanation": "橡木桶發酵與乳酸菌發酵 (Malolactic fermentation) 常被用來帶出奶油、乳化的口感與更柔和的酸度。"
     },
     {
       "id": "q16",
       "question": "哪項不是 Marlborough Sauvignon Blanc 常見的味覺描述？",
-      "options": ["青椒/青草氣息", "熱帶水果香氣", "高酸度", "重度單寧"],
-      "correct": 3,
+      "options": ["青椒/青草氣息", "重度單寧", "高酸度", "熱帶水果香氣"],
+      "correct": 1,
       "explanation": "Sauvignon Blanc 通常酸度高且有草本或熱帶水果風格，但並不以重度單寧為特徵。"
     },
     {
       "id": "q17",
       "question": "紐西蘭葡萄酒在國際上的成功，主要以哪一種風格打開市場？",
-      "options": ["濃郁橡木風格 Chardonnay", "清新果香型 Sauvignon Blanc", "高甜冰酒", "天然低酸葡萄酒"],
-      "correct": 1,
+      "options": ["濃郁橡木風格 Chardonnay", "高甜冰酒", "清新果香型 Sauvignon Blanc", "天然低酸葡萄酒"],
+      "correct": 2,
       "explanation": "清新果香型的 Sauvignon Blanc 是早期讓紐西蘭打開國際市場的代表風格。"
     },
     {
       "id": "q18",
       "question": "哪一項管理做法可減少春季霜凍對葡萄園的損害？",
-      "options": ["延後採收", "使用風扇或暖爐防霜", "增加灌溉", "增加施肥"],
-      "correct": 1,
+      "options": ["使用風扇或暖爐防霜", "延後採收", "增加灌溉", "增加施肥"],
+      "correct": 0,
       "explanation": "在有霜風險的地區（如 Central Otago），農民會使用風扇、暖爐或其他方法來降低霜害。"
     },
     {
       "id": "q19",
       "question": "紐西蘭的出口導向型產業意味著什麼？",
-      "options": ["主要生產內需市場", "大部分生產銷往海外市場", "只生產精品酒不出口", "以葡萄汁出口為主"],
-      "correct": 1,
+      "options": ["主要生產內需市場", "以葡萄汁出口為主", "只生產精品酒不出口", "大部分生產銷往海外市場"],
+      "correct": 3,
       "explanation": "紐西蘭葡萄酒以出口為導向，約90% 的產量銷往海外市場，重視國際品牌與品質。"
     },
     {
@@ -143,22 +143,22 @@
     {
       "id": "q21",
       "question": "哪一項是品酒筆記中常記錄的要素？",
-      "options": ["瓶蓋顏色", "香氣、口感、餘味與平衡", "進口商名稱", "條形碼"],
-      "correct": 1,
+      "options": ["瓶蓋顏色", "進口商名稱", "香氣、口感、餘味與平衡", "條形碼"],
+      "correct": 2,
       "explanation": "品酒筆記通常記錄香氣、口感結構、餘味、平衡與整體品質等要素。"
     },
     {
       "id": "q22",
       "question": "在餐酒搭配中，哪個原則最重要？",
-      "options": ["價格相近", "風味強度相匹配", "顏色配對", "酒標設計配食物擺盤"],
-      "correct": 1,
+      "options": ["風味強度相匹配", "價格相近", "顏色配對", "酒標設計配食物擺盤"],
+      "correct": 0,
       "explanation": "餐酒搭配的關鍵是強度與風味相匹配，例如濃郁菜餚搭配較飽滿的酒款。"
     },
     {
       "id": "q23",
       "question": "哪一種葡萄酒最適合搭配油膩食物？",
-      "options": ["高酸白酒", "甜型葡萄酒", "重型紅酒", "加烈酒"],
-      "correct": 0,
+      "options": ["加烈酒", "甜型葡萄酒", "重型紅酒", "高酸白酒"],
+      "correct": 3,
       "explanation": "高酸度的白酒有助於切脂，能平衡油膩食物的油膩感。"
     },
     {
@@ -171,22 +171,22 @@
     {
       "id": "q25",
       "question": "何謂 Malolactic Fermentation (MLF) 的主要效果？",
-      "options": ["將酒精轉化為糖", "將蘋果酸轉為乳酸，降低尖銳酸度並增加圓潤感", "產生二氧化碳使酒起泡", "去除單寧"],
-      "correct": 1,
+      "options": ["將酒精轉化為糖", "產生二氧化碳使酒起泡", "將蘋果酸轉為乳酸，降低尖銳酸度並增加圓潤感", "去除單寧"],
+      "correct": 2,
       "explanation": "MLF 會將較尖銳的蘋果酸轉成較柔和的乳酸，使酒款口感更圓潤、柔和。"
     },
     {
       "id": "q26",
       "question": "哪一項可被視為葡萄酒品質的長期指標？",
-      "options": ["瓶蓋重量", "酸度、單寧與結構的平衡", "價格標籤", "酒標字體大小"],
-      "correct": 1,
+      "options": ["酸度、單寧與結構的平衡", "瓶蓋重量", "價格標籤", "酒標字體大小"],
+      "correct": 0,
       "explanation": "酸度、單寧與整體結構的平衡常被用來評估一款酒的陳年與品質潛力。"
     },
     {
       "id": "q27",
       "question": "哪個產區以 Sauvignon Blanc 的草本與熱帶水果香氣著稱？",
-      "options": ["Hawke's Bay", "Marlborough", "Central Otago", "Nelson"],
-      "correct": 1,
+      "options": ["Hawke's Bay", "Nelson", "Central Otago", "Marlborough"],
+      "correct": 3,
       "explanation": "Marlborough 的 Sauvignon Blanc 以草本、青草與熱帶水果香氣聞名。"
     },
     {
@@ -200,24 +200,24 @@
       "id": "q29",
       "question": "哪一個事件被視為將紐西蘭葡萄酒推向國際市場的重要契機？",
       "options": [
-        "Cloudy Bay 在 1990 年代成為國際知名品牌",
-        "根瘤蚜蟲 (Phylloxera) 在紐西蘭大規模爆發",
         "Central Otago 在 1800 年代大量出口 Pinot Noir",
+        "根瘤蚜蟲 (Phylloxera) 在紐西蘭大規模爆發",
+        "Cloudy Bay 在 1990 年代成為國際知名品牌",
         "政府禁止葡萄酒出口到英國"
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": "Cloudy Bay 在 1990 年代成為國際市場上的標誌性品牌，尤其以 Marlborough 的 Sauvignon Blanc 成名，是推動紐西蘭葡萄酒進入國際舞台的重要事件。"
     },
     {
       "id": "q30",
       "question": "在品酒與餐酒搭配中，葡萄酒的酸度最直接影響下列哪一項？",
       "options": [
-        "酒標上的酒精標示",
         "與食物搭配時的切脂與清新感",
+        "酒標上的酒精標示",
         "葡萄品種名稱的拼寫",
         "瓶塞的材質選擇"
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": "酸度會影響葡萄酒的清新感及與油膩食物搭配時的切脂效果，因此在餐酒搭配上是非常重要的感官層面。"
     }
   ]
