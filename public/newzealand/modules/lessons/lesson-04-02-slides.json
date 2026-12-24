@@ -31,7 +31,7 @@
       "subtitle": "Central Otago 葡萄酒業的獨特起源",
       "items": [
         { "year": "1860年代", "text": "法國淘金移民 Jean Desire Feraud 在 Clyde 一帶試種葡萄並小規模釀酒，作品甚至曾於澳洲葡萄酒競賽獲獎，被視為 Central Otago 的第一位釀酒人。" },
-        { "year": "1974年", "text": "Rolfe 與 Lois Mills 夫婦在 Wanaka 湖畔創立 Rippon Vineyard，是產區現代葡萄酒業最早的拓荒者之一。" },
+        { "year": "1975年", "text": "Rolfe 與 Lois Mills 夫婦在 Wanaka 湖畔的家族農場試種第一批實驗葡萄（1982 年種下首個商業葡萄園區塊），是產區現代葡萄酒業最早的拓荒者之一。" },
         { "year": "1981年", "text": "Alan Brady 在 Gibbston 山谷試種實驗性葡萄園，隨後創立 Gibbston Valley Wines，成為產區現代釀酒的重要推手，Gibbston 也因此被稱為「Central Otago 葡萄酒的搖籃」。" },
         { "year": "1990年代", "text": "Felton Road（Bannockburn）等酒莊相繼投入生物動力法與有機栽培，確立產區在國際 Pinot Noir 版圖上的地位。" },
         { "year": "現今", "text": "Central Otago 已發展出 Bannockburn、Bendigo、Gibbston、Cromwell Basin、Wanaka、Alexandra 六大子產區，是紐西蘭 Pinot Noir 種植面積第二大的產區，僅次於 Marlborough。" }
@@ -112,7 +112,7 @@
       "title": "代表酒莊速覽",
       "icon": "🏅",
       "features": [
-        { "title": "Rippon Vineyard", "description": "Rolfe 與 Lois Mills 於 1974 年在 Wanaka 湖畔創立，是產區最早的拓荒酒莊之一，如今由第二代經營，以生物動力法與湖景梯田聞名。", "icon": "🏞️" },
+        { "title": "Rippon Vineyard", "description": "Rolfe 與 Lois Mills 於 1975 年在 Wanaka 湖畔家族農場試種第一批葡萄（1982 年種下首個葡萄園區塊），是產區最早的拓荒酒莊之一，如今由第二代經營，以生物動力法與湖景梯田聞名。", "icon": "🏞️" },
         { "title": "Felton Road（Bannockburn）", "description": "以嚴謹的生物動力法栽培與地塊分級著稱，是 Central Otago 最受國際評論家推崇的酒莊之一。", "icon": "🌿" },
         { "title": "Gibbston Valley Wines", "description": "由拓荒者 Alan Brady 於 1981 年創立，是產區現代釀酒業的起點之一，也設有紐西蘭第一座大型酒窖岩洞供遊客參觀。", "icon": "🍇" }
       ]
@@ -140,7 +140,7 @@
       "icon": "🔑",
       "points": [
         "Central Otago 是世界最南端的重要產區，也是紐西蘭唯一具真正大陸性氣候的產區，起源可追溯至 1860 年代淘金移民 Jean Desire Feraud",
-        "1974 年 Rippon Vineyard 與 1981 年 Alan Brady 在 Gibbston 的拓荒，開啟了現代葡萄酒業的篇章",
+        "1975 年 Rippon Vineyard 試種與 1981 年 Alan Brady 在 Gibbston 的拓荒，開啟了現代葡萄酒業的篇章",
         "強烈日夜溫差與短生長季，讓 Pinot Noir 展現純淨果香、清晰結構與良好陳年潛力",
         "Bannockburn、Bendigo、Gibbston、Cromwell Basin、Wanaka 等子產區風土各異，地塊選擇與生物動力法栽培是塑造風格的關鍵"
       ]
