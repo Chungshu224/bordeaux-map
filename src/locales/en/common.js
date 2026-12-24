@@ -96,6 +96,7 @@ export default {
     morocco:        "Morocco",
     tunisia:        "Tunisia",
     uruguay:        "Uruguay",
+    mexico:         "Mexico",
     provence:         'Provence and Corsica',
     canada:         'Canada',
     languedoc:      'Languedoc-Roussillon',

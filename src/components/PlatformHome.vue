@@ -1117,6 +1117,48 @@
             </div>
           </div>
 
+          <!-- ── 墨西哥（僅管理員可見，上線前預覽，不販售）── -->
+          <div v-if="isAdmin" class="course-card mexico">
+            <div :class="['card-status', courseStatuses.mexico ? 'active' : 'planning']">
+              {{ $t('home.courses.common.statusAdmin') }}
+            </div>
+            <div class="card-hero">
+              <div class="card-icon">🌵</div>
+              <div class="card-region">Valle de Guadalupe · Parras · Querétaro</div>
+              <h3 class="card-title">{{ $t('home.courses.mexico.title') }}</h3>
+              <p class="card-desc">{{ $t('home.courses.mexico.desc') }}</p>
+            </div>
+            <div class="course-preview-strip mexico-strip">
+              <div class="cp-stat">
+                <span class="cp-num">1597</span>
+                <span class="cp-label" v-html="$t('home.courses.mexico.s1label')"></span>
+              </div>
+              <div class="cp-divider"></div>
+              <div class="cp-stat">
+                <span class="cp-num">2018</span>
+                <span class="cp-label" v-html="$t('home.courses.mexico.s2label')"></span>
+              </div>
+              <div class="cp-divider"></div>
+              <div class="cp-stat">
+                <span class="cp-num">🌊</span>
+                <span class="cp-label" v-html="$t('home.courses.mexico.s3label')"></span>
+              </div>
+              <div class="cp-divider"></div>
+              <div class="cp-stat">
+                <span class="cp-num">📜</span>
+                <span class="cp-label" v-html="$t('home.courses.mexico.s4label')"></span>
+              </div>
+            </div>
+            <div class="course-preview-features mexico-features">
+              <span class="cpf-item mexico-tag">{{ ck($t('home.courses.mexico.f1')) }}</span>
+              <span class="cpf-item mexico-tag">{{ ck($t('home.courses.mexico.f2')) }}</span>
+              <span class="cpf-item mexico-tag">{{ ck($t('home.courses.mexico.f3')) }}</span>
+            </div>
+            <div class="card-enter-cta">
+              <button class="btn-enter-course" @click="router.push('/mexico')">{{ $t('home.courses.common.enterAdmin') }} →</button>
+            </div>
+          </div>
+
           <!-- ── 侍酒師實務（僅管理員可見，上線前預覽）── -->
           <div v-if="isAdmin" class="course-card sommelier">
             <div :class="['card-status', courseStatuses.sommelier ? 'active' : 'planning']">
@@ -2110,6 +2152,7 @@ const courseConfig = computed(() => [
   { id: 'morocco', label: t('home.courses.labels.morocco'), route: '/morocco', group: 'newworld' },
   { id: 'tunisia', label: t('home.courses.labels.tunisia'), route: '/tunisia', group: 'newworld' },
   { id: 'uruguay', label: t('home.courses.labels.uruguay'), route: '/uruguay', group: 'newworld' },
+  { id: 'mexico', label: t('home.courses.labels.mexico'), route: '/mexico', group: 'newworld' },
   { id: 'provence', label: t('home.courses.labels.provence'), route: '/provence', group: 'france' },
   { id: 'usother', label: t('home.courses.labels.usother'), route: '/usother', group: 'newworld' },
   { id: 'argentina', label: t('home.courses.labels.argentina'), route: '/argentina', group: 'newworld' },
@@ -2134,7 +2177,7 @@ const courseStatuses = ref({ bordeaux: true, bourgogne: true, italy: true, spain
 const courseShowHome = ref({ bordeaux: true, bourgogne: true, italy: true, spain: false, germany: false, portugal: false, australia: false, newzealand: false, loire: false, california: false, hungary: false, switzerland: false, georgia: false, easterneurope: false, turkey: false, greece: false, rhone: false, champagne: false, languedoc: false, southwest: false, brandy: false, diploma: false, sommelier: false, provence: false, canada: false, usother: false, argentina: false, chile: false, southafrica: false, austria: false, alsace: false })
 
 // 尚未公開、只有管理員看得到的課程（公開時從此清單移除，並把 show_on_home 設為 true）
-const ADMIN_ONLY_COURSES = ['greece', 'rhone', 'champagne', 'austria', 'southafrica', 'usother', 'argentina', 'chile', 'languedoc', 'southwest', 'brandy', 'provence', 'canada', 'diploma', 'sommelier', 'morocco', 'tunisia', 'uruguay', 'fortified', 'd1', 'd2', 'switzerland', 'georgia', 'easterneurope', 'turkey']
+const ADMIN_ONLY_COURSES = ['greece', 'rhone', 'champagne', 'austria', 'southafrica', 'usother', 'argentina', 'chile', 'languedoc', 'southwest', 'brandy', 'provence', 'canada', 'diploma', 'sommelier', 'morocco', 'tunisia', 'uruguay', 'mexico', 'fortified', 'd1', 'd2', 'switzerland', 'georgia', 'easterneurope', 'turkey']
 
 
 async function loadCourseData() {
@@ -2871,6 +2914,7 @@ onMounted(async () => {
 .course-card.morocco { border-color: rgba(193,39,45,0.4); background: rgba(193,39,45,0.05); }
 .course-card.tunisia { border-color: rgba(181,18,27,0.4); background: rgba(181,18,27,0.05); }
 .course-card.uruguay { border-color: rgba(31,95,168,0.4); background: rgba(31,95,168,0.05); }
+.course-card.mexico { border-color: rgba(14,107,71,0.4); background: rgba(14,107,71,0.05); }
 .course-card.sommelier { border-color: rgba(107,45,60,0.4); background: rgba(107,45,60,0.05); }
 .course-card.provence { border-color: rgba(111,90,168,0.4); background: rgba(111,90,168,0.05); }
 .course-card.canada { border-color: rgba(200,16,46,0.4); background: rgba(200,16,46,0.05); }
@@ -3016,6 +3060,12 @@ onMounted(async () => {
 .uruguay-strip .cp-label { color: #13294B; }
 .uruguay-strip .cp-divider { background: rgba(31,95,168,0.25); }
 .uruguay-features .uruguay-tag { color: #1F5FA8; background: rgba(31,95,168,0.06); border-color: rgba(31,95,168,0.25); }
+/* Mexico card */
+.mexico-strip { background: rgba(14,107,71,0.07); border-color: rgba(14,107,71,0.22); }
+.mexico-strip .cp-num { color: #0E6B47; font-size: 0.9rem; }
+.mexico-strip .cp-label { color: #08311F; }
+.mexico-strip .cp-divider { background: rgba(14,107,71,0.25); }
+.mexico-features .mexico-tag { color: #0E6B47; background: rgba(14,107,71,0.06); border-color: rgba(14,107,71,0.25); }
 
 /* Sommelier card */
 .sommelier-strip { background: rgba(107,45,60,0.07); border-color: rgba(107,45,60,0.22); }
