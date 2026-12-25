@@ -35,9 +35,9 @@ const P1M1L1_slides = [
       </ul>
       <h4>📊 葡萄牙葡萄酒的數字</h4>
       <ul>
-        <li>葡萄種植面積：約 <strong>19 萬公頃</strong></li>
+        <li>葡萄種植面積：約 <strong>17 萬公頃</strong>（2024 年，IVV）</li>
         <li>法定 DOC 產區：超過 <strong>30 個</strong></li>
-        <li>年產量：約 <strong>7 億公升</strong>，全球前 10 大產酒國</li>
+        <li>年產量：近年約 <strong>6–7 億公升</strong>（2025 年 OIV 初估約 6.2 億公升，居全球第 11），隨氣候年份波動</li>
       </ul>
     `,
   },
@@ -135,7 +135,7 @@ const P1M1L2_slides = [
       </ul>
       <h4>⛰️ 中北部（Centro Norte）</h4>
       <ul>
-        <li><strong>Terras de Cister</strong>：包含 Távora-Varosa（葡萄牙最高海拔產區）</li>
+        <li><strong>Terras de Cister</strong>：包含 Távora-Varosa（高海拔氣泡酒產區）</li>
         <li><strong>Beira Atlântico</strong>：包含 Bairrada 與 Dão</li>
         <li><strong>Terras do Dão</strong>：花崗岩高地，Dão DOC 精華</li>
         <li><strong>Terras da Beira</strong>：包含 Beira Interior，山地嚴峻</li>
@@ -185,7 +185,7 @@ const P1M1L2_slides = [
     question: '以下哪個是葡萄牙最大的 DOC（面積最大的法定產區）？',
     options: ['Douro', 'Alentejo', 'Vinho Verde', 'Dão'],
     answer: 2,
-    explanation: 'Vinho Verde 位於葡萄牙西北部的 Minho 大區，是葡萄牙面積最大的 DOC，覆蓋約 21,000 公頃。',
+    explanation: 'Vinho Verde 位於葡萄牙西北部的 Minho 大區，是葡萄牙面積最大的 DOC，覆蓋約 24,000 公頃（Wines of Portugal）。',
   },
   {
     type: 'quiz',
@@ -827,7 +827,7 @@ const P1M4L2_slides = [
     title: 'Vinho Verde — 最大 DOC 的清新綠酒',
     subtitle: 'Level 1 · 第十一課',
     points: [
-      { icon: '🌿', label: '最大 DOC', text: '葡萄牙面積最大的 DOC，約 21,000 公頃' },
+      { icon: '🌿', label: '最大 DOC', text: '葡萄牙面積最大的 DOC，約 24,000 公頃' },
       { icon: '💦', label: '「綠酒」的真正含義', text: '指年輕新鮮的酒，不是顏色！可以是白、紅、粉紅' },
       { icon: '⭐', label: '9 個子產區', text: '包含頂級 Alvarinho 的 Monção 和 Melgaço' },
     ],
@@ -883,7 +883,7 @@ const P1M4L2_slides = [
   {
     type: 'vinho-verde-subregions',
     title: '🌿 Vinho Verde 9 大子產區互動深度',
-    description: 'Vinho Verde 是葡萄牙最大的 DOC（約 21,000 ha），9 個子產區各有主導品種與風土差異——從頂級 Alvarinho 重鎮 Monção/Melgaço 到深色 Vinhão 紅酒重鎮 Sousa/Baião 的完整互動探索',
+    description: 'Vinho Verde 是葡萄牙最大的 DOC（約 24,000 ha），9 個子產區各有主導品種與風土差異——從頂級 Alvarinho 重鎮 Monção/Melgaço 到深色 Vinhão 紅酒重鎮 Sousa/Baião 的完整互動探索',
   },
 ]
 
@@ -1910,10 +1910,10 @@ const P2M2L4_slides = [
     type: 'cover',
     icon: '🏰',
     gradient: 'linear-gradient(135deg, #37474f, #546e7a)',
-    title: 'Távora-Varosa：葡萄牙最高海拔氣泡酒',
+    title: 'Távora-Varosa：高海拔氣泡酒',
     subtitle: 'Level 2 · Terras de Cister',
     points: [
-      { icon: '🏔️', label: '葡萄牙最高海拔 DOC', text: '海拔 500–900m，是全葡萄牙海拔最高的葡萄酒產區' },
+      { icon: '🏔️', label: '高海拔 DOC', text: '海拔約 500–800m，屬葡萄牙的高海拔葡萄酒產區' },
       { icon: '🫧', label: '氣泡酒傳統', text: '1989 年成為葡萄牙第一個官方認可的氣泡酒 DOC（Espumante Bruto）' },
       { icon: '⛪', label: '西多會修道院', text: 'Terras de Cister（西多之地），葡萄酒文化源自西多會 Salzedas 修道院' },
     ],
@@ -1921,7 +1921,7 @@ const P2M2L4_slides = [
   {
     type: 'map',
     title: 'Távora-Varosa DOC 產區地圖',
-    description: '葡萄牙海拔最高的 DOC（500–700 公尺），Douro 河上游南岸，涼爽氣候出產最精緻的傳統法氣泡酒',
+    description: '高海拔 DOC（約 500–800 公尺），Douro 河上游南岸，涼爽氣候出產最精緻的傳統法氣泡酒',
     mapRegion: 'Távora-Varosa',
   },,
 
@@ -1930,10 +1930,10 @@ const P2M2L4_slides = [
     icon: '🗺️',
     title: 'Távora-Varosa DOC 的特色',
     html: `
-      <p><strong>Távora-Varosa DOC</strong> 位於葡萄牙中北部，是全葡萄牙海拔最高的葡萄酒產區，也是第一個法定氣泡酒 DOC。</p>
+      <p><strong>Távora-Varosa DOC</strong> 位於葡萄牙中北部，是高海拔的葡萄酒產區，也是第一個法定氣泡酒 DOC。</p>
       <h4>🏔️ 地理與氣候</h4>
       <ul>
-        <li>位於 <strong>Douro 以南，Dão 以北</strong>的山地，海拔 500–900m</li>
+        <li>位於 <strong>Douro 以南，Dão 以北</strong>的山地，海拔約 500–800m</li>
         <li>大陸型氣候，夏涼冬寒，日夜溫差大</li>
         <li>土壤：花崗岩和片岩，貧瘠排水良好</li>
         <li>高海拔確保了葡萄緩慢成熟，保留高酸度——是釀造優質氣泡酒的理想條件</li>
@@ -1957,13 +1957,13 @@ const P2M2L4_slides = [
     question: 'Távora-Varosa DOC 在葡萄牙氣泡酒歷史上的特殊地位是？',
     options: ['葡萄牙產量最大的氣泡酒產區', '葡萄牙第一個官方認可的氣泡酒 DOC（1989 年）', '葡萄牙海拔最低的氣泡酒產區', '使用查瑪特法的代表性氣泡酒產區'],
     answer: 1,
-    explanation: '1989 年，Távora-Varosa 成為葡萄牙第一個官方認可的氣泡酒（Espumante）DOC。高海拔（500–900m）和大陸型氣候確保了高酸度，使用傳統法（Método Clássico），酒泥陳年最少 18 個月。',
+    explanation: '1989 年，Távora-Varosa 成為葡萄牙第一個官方認可的氣泡酒（Espumante）DOC。高海拔（約 500–800m）和大陸型氣候確保了高酸度，使用傳統法（Método Clássico），酒泥陳年最少 18 個月。',
   },
   {
     type: 'summary',
     message: '恭喜完成 Terras de Cister / Távora-Varosa 課程！',
     keyPoints: [
-      'Távora-Varosa 是葡萄牙最高海拔 DOC（500–900m），也是最涼爽的產區之一',
+      'Távora-Varosa 是高海拔 DOC（約 500–800m），也是最涼爽的產區之一',
       '1989 年成為葡萄牙第一個官方氣泡酒 DOC，使用傳統法',
       '酒泥陳年最少 18 個月，品質標準高於 Bairrada',
       '西多會修道院（Terras de Cister）是此地葡萄酒文化的歷史根源',
@@ -4467,7 +4467,7 @@ const P3M3L1_slides = [
     title: 'Espumante：葡萄牙氣泡酒全解析',
     subtitle: 'Level 3 · Bairrada・Vinho Verde・Távora-Varosa',
     points: [
-      { icon: '🫧', label: 'Espumante 三大產地', text: 'Bairrada（傳統法紅白）・Vinho Verde（自然微氣泡）・Távora-Varosa（最高海拔）' },
+      { icon: '🫧', label: 'Espumante 三大產地', text: 'Bairrada（傳統法紅白）・Vinho Verde（自然微氣泡）・Távora-Varosa（高海拔）' },
       { icon: '🥂', label: '傳統法 vs. 自然氣泡', text: '傳統法（瓶中二次發酵）vs. Vinho Verde 的天然 CO₂ 殘留——兩種截然不同的氣泡酒哲學' },
       { icon: '🏆', label: '葡萄牙氣泡酒的地位', text: '近年在世界大賽屢獲大獎，Bairrada Espumante 已進入世界頂級氣泡酒的行列' },
     ],
@@ -4505,7 +4505,7 @@ const P3M3L1_slides = [
     items: [
       { icon: '🏅', label: 'Bairrada Espumante（傳統法）', desc: '瓶中二次發酵，酒泥陳年 9–36 個月，細緻持久氣泡，礦物感強。有白色（Bical）和獨特紅色（Baga）', color: '#1565c0' },
       { icon: '🌿', label: 'Vinho Verde 微氣泡（天然殘留）', desc: '傳統為 MLF 副產 CO₂、今日多為充入 CO₂，輕微氣泡（低於 1 bar vs. 傳統法 約 6 bar），清爽怡人，適合海鮮', color: '#006600' },
-      { icon: '🏔️', label: 'Távora-Varosa Espumante（傳統法）', desc: '葡萄牙第一個氣泡酒 DOC（1989），最高海拔（500–900m），酒泥陳年 18+ 個月，以 Malvasia Fina 為主', color: '#37474f' },
+      { icon: '🏔️', label: 'Távora-Varosa Espumante（傳統法）', desc: '葡萄牙第一個氣泡酒 DOC（1989），高海拔（約 500–800m），酒泥陳年 18+ 個月，以 Malvasia Fina 為主', color: '#37474f' },
     ],
   },
   {
@@ -4533,7 +4533,7 @@ const P3M3L1_slides = [
     keyPoints: [
       'Bairrada：最重要的傳統法氣泡酒，酒泥陳年 9–36 個月，有白色（Bical）和獨特紅色（Baga）',
       'Vinho Verde：在桶中保留天然 CO₂，輕微氣泡（低於 1 bar），清爽適合海鮮',
-      'Távora-Varosa：葡萄牙第一個氣泡酒 DOC（1989），最高海拔，酒泥陳年 18+ 個月',
+      'Távora-Varosa：葡萄牙第一個氣泡酒 DOC（1989），高海拔，酒泥陳年 18+ 個月',
       'Baga 紅色傳統法氣泡酒是世界最獨特的氣泡酒之一',
     ],
   },

@@ -23,7 +23,7 @@
 
     <LevelTrack
       title="選擇課程階段"
-      subtitle="4 階段、62 堂課——從入門到大師加烈酒工藝。"
+      subtitle="4 階段、54 堂課——從入門到大師加烈酒工藝。"
       :levels="levelData"
       @enter="(n) => emit('startLevel', `level${n}`)"
     />
@@ -82,7 +82,7 @@ const theme = getTheme('portugal')
 const showAchievement = ref(false)
 const showProgress = ref(false)
 
-const totalLessonCount = 62 // 13 + 22 + 15 + 12
+const totalLessonCount = 54 // 13 + 17 + 14 + 10（與 courseLevels.js 的 totalLessons 一致）
 
 const heroStats = [
   { value: '14',   label: '法定產區' },
