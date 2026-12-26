@@ -163,7 +163,7 @@ const P1M1L2_slides = [
     title: '葡萄牙產區全覽地圖',
     description: '從 Minho（最北）到 Algarve（最南），14 大葡萄酒大區的地理分布——大西洋氣候帶 vs. 大陸型氣候帶',
     mapRegions: ['Vinho Verde', 'Douro', 'Dão', 'Bairrada', 'Alentejo', 'Algarve', 'Lisboa', 'DoTejo'],
-  },,
+  },
 
   {
     type: 'compare',
@@ -621,7 +621,7 @@ const P1M3L3_slides = [
     title: '葡萄牙品種 × 產區分布地圖',
     description: '主要品種的核心地理：Alvarinho（Vinho Verde 北部）→ Touriga Nacional（Douro/Dão）→ Aragonez（Alentejo）→ Moscatel（Setúbal）',
     mapRegions: ['Vinho Verde', 'Douro', 'Dão', 'Alentejo', 'DoTejo'],
-  },,
+  },
 
   {
     type: 'content',
@@ -1385,7 +1385,7 @@ const P2M1L3_slides = [
     title: 'Vinho Verde DOC 產區地圖',
     description: 'Vinho Verde 是葡萄牙最大 DOC，Minho 地區 9 個子產區——Alvarinho 主要集中於最北的 Monção e Melgaço',
     mapRegion: 'Vinho Verde',
-  },,
+  },
 
   {
     type: 'content',
@@ -1527,7 +1527,7 @@ const P2M1L4_slides = [
     title: 'Trás-os-Montes DOC 產區地圖',
     description: '「山的另一邊」——葡萄牙最偏遠的東北山區，與西班牙接壤，Douro 河上游，大陸型極端氣候',
     mapRegion: 'Trás-os-Montes',
-  },,
+  },
 
   {
     type: 'content',
@@ -1597,7 +1597,7 @@ const P2M2L1_slides = [
     title: 'Trás-os-Montes DOC 產區地圖',
     description: '葡萄牙東北邊境山區——與西班牙交界的偏遠高地，大陸型極端氣候造就濃厚個性',
     mapRegion: 'Trás-os-Montes',
-  },,
+  },
 
   {
     type: 'cover',
@@ -1670,7 +1670,7 @@ const P2M2L1_slides = [
     title: 'Dão DOC 產區地圖',
     description: '花崗岩高地環繞的葡萄酒孤島——Serra da Estrela 阻擋大西洋濕氣，造就優雅高酸的 Touriga Nacional',
     mapRegion: 'Dão',
-  },,
+  },
 
   {
     type: 'compare',
@@ -1727,7 +1727,7 @@ const P2M2L2_slides = [
     title: 'Bairrada DOC 產區地圖',
     description: 'Bairrada 位於大西洋沿岸，Porto 以南，以厚皮高單寧的 Baga 紅酒與傳統法氣泡酒 Espumante 聞名',
     mapRegion: 'Bairrada',
-  },,
+  },
 
   {
     type: 'content',
@@ -1839,7 +1839,7 @@ const P2M2L3_slides = [
     title: 'Bairrada DOC 產區地圖',
     description: '大西洋與 Serra do Buçaco 山脈之間的黏土帶——Baga 葡萄的故鄉，葡萄牙最具陳年潛力的紅酒產地',
     mapRegion: 'Bairrada',
-  },,
+  },
 
   {
     type: 'cover',
@@ -1923,7 +1923,7 @@ const P2M2L4_slides = [
     title: 'Távora-Varosa DOC 產區地圖',
     description: '高海拔 DOC（約 500–800 公尺），Douro 河上游南岸，涼爽氣候出產最精緻的傳統法氣泡酒',
     mapRegion: 'Távora-Varosa',
-  },,
+  },
 
   {
     type: 'content',
@@ -1978,7 +1978,7 @@ const P2M3L1_slides = [
     title: 'Beira Interior DOC 產區地圖',
     description: '葡萄牙最高海拔產區——Serra da Estrela 山麓，Pinhel、Castelo Rodrigo、Cova da Beira 三個子 DOC',
     mapRegion: 'Beira Interior',
-  },,
+  },
 
   {
     type: 'cover',
@@ -2108,7 +2108,7 @@ const P2M3L2_slides = [
     title: '里斯本三寶 DOC 產區地圖',
     description: 'Bucelas（石灰岩高地 Arinto）、Colares（砂丘老藤 Ramisco）、Carcavelos（稀有加烈甜白）——里斯本外圍三個珍稀歷史 DOC',
     mapRegions: ['Bucelas', 'Colares', 'Carcavelos'],
-  },,
+  },
 
   {
     type: 'content',
@@ -2303,7 +2303,7 @@ const P2M4L1_slides = [
     title: 'Tejo DOC 產區地圖',
     description: '泰加斯河（Tejo）貫穿的農業大平原——里斯本東側的葡萄酒穀倉，現代風格正逐漸取代大量生產',
     mapRegion: 'DoTejo',
-  },,
+  },
 
   {
     type: 'cover',
@@ -2447,7 +2447,7 @@ const P2M4L2_slides = [
     title: 'Setúbal & Palmela DOC 產區地圖',
     description: 'Tejo 河口南岸的 Península de Setúbal：Palmela（Castelão 紅酒）與 Setúbal（全球最著名 Moscatel 產地之一）',
     mapRegions: ['Setúbal', 'Palmela'],
-  },,
+  },
 
   {
     type: 'content',
@@ -2531,7 +2531,7 @@ const P2M4L3_slides = [
     title: 'Setúbal & Palmela 產區地圖',
     description: '里斯本南側半島——Setúbal DOC 以 Moscatel 甜酒聞名，Palmela DOC 以 Castelão 紅酒稱霸',
     mapRegions: ['Setúbal', 'Palmela'],
-  },,
+  },
 
   {
     type: 'cover',
@@ -2592,7 +2592,7 @@ const P2M4L3_slides = [
     title: 'Algarve 產區地圖',
     description: '葡萄牙最南端四個 DOC——Lagos、Portimão、Lagoa、Tavira，地中海氣候，觀光與精品酒並進',
     mapRegions: ['Lagos', 'Portimão', 'Lagoa', 'Tavira'],
-  },,
+  },
 
   {
     type: 'compare',
@@ -3031,7 +3031,7 @@ const P4M2L1_slides = [
     title: 'Douro 年份指南地理脈絡',
     description: '年份品質取決於 Douro 河谷氣候——片岩梯田的夏季高溫與秋雨是決定 Vintage Port 宣告的關鍵地理因素',
     mapRegion: 'Douro',
-  },,
+  },
 
   {
     type: 'content',
@@ -3713,7 +3713,7 @@ const P3M1L1_slides = [
     title: 'Douro DOC 產區地圖',
     description: '波特酒的誕生地——杜羅河谷片岩梯田，從 Baixo Corgo（西，多雨）到 Douro Superior（東，炎熱）三個子產區各有特色',
     mapRegion: 'Douro',
-  },,
+  },
 
   {
     type: 'content',

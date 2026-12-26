@@ -1,7 +1,7 @@
 {
   "slides.0.title": "Espumante: Portuguese Sparkling Wine Explained",
   "slides.0.points.0.label": "The three main Espumante regions",
-  "slides.0.points.0.text": "Bairrada (traditional method, red and white)・Vinho Verde (natural light sparkle)・Távora-Varosa (highest altitude)",
+  "slides.0.points.0.text": "Bairrada (traditional method, red and white)・Vinho Verde (natural light sparkle)・Távora-Varosa (high altitude)",
   "slides.0.points.1.label": "Traditional method vs. natural sparkle",
   "slides.0.points.1.text": "Traditional method (secondary fermentation in bottle) vs. Vinho Verde's residual natural CO₂: two completely different philosophies of sparkling wine",
   "slides.0.points.2.label": "The standing of Portuguese sparkling wine",
@@ -14,7 +14,7 @@
   "slides.2.items.1.label": "Vinho Verde light sparkle (natural residual)",
   "slides.2.items.1.desc": "Traditionally CO₂ from MLF, today mostly injected CO₂; a light sparkle (below 1 bar vs. about 6 bar for the traditional method), fresh and pleasant, suited to seafood",
   "slides.2.items.2.label": "Távora-Varosa Espumante (traditional method)",
-  "slides.2.items.2.desc": "Portugal's first sparkling wine DOC (1989), the highest altitude (500–900m), 18+ months on lees, mainly Malvasia Fina",
+  "slides.2.items.2.desc": "Portugal's first sparkling wine DOC (1989), high altitude (about 500–800m), 18+ months on lees, mainly Malvasia Fina",
   "slides.3.question": "Which production method does Bairrada Espumante use, and what is the minimum time on lees?",
   "slides.3.options.0": "Charmat method, 3 months",
   "slides.3.options.1": "Traditional method (Método Clássico), 9 months",
@@ -30,6 +30,6 @@
   "slides.5.message": "Congratulations on completing the Portuguese sparkling wine lesson!",
   "slides.5.keyPoints.0": "Bairrada: the most important traditional-method sparkling wine, 9–36 months on lees, in white (Bical) and distinctive red (Baga)",
   "slides.5.keyPoints.1": "Vinho Verde: natural CO₂ retained in the tank, a light sparkle (below 1 bar), fresh and suited to seafood",
-  "slides.5.keyPoints.2": "Távora-Varosa: Portugal's first sparkling wine DOC (1989), highest altitude, 18+ months on lees",
+  "slides.5.keyPoints.2": "Távora-Varosa: Portugal's first sparkling wine DOC (1989), high altitude, 18+ months on lees",
   "slides.5.keyPoints.3": "Red traditional-method sparkling Baga is one of the world's most distinctive sparkling wines"
 }

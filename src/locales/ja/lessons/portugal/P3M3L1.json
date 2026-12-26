@@ -1,7 +1,7 @@
 {
   "slides.0.title": "Espumante：ポルトガルのスパークリングワイン徹底解説",
   "slides.0.points.0.label": "Espumante の 3 大産地",
-  "slides.0.points.0.text": "Bairrada（伝統方式の赤・白）・Vinho Verde（自然な微発泡）・Távora-Varosa（最高標高）",
+  "slides.0.points.0.text": "Bairrada（伝統方式の赤・白）・Vinho Verde（自然な微発泡）・Távora-Varosa（標高が高い）",
   "slides.0.points.1.label": "伝統方式 vs. 自然な発泡",
   "slides.0.points.1.text": "伝統方式（瓶内二次発酵）vs. Vinho Verde の天然 CO₂ の残留。まったく異なる 2 つのスパークリングワインの哲学です",
   "slides.0.points.2.label": "ポルトガルのスパークリングワインの地位",
@@ -14,7 +14,7 @@
   "slides.2.items.1.label": "Vinho Verde の微発泡（天然の残留）",
   "slides.2.items.1.desc": "伝統的には MLF の副産物の CO₂、今日では多くが CO₂ の注入による、軽い泡（1 bar 未満 vs. 伝統方式は約 6 bar）。爽やかで心地よく、魚介に合います",
   "slides.2.items.2.label": "Távora-Varosa Espumante（伝統方式）",
-  "slides.2.items.2.desc": "ポルトガル初のスパークリングワイン DOC（1989）、最高標高（500–900m）、澱熟成 18+ か月、Malvasia Fina が主体です",
+  "slides.2.items.2.desc": "ポルトガル初のスパークリングワイン DOC（1989）、標高が高い（約 500–800m）、澱熟成 18+ か月、Malvasia Fina が主体です",
   "slides.3.question": "Bairrada Espumante はどの醸造方法を用いますか？また、最短の澱熟成期間はどれくらいですか？",
   "slides.3.options.0": "シャルマ方式、3 か月",
   "slides.3.options.1": "伝統方式（Método Clássico）、9 か月",
@@ -30,6 +30,6 @@
   "slides.5.message": "ポルトガルのスパークリングワインのレッスン修了、おめでとうございます！",
   "slides.5.keyPoints.0": "Bairrada：最も重要な伝統方式スパークリングワイン。澱熟成 9–36 か月、白（Bical）と独特な赤（Baga）がある",
   "slides.5.keyPoints.1": "Vinho Verde：タンク内で天然 CO₂ を保持し、軽い泡（1 bar 未満）。爽やかで魚介に合う",
-  "slides.5.keyPoints.2": "Távora-Varosa：ポルトガル初のスパークリングワイン DOC（1989）、最高標高、澱熟成 18+ か月",
+  "slides.5.keyPoints.2": "Távora-Varosa：ポルトガル初のスパークリングワイン DOC（1989）、標高が高い、澱熟成 18+ か月",
   "slides.5.keyPoints.3": "Baga の赤い伝統方式スパークリングワインは、世界で最もユニークなスパークリングワインの一つ"
 }
