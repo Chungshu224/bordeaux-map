@@ -24,8 +24,10 @@
     <div class="rmap-info-header" :style="headerStyle">
       <div class="rmap-info-title">
         <span class="rmap-aoc-dot" :style="{ background: themeColor || '#888' }"></span>
-        <span class="rmap-aoc-name">{{ info?.name || '—' }}</span>
-        <span v-if="info?.originalName" class="rmap-aoc-original">{{ info.originalName }}</span>
+        <div class="rmap-aoc-text">
+          <span class="rmap-aoc-name" :title="info?.name || ''">{{ info?.name || '—' }}</span>
+          <span v-if="info?.originalName" class="rmap-aoc-original" :title="info.originalName">{{ info.originalName }}</span>
+        </div>
       </div>
       <div class="rmap-action-buttons">
         <!-- 收合 -->
@@ -220,17 +222,29 @@ function styleBadgeColor(style) {
   border: 1.5px solid rgba(255,255,255,0.7);
   flex-shrink: 0;
 }
+/* 名稱與原文上下排列，長名稱可換行（最多兩行），避免被按鈕擠壓截斷 */
+.rmap-aoc-text {
+  display: flex; flex-direction: column;
+  min-width: 0; flex: 1;
+  line-height: 1.25;
+}
 .rmap-aoc-name {
   font-size: 14px; font-weight: 700;
-  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-line-clamp: 2; line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 .rmap-aoc-original {
   font-size: 11px; opacity: 0.85;
-  margin-left: 4px;
   font-weight: 500;
+  margin-top: 1px;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
 }
 .rmap-action-buttons {
   display: flex; gap: 4px;
+  flex-shrink: 0; margin-left: 8px;
 }
 .rmap-action-btn {
   width: 36px; height: 36px;

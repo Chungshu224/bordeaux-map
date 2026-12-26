@@ -87,10 +87,12 @@ export default {
     CA1M2: '1.2 加州產區地理與氣候',
     CA1M3: '1.3 Napa Valley 深度探索',
     CA1M4: '1.4 Sonoma County 深度探索',
+    CA1M9: "1.9 California 101 官方簡報補充",
     CA2M1: '2.1 土壤與氣候：海洋的影響',
     CA2M2: '2.2 北海岸：Napa & Sonoma 深度剖析',
     CA2M3: '2.3 中海岸：Santa Barbara & Paso Robles',
     CA2M4: '2.4 釀造工藝與品種融合',
+    CA2M5: '2.5 內陸谷地與南加州補充',
     CA3M1: '3.1 地圖繪製與微氣候大師課',
     CA3M2: '3.2 高階釀造與永續發展',
     CA3M3: '3.3 商業實務與市場策略',
@@ -114,6 +116,10 @@ export default {
       title: 'Sonoma County：19 個 AVA 的多元王國',
       description: 'Russian River Valley 的 Pinot Noir、Dry Creek Valley 的 Zinfandel、Alexander Valley 的 Cabernet,以及 99% 可持續農業認證的環保故事',
     },
+    'ca-l1-9': {
+      title: "California 101 官方簡報補充",
+      description: "Wine Institute 入門簡報的重點：加州關鍵數字、五個歷史時期、山脈與加州洋流、六大產區與酒標補充、Napa／Sonoma／Lodi／Monterey 快照、六大品種的 2020 年各郡面積，以及永續認證",
+    },
     'ca-l2-1': {
       title: '土壤與氣候：太平洋迷霧的力量',
       description: '太平洋迷霧（The Fog）如何調節氣溫讓 Napa 與 Sonoma 降溫,沖積平原 vs 火山岩土壤對葡萄風味的塑造',
@@ -129,6 +135,10 @@ export default {
     'ca-l2-4': {
       title: '橡木桶藝術、氣泡酒工藝與隆河品種',
       description: '法國桶 vs 美國桶的風味差異,加州傳統法氣泡酒（Méthode Champenoise）工藝,以及 Syrah、Grenache、Sangiovese 在加州的詮釋',
+    },
+    'ca-l2-5': {
+      title: '內陸谷地與南加州補充',
+      description: 'Lodi 的 7 個子 AVA、Sacramento Valley 與 San Joaquin Valley 的邊緣 AVA，以及南加州 South Coast、Temecula、Ramona 的海風與花崗岩風土',
     },
     'ca-l3-1': {
       title: '微氣候大師課：山坡、谷地與 AVA 精細分析',

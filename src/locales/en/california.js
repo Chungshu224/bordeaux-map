@@ -82,10 +82,12 @@ export default {
     CA1M2: '1.2 California Regions: Geography & Climate',
     CA1M3: '1.3 Napa Valley Deep Dive',
     CA1M4: '1.4 Sonoma County Deep Dive',
+    CA1M9: "1.9 California 101 Official Deck Supplement",
     CA2M1: '2.1 Soil & Climate: The Ocean Influence',
     CA2M2: '2.2 North Coast: Napa & Sonoma In-Depth',
     CA2M3: '2.3 Central Coast: Santa Barbara & Paso Robles',
     CA2M4: '2.4 Winemaking & Variety Integration',
+    CA2M5: '2.5 Inland Valleys & Southern California Supplement',
     CA3M1: '3.1 Mapping & Microclimate Masterclass',
     CA3M2: '3.2 Advanced Winemaking & Sustainability',
     CA3M3: '3.3 Business Practice & Market Strategy',
@@ -125,6 +127,10 @@ export default {
       title: 'California Wine Tasting, Food Pairing & Level 1 Comprehensive Review',
       description: 'Master California wine tasting techniques, learn region-based food pairing strategies, then consolidate all Level 1 knowledge with a comprehensive assessment covering history, regions, and varieties.',
     },
+    'ca-l1-9': {
+      title: "California 101 Official Deck Supplement",
+      description: "Highlights of the Wine Institute's introductory deck: key facts, five historical periods, mountain ranges and the California Current, six regions and more on labels, snapshots of Napa, Sonoma, Lodi and Monterey, 2020 county acreage for six main grapes, and sustainability certification.",
+    },
     'ca-l2-1': {
       title: 'Soil & Climate: The Power of Pacific Fog',
       description: 'How the Pacific Fog regulates temperatures and cools Napa & Sonoma; alluvial plains vs volcanic soils and their imprint on grape flavor.',
@@ -140,6 +146,10 @@ export default {
     'ca-l2-4': {
       title: 'Oak Barrel Art, Sparkling Wine Craft & Rhône Varieties',
       description: 'French vs American oak flavor differences, California traditional-method sparkling (Méthode Champenoise) craft, and Syrah, Grenache, Sangiovese interpretations in California.',
+    },
+    'ca-l2-5': {
+      title: 'Inland Valleys & Southern California Supplement',
+      description: "Lodi's 7 sub-AVAs, the fringe AVAs of the Sacramento and San Joaquin Valleys, and the sea-breeze and granite terroir of South Coast, Temecula and Ramona.",
     },
     'ca-l3-1': {
       title: 'Microclimate Masterclass: Hillsides, Valleys & Fine AVA Analysis',

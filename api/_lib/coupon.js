@@ -42,3 +42,27 @@ export function validateCouponPolicy({ coupon, courseId, billingPeriod }) {
 export function couponBonusDays(coupon) {
   return Math.max(0, Number(coupon?.trial_days || 0))
 }
+
+/**
+ * 原子扣用優惠碼名額。優先呼叫 consume_coupon_use；RPC 尚未部署時退回 increment_coupon_used。
+ * （原本在 apply-coupon.js 與 ecpay-callback.js 各有一份，僅 log 前綴不同）
+ */
+export async function consumeCouponUse(admin, code, logTag = 'coupon') {
+  const { data, error } = await admin.rpc('consume_coupon_use', { p_code: code })
+  if (!error) return { ok: data === true, mode: 'atomic' }
+
+  const msg = String(error?.message || '')
+  const rpcMissing = msg.includes('consume_coupon_use') || msg.includes('42883')
+  if (!rpcMissing) {
+    console.error(`[${logTag}] consume_coupon_use RPC error:`, error)
+    return { ok: false, mode: 'atomic_error' }
+  }
+
+  console.warn(`[${logTag}] consume_coupon_use not found; fallback to increment_coupon_used`)
+  const { error: incErr } = await admin.rpc('increment_coupon_used', { p_code: code })
+  if (incErr) {
+    console.error(`[${logTag}] increment_coupon_used fallback error:`, incErr)
+    return { ok: false, mode: 'fallback_error' }
+  }
+  return { ok: true, mode: 'fallback' }
+}

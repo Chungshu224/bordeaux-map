@@ -48,7 +48,7 @@ import {
   CourseHomeLayout, RegionHero, ProgressStrip, QuickNavGrid,
   LevelTrack, ProgressModal, getTheme
 } from '../shared/courseHome/index.js'
-import { californiaLearningState, californiaLearningLevels, getLocalizedCaliforniaLevels } from '../../stores/californiaLearningStore.js'
+import { californiaLearningState, californiaLearningLevels, californiaLearningActions, getLocalizedCaliforniaLevels } from '../../stores/californiaLearningStore.js'
 import { authActions } from '../../stores/authStore.js'
 import { useCoursePaid } from '../../composables/useCoursePaid.js'
 
@@ -91,7 +91,7 @@ function isLevelUnlocked(n) {
   if (authActions.isAdmin && authActions.isAdmin()) return true
   if (californiaLearningState.testMode) return true
   if (!hasCoursePaid.value) return false
-  const finalId = (LEVEL_LESSON_IDS[n - 1] || []).at(-1)
+  const finalId = californiaLearningActions.getFinalLessonId(n - 1)
   return finalId != null && completedLessons.value.includes(finalId)
 }
 

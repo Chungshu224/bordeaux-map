@@ -30,6 +30,24 @@ export const lessonContent = [
     content: "<div class=\"content-overview\"><p class=\"lead-text\">侍酒師推薦清酒的順序：風格（吟釀或純米）→ 溫度 → 搭配理由。</p></div>"
   },
   {
+    title: "特定名稱與精米步合補充",
+    highlights: [
+      { id: 1, icon: "⭐", title: "特別純米與特別本釀造", content: "「特別」（Tokubetsu）是特定名稱的一種：特別純米酒、特別本釀造酒的條件是精米步合 60% 以下，或採用特別的製造方法（須在標示上說明）；風味與色澤須「特別良好」（日本國稅廳〈清酒的製法品質標示基準〉）" },
+      { id: 2, icon: "📏", title: "精米步合對照", content: "大吟釀 50% 以下、吟釀 60% 以下、本釀造 70% 以下；純米吟釀、純米大吟釀沿用吟釀、大吟釀的門檻；各特定名稱酒的麴米使用比例都須在 15% 以上" },
+      { id: 3, icon: "🧭", title: "快速判讀酒標", content: "先看有沒有「純米」（沒加釀造酒精），再看吟釀系或本釀造（精米步合），最後看有沒有「特別」；「特別」不等於更高級的另一級，而是說明該酒有特別之處" }
+    ],
+    content: "<div class=\"content-overview\"><p class=\"lead-text\">酒標順序：純米與否 → 精米步合等級 → 是否「特別」。</p></div>"
+  },
+  {
+    title: "日本酒度、瓶型與餐搭補充",
+    highlights: [
+      { id: 1, icon: "⚖️", title: "日本酒度（SMV）的範圍", content: "SMV 以比重計量測，純水（4°C）為 0；比水輕為正值、比水重為負值。CMS 大綱所列範圍約為 −15 到 +15（實際酒款可能超出，此範圍未另查官方出處）。數值越正，通常糖分被發酵得越多、越偏辛口；酸度高的酒喝起來會比數字更辛" },
+      { id: 2, icon: "🍾", title: "常見瓶型", content: "日本市面常見 300 ml、720 ml 與 1.8 L（一升瓶）；這是業界慣用規格，點酒與估量時可直接換算杯數" },
+      { id: 3, icon: "🥩", title: "生酛、山廢與餐搭", content: "生酛、山廢以天然乳酸菌製作酒母，旨味與酸度偏高、風味較濃郁，較能撐住味道濃郁的肉類料理與燉煮，也適合溫熱；清爽的吟釀則留給海鮮與生食" }
+    ],
+    content: "<div class=\"content-overview\"><p class=\"lead-text\">SMV 看甜辛的方向，酸度修正實際感受；酒的濃度要和菜的濃度相配。</p></div>"
+  },
+  {
     component: 'QuizSlide',
     componentProps: {
       slide: {
@@ -64,6 +82,34 @@ export const lessonContent = [
             options: ["A. 偏辛口","B. 偏甘口","C. 酒精較低","D. 未殺菌"],
             correct: 0,
             explanation: "酸度也會影響實際感受。"
+          },
+          {
+            type: 'single',
+            question: "特別純米酒（Tokubetsu Junmai）的精米步合條件是？",
+            options: ["A. 50% 以下","B. 60% 以下，或採用特別的製造方法並於標示說明","C. 70% 以下","D. 沒有任何條件"],
+            correct: 1,
+            explanation: "特別純米、特別本釀造：60% 以下或特別製造方法（須說明）。"
+          },
+          {
+            type: 'single',
+            question: "日本酒度（SMV）是以什麼為基準量測的？",
+            options: ["A. 糖度直接換算","B. 酸度","C. 酒精度","D. 比重，以 4°C 純水為 0"],
+            correct: 3,
+            explanation: "比水輕為正值、比水重為負值，並非直接量糖。"
+          },
+          {
+            type: 'single',
+            question: "山廢純米旨味與酸度偏高，較適合搭配哪類料理？",
+            options: ["A. 味道濃郁的肉類或燉煮料理","B. 極清淡的生蠔","C. 甜點","D. 任何料理都不適合"],
+            correct: 0,
+            explanation: "酒的濃度要與菜的濃度相配；清淡海鮮留給吟釀。"
+          },
+          {
+            type: 'single',
+            question: "下列哪一組是日本清酒常見的瓶型？",
+            options: ["A. 187 ml、375 ml、750 ml","B. 500 ml、1 L","C. 300 ml、720 ml、1.8 L","D. 330 ml、660 ml"],
+            correct: 2,
+            explanation: "300 ml、720 ml、1.8 L（一升瓶）為常見規格。"
           }
         ]
       }

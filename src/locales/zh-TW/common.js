@@ -114,6 +114,7 @@ export default {
     morocco:        "摩洛哥",
     tunisia:        "突尼西亞",
     uruguay:        "烏拉圭",
+    mexico:         "墨西哥",
     provence:         '普羅旺斯與科西嘉',
     canada:         '加拿大',
     languedoc:      '朗格多克—魯西永',

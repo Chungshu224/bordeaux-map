@@ -215,6 +215,14 @@ const routes = [
     meta: { requiresAuth: true, requiresAdmin: true, minimumTier: 'free', title: '🏔️ 東歐與巴爾幹葡萄酒 · 侍酒師的筆記本' } // 永久管理員專屬，不販售
   },
 
+  // ─── 土耳其葡萄酒課程（僅管理員、不販售）──────────────────────────────────
+  {
+    path: '/turkey',
+    name: 'Turkey',
+    component: () => import('../components/turkey/TurkeyPage.vue'),
+    meta: { requiresAuth: true, requiresAdmin: true, minimumTier: 'free', title: '🇹🇷 土耳其葡萄酒 · 侍酒師的筆記本' } // 永久管理員專屬，不販售
+  },
+
   // ─── 法國隆河葡萄酒課程（框架版，僅管理員可見）──────────────────────────────────
   {
     path: '/rhone',
@@ -327,6 +335,18 @@ const routes = [
   {
     path: '/uruguay/course',
     redirect: '/uruguay'
+  },
+  // ─── 墨西哥課程（僅管理員可見，不販售）─────────────────────────────
+  {
+    path: '/mexico',
+    name: 'Mexico',
+    component: () => import('../components/mexico/MexicoPage.vue'),
+    // 公開時移除 requiresAdmin（並從 PlatformHome 的 ADMIN_ONLY_COURSES 移除 'mexico'）
+    meta: { requiresAuth: true, requiresAdmin: true, minimumTier: 'free', title: '🌵 墨西哥 · 侍酒師的筆記本' }
+  },
+  {
+    path: '/mexico/course',
+    redirect: '/mexico'
   },
   // ─── 侍酒師實務課程（框架版，僅管理員可見）──────────────────────────────────────────
   {
@@ -597,6 +617,7 @@ const COURSE_ACCESS_RULES = {
   Morocco: { courseId: 'morocco', minimumTier: 'free' },
   Tunisia: { courseId: 'tunisia', minimumTier: 'free' },
   Uruguay: { courseId: 'uruguay', minimumTier: 'free' },
+  Mexico: { courseId: 'mexico', minimumTier: 'free' },
   Provence: { courseId: 'provence', minimumTier: 'free' },
   Canada: { courseId: 'canada', minimumTier: 'free' },
   Languedoc: { courseId: 'languedoc', minimumTier: 'free' },

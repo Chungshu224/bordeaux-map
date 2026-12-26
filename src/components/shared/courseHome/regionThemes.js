@@ -20,6 +20,7 @@ export const REGION_THEMES = {
   morocco:    { primary: '#C1272D', accent: '#F4D6D0', icon: '🏜️', surface: '#fbf5f2' },
   tunisia:    { primary: '#B5121B', accent: '#F3D5D2', icon: '🏛️', surface: '#fbf5f3' },
   uruguay:    { primary: '#1F5FA8', accent: '#D6E4F5', icon: '☀️', surface: '#f3f7fc' },
+  mexico:     { primary: '#0E6B47', accent: '#D5EADF', icon: '🌵', surface: '#f3f8f5' },
     provence:   { primary: '#6F5AA8', accent: '#E4DDF3', icon: '🌿', surface: '#f6f3fb' },
   canada:     { primary: '#C8102E', accent: '#F6D3D7', icon: '🍁', surface: '#fdf3f4' },
   southwest:  { primary: '#4B2E55', accent: '#E6D8EA', icon: '🍇', surface: '#f8f3f9' },
@@ -39,7 +40,8 @@ export const REGION_THEMES = {
   d2:         { primary: '#2F5D8A', accent: '#C9DCEE', icon: '💼', surface: '#f4f8fc' },
   switzerland: { primary: '#B3202E', accent: '#F2C4C9', icon: '🏔️', surface: '#fdf5f5' },
   georgia:     { primary: '#A64B2A', accent: '#F1D2C2', icon: '🏺', surface: '#fbf4f0' },
-  easterneurope: { primary: '#5F6B4A', accent: '#D9DEC9', icon: '🏔️', surface: '#f6f7f1' }
+  easterneurope: { primary: '#5F6B4A', accent: '#D9DEC9', icon: '🏔️', surface: '#f6f7f1' },
+  turkey: { primary: '#B03A2E', accent: '#F2D3CF', icon: '🇹🇷', surface: '#fbf3f2' }
 }
 
 export function getTheme(key) {

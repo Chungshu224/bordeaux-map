@@ -21,6 +21,7 @@ import { getUserClient } from './_lib/supabase.js'
 import { getAdminClient } from './_lib/auth.js'
 import { getServerPrice } from './_lib/pricing.js'
 import { escapeHtml, maskId } from './_lib/security.js'
+import { calcCheckMacValue as genCheckMacValue } from './_lib/ecpay.js'
 import { checkUserCheckoutRate } from './_lib/ratelimit.js'
 import {
   couponBonusDays,
@@ -30,35 +31,6 @@ import {
 } from './_lib/coupon.js'
 
 // ─── ECPay 工具 ────────────────────────────────────────────────────────────────
-
-/**
- * 產生 ECPay CheckMacValue
- * 規則：照字母排序 → 拼接 → UrlEncode → ToLower → SHA256 → ToUpper
- */
-function genCheckMacValue(params, hashKey, hashIV) {
-  const sorted = Object.keys(params)
-    .sort()
-    .reduce((acc, k) => { acc[k] = params[k]; return acc }, {})
-
-  let raw = `HashKey=${hashKey}`
-  for (const [k, v] of Object.entries(sorted)) {
-    raw += `&${k}=${v}`
-  }
-  raw += `&HashIV=${hashIV}`
-
-  // ECPay 指定的 URL encode（與標準 encodeURIComponent 略有差異）
-  const encoded = encodeURIComponent(raw)
-    .toLowerCase()
-    .replace(/%20/g, '+')
-    .replace(/%21/g, '!')
-    .replace(/%28/g, '(')
-    .replace(/%29/g, ')')
-    .replace(/%2a/g, '*')
-    .replace(/%7e/g, '~')
-    .replace(/%27/g, "'")
-
-  return crypto.createHash('sha256').update(encoded).digest('hex').toUpperCase()
-}
 
 /**
  * 產生唯一訂單號（ECPay 限制 20 字元以內）

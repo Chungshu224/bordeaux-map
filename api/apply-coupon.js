@@ -12,36 +12,15 @@
 
 import { verifyAuth } from './_lib/auth.js'
 import { getAdminClient } from './_lib/auth.js'
-import { checkUserCheckoutRate } from './_lib/ratelimit.js'
+import { checkUserCheckoutRate, checkBucketRate } from './_lib/ratelimit.js'
 import { maskId } from './_lib/security.js'
 import {
+  consumeCouponUse,
   couponBonusDays,
   isCouponActiveNow,
   normalizeCouponCode,
   validateCouponPolicy
 } from './_lib/coupon.js'
-
-async function consumeCouponUse(admin, code) {
-  // 新版：原子扣用（max_uses / used_count 競態安全）
-  const { data, error } = await admin.rpc('consume_coupon_use', { p_code: code })
-  if (!error) return { ok: data === true, mode: 'atomic' }
-
-  // 相容舊資料庫：若尚未套 migration，退回舊版遞增（不阻斷服務）
-  const msg = String(error?.message || '')
-  const rpcMissing = msg.includes('consume_coupon_use') || msg.includes('42883')
-  if (!rpcMissing) {
-    console.error('[apply-coupon] consume_coupon_use RPC error:', error)
-    return { ok: false, mode: 'atomic_error' }
-  }
-
-  console.warn('[apply-coupon] consume_coupon_use not found; fallback to increment_coupon_used')
-  const { error: incErr } = await admin.rpc('increment_coupon_used', { p_code: code })
-  if (incErr) {
-    console.error('[apply-coupon] increment_coupon_used fallback error:', incErr)
-    return { ok: false, mode: 'fallback_error' }
-  }
-  return { ok: true, mode: 'fallback' }
-}
 
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
@@ -59,6 +38,14 @@ export default async function handler(req, res) {
   const allowed = await checkUserCheckoutRate(userId, 10)
   if (!allowed) {
     return res.status(429).json({ message: '請稍後再試' })
+  }
+
+  // 優惠碼試猜限流：折扣／分潤碼不會建立 purchases，上面的 10 秒限流對它無效。
+  // 每位使用者 10 分鐘最多 8 次（需套用 api_rate_events migration；未套用時放行並記警告）。
+  const limiterAdmin = getAdminClient()
+  const couponAllowed = await checkBucketRate(limiterAdmin, userId, 'apply-coupon', { max: 8, windowSec: 600 })
+  if (!couponAllowed) {
+    return res.status(429).json({ message: '嘗試次數過多，請 10 分鐘後再試' })
   }
 
   const { couponCode, courseId = 'bordeaux', tier: requestedTier = 'basic', billingPeriod = 'monthly' } = req.body || {}
@@ -212,7 +199,7 @@ export default async function handler(req, res) {
     .eq('user_id', userId)
     .eq('coupon_code', code)
 
-  const consumeResult = await consumeCouponUse(admin, code)
+  const consumeResult = await consumeCouponUse(admin, code, 'apply-coupon')
   if (!consumeResult.ok) {
     await admin.from('purchases').delete().eq('id', insertedPurchase.id)
     await admin.from('coupon_redemptions').delete().eq('user_id', userId).eq('coupon_code', code)
@@ -220,12 +207,17 @@ export default async function handler(req, res) {
   }
 
   // 更新 profiles 訂閱到期日（upsert）
-  await admin
+  // 注意：migrations 中的 public.profiles 主鍵為 id，沒有 user_id / tier / subscription_exp 欄位；
+  // 若正式庫也沒有這些欄位，此 upsert 會一直失敗。以前錯誤被吞掉，這裡改為記錄，方便確認後移除。
+  const { error: profErr } = await admin
     .from('profiles')
     .upsert(
       { user_id: userId, tier, subscription_exp: expiresAt },
       { onConflict: 'user_id' }
     )
+  if (profErr) {
+    console.warn('[apply-coupon] profiles upsert 失敗（可能欄位不存在）:', profErr.message)
+  }
 
   try {
     const { data: userData } = await admin.auth.admin.getUserById(userId)
