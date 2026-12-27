@@ -55,13 +55,6 @@ export const lessonContent = [
           },
           {
             type: 'single',
-            question: "Nielluccio 是哪個品種？",
-            options: ["A. Sangiovese","B. Nebbiolo","C. Grenache","D. Tibouren"],
-            correct: 0,
-            explanation: "Sangiovese。"
-          },
-          {
-            type: 'single',
             question: "Muscat du Cap Corse 的酒款類型？",
             options: ["A. VDN","B. 氣泡","C. 乾紅","D. 橘酒"],
             correct: 0,
