@@ -26,11 +26,11 @@ export const lessonContent = [
     title: "北隆河 8 個 Crus",
     highlights: [
       { id: 1, icon: "🟥", title: "Côte-Rôtie", content: "紅酒；Syrah 為主，可共發酵少量 Viognier" },
-      { id: 2, icon: "🟨", title: "Condrieu、Château-Grillet", content: "白酒；100% Viognier。Château-Grillet 是單一莊園 AOC，僅約 4 公頃（Inter Rhône 2024）" },
-      { id: 3, icon: "🟪", title: "Hermitage、Crozes-Hermitage", content: "紅與白；Hermitage 約 136 公頃的名丘，Crozes-Hermitage 是北隆河最大的 cru（約 2,100 公頃）" },
-      { id: 4, icon: "🟫", title: "Saint-Joseph、Cornas、Saint-Péray", content: "Saint-Joseph（紅白，約 1,400 公頃）；Cornas（紅，100% Syrah）；Saint-Péray（白，含氣泡）" }
+      { id: 2, icon: "🟨", title: "Condrieu、Château-Grillet", content: "白酒；100% Viognier。Château-Grillet 是單一莊園 AOC，僅約 4 公頃（Inter Rhône 2025）" },
+      { id: 3, icon: "🟪", title: "Hermitage、Crozes-Hermitage", content: "紅與白；Hermitage 約 137 公頃的名丘，Crozes-Hermitage 是北隆河最大的 cru（約 2,100 公頃）" },
+      { id: 4, icon: "🟫", title: "Saint-Joseph、Cornas、Saint-Péray", content: "Saint-Joseph（紅白，約 1,500 公頃）；Cornas（紅，100% Syrah）；Saint-Péray（白，含氣泡）" }
     ],
-    content: "<div class=\"content-overview\"><p class=\"lead-text\">面積取自 Inter Rhône《Chiffres clés》（2024 年統計），僅供規模對照。</p></div>"
+    content: "<div class=\"content-overview\"><p class=\"lead-text\">面積取自 Inter Rhône《Chiffres clés》（2025 年統計），僅供規模對照。</p></div>"
   },
   {
     title: "南隆河 10 個 Crus",

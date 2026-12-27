@@ -66,12 +66,12 @@ export const lessonContent = [
             "type": "single",
             "question": "Côtes du Rhône 的 VIFA 試驗，酒莊的面積與調配上限是？",
             "options": [
-              "A. 面積 5%、調配 10%",
-              "B. 面積 10%、調配 5%",
+              "A. 面積 10%、調配 5%",
+              "B. 面積 5%、調配 10%",
               "C. 面積 25%、調配 50%",
               "D. 無上限"
             ],
-            "correct": 0,
+            "correct": 1,
             "explanation": "面積 ≤5%、調配 ≤10%，觀察期 10 年。"
           },
           {
@@ -90,24 +90,24 @@ export const lessonContent = [
             "type": "single",
             "question": "氣候變遷對南隆河 Grenache 的主要影響方向是？",
             "options": [
-              "A. 採收提早、潛在酒精上升、酸度下降",
+              "A. 沒有變化",
               "B. 採收延後、酒精下降",
               "C. 酸度上升、果粒變大",
-              "D. 沒有變化"
+              "D. 採收提早、潛在酒精上升、酸度下降"
             ],
-            "correct": 0,
+            "correct": 3,
             "explanation": "方向是提早、糖高、酸低（具體數字僅供參考）。"
           },
           {
             "type": "single",
             "question": "Côte-Rôtie 中 Viognier 與 Syrah 的規定是？",
             "options": [
-              "A. Viognier 可混植至 Syrah 地塊樹的 20%，兩者混合後一起釀造",
+              "A. Viognier 完全禁止",
               "B. Viognier 至少 50%",
-              "C. Viognier 完全禁止",
+              "C. Viognier 可混植至 Syrah 地塊樹的 20%，兩者混合後一起釀造",
               "D. Viognier 須單獨發酵後加入"
             ],
-            "correct": 0,
+            "correct": 2,
             "explanation": "Syrah ≥80%、Viognier 至多 20% 的樹，且一起釀造。"
           },
           {
@@ -138,12 +138,12 @@ export const lessonContent = [
             "type": "single",
             "question": "隆河 cru 與勃艮地分級邏輯的關鍵差異是？",
             "options": [
-              "A. 勃艮地在村內再依地塊分 Premier／Grand Cru，隆河 cru 是獨立 AOC、不再細分",
+              "A. 勃艮地沒有分級",
               "B. 兩者完全相同",
               "C. 隆河以地塊分級",
-              "D. 勃艮地沒有分級"
+              "D. 勃艮地在村內再依地塊分 Premier／Grand Cru，隆河 cru 是獨立 AOC、不再細分"
             ],
-            "correct": 0,
+            "correct": 3,
             "explanation": "一個隆河 cru＝一個 AOC；勃艮地則以地塊（climat）分等。"
           },
           {
@@ -162,12 +162,12 @@ export const lessonContent = [
             "type": "single",
             "question": "Vin de France 的標籤可以？",
             "options": [
-              "A. 沒有地理標示，但可標品種與年份",
-              "B. 標示 AOC 名稱",
+              "A. 標示 AOC 名稱",
+              "B. 沒有地理標示，但可標品種與年份",
               "C. 標示 Grand Cru",
               "D. 不能標示年份"
             ],
-            "correct": 0,
+            "correct": 1,
             "explanation": "歐盟規則下可標品種與年份，但不能標地理名稱。"
           },
           {
