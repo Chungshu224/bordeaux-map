@@ -14,7 +14,7 @@ export const lessonContent = [
   {
     title: "Bergerac 家族",
     highlights: [
-      { id: 1, icon: "🍷", title: "Bergerac 與 Côtes de Bergerac", content: "Bergerac AOC 1936 年、Côtes de Bergerac 1995 年；後者規定較嚴，酒體較有結構（Dordogne 旅遊局、Cellar Tours）" },
+      { id: 1, icon: "🍷", title: "Bergerac 與 Côtes de Bergerac", content: "Bergerac 與 Côtes de Bergerac 的 AOC 皆源自 1936 年 9 月 11 日政令（INAO 規格書）；後者規定較嚴，酒體較有結構（Dordogne 旅遊局、Cellar Tours）" },
       { id: 2, icon: "🍇", title: "品種", content: "紅酒以 Cabernet Sauvignon、Merlot、Cabernet Franc 混調為主；白酒用 Sauvignon Blanc、Sémillon、Muscadelle（Cellar Tours）" },
       { id: 3, icon: "📏", title: "面積說法不一", content: "Cellar Tours 同頁出現 1,200 與 12,000 公頃；旅遊局列 Bergerac／Côtes de Bergerac 約 7,000 公頃，故面積與 AOC 數量（7 或 17）不考" }
     ],
@@ -41,7 +41,7 @@ export const lessonContent = [
   {
     title: "小而美的甜酒與鄰居",
     highlights: [
-      { id: 1, icon: "🍑", title: "Saussignac", content: "AOC 2005 年；約 20 公頃；Sauvignon、Sémillon、Muscadelle、Chenin；蜂蜜與蜜漬杏桃香，約 12 個月培養（Dordogne 旅遊局）" },
+      { id: 1, icon: "🍑", title: "Saussignac", content: "AOC 1982 年（1982-04-28 政令，INAO 規格書）；約 20 公頃；Sauvignon、Sémillon、Muscadelle、Chenin；蜂蜜與蜜漬杏桃香，約 12 個月培養（Dordogne 旅遊局）" },
       { id: 2, icon: "🌼", title: "Rosette", content: "AOC 1946 年；約 40 公頃；半甜白酒，在根瘤蚜後被遺忘、1960 年代復興（Dordogne 旅遊局）" },
       { id: 3, icon: "🧭", title: "Côtes de Duras", content: "AOC 1937 年；約 1,250 公頃；位於 Lot-et-Garonne，在波爾多與 Bergerac 交界；可用 Chenin 與 Mauzac 做甜白（Dordogne 旅遊局）" }
     ],
@@ -79,9 +79,9 @@ export const lessonContent = [
           {
             type: 'single',
             question: "Saussignac 取得 AOC 是哪一年？",
-            options: ["A. 1946","B. 1971","C. 1995","D. 2005"],
-            correct: 3,
-            explanation: "2005 年。"
+            options: ["A. 1946","B. 1971","C. 1982","D. 1995"],
+            correct: 2,
+            explanation: "1982 年 4 月 28 日政令（INAO 規格書）。"
           },
           {
             type: 'single',

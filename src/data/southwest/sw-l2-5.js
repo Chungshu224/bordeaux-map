@@ -25,7 +25,7 @@ export const lessonContent = [
     highlights: [
       { id: 1, icon: "🌬️", title: "Passerillage", content: "甜酒靠葡萄在藤上風乾（而非貴腐）濃縮；Petit Manseng 可留到 11 月甚至 12 月，由 foehn 乾風助力（Wine With Seth）" },
       { id: 2, icon: "🍬", title: "殘糖門檻", content: "Jurançon Sec 最多 4 g/L；甜酒至少 40 g/L；Vendanges Tardives 至少 55 g/L（Wine With Seth）" },
-      { id: 3, icon: "🪜", title: "高架整枝", content: "藤蔓訓練到約 2 公尺高以降低地面霜害風險；Jurançon 約每公頃 3,000 株，而波爾多與勃艮第約 10,000 株（Wine With Seth）" }
+      { id: 3, icon: "🪜", title: "高架整枝", content: "藤蔓訓練到約 2 公尺高以降低地面霜害風險；Jurançon 規格書規定種植時至少每公頃 4,000 株（INAO，2025 年版），而波爾多與勃艮第常見約 10,000 株（Wine With Seth）" }
     ],
     content: "<div class=\"content-overview\"><p class=\"lead-text\">這是以乾風造就濃縮、而非靠黴菌的甜酒。</p></div>"
   },

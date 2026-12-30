@@ -23,8 +23,8 @@ export const lessonContent = [
   {
     title: "Pacherenc du Vic-Bilh",
     highlights: [
-      { id: 1, icon: "⚪", title: "乾白", content: "Courbu 與 Petit Manseng 合計至少 60%、單一品種不超過 80%；Sauvignon 最多 10%；殘糖最多 3 g/L（Wikipedia）" },
-      { id: 2, icon: "🍯", title: "甜白", content: "手工採收，潛在酒精至少 12%，殘糖至少 35 g/L（Wikipedia）" },
+      { id: 1, icon: "⚪", title: "乾白", content: "主要品種 Petit Courbu、Petit Manseng、Gros Manseng 合計至少 60%；Sauvignon 最多 10%；殘糖最多 4 g/L（INAO 規格書，2025 年版）" },
+      { id: 2, icon: "🍯", title: "甜白", content: "主要品種 Petit Manseng；手工採收（Petit Manseng 分批採收），殘糖至少 45 g/L（INAO 規格書，2025 年版）" },
       { id: 3, icon: "🧭", title: "相鄰關係", content: "Wine With Seth 的 Gros Manseng 頁記載 Pacherenc du Vic-Bilh 的 AOC 為 1948 年" }
     ],
     content: "<div class=\"content-overview\"><p class=\"lead-text\">同一塊土地，紅的是 Madiran、白的是 Pacherenc。</p></div>"
@@ -72,9 +72,9 @@ export const lessonContent = [
           {
             type: 'single',
             question: "Pacherenc du Vic-Bilh 乾白的殘糖上限是？",
-            options: ["A. 3 g/L","B. 12 g/L","C. 35 g/L","D. 55 g/L"],
+            options: ["A. 4 g/L","B. 12 g/L","C. 45 g/L","D. 55 g/L"],
             correct: 0,
-            explanation: "最多 3 g/L；甜白至少 35 g/L。"
+            explanation: "最多 4 g/L；其他（甜白）至少 45 g/L（INAO 規格書）。"
           },
           {
             type: 'single',

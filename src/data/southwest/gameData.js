@@ -31,7 +31,7 @@ export const DAC_ITEMS = [
   { name: 'Bergerac', zone: 'dordogne', easy: true, hint: '1936 年取得 AOC，位於 Dordogne，紅酒以 Cabernet Sauvignon、Merlot、Cabernet Franc 混調為主' },
   { name: 'Pécharmant', zone: 'dordogne', easy: true, hint: '1946 年的 AOC，約 450 公頃，強勁耐存的紅酒' },
   { name: 'Monbazillac', zone: 'dordogne', easy: true, hint: '1936 年的 AOC，Sémillon 占逾 70%，所有果實都須受貴腐菌影響' },
-  { name: 'Saussignac', zone: 'dordogne', easy: false, hint: '2005 年的 AOC，約 20 公頃，蜂蜜與蜜漬杏桃香的甜白酒' },
+  { name: 'Saussignac', zone: 'dordogne', easy: false, hint: '1982 年的 AOC，約 20 公頃，蜂蜜與蜜漬杏桃香的甜白酒' },
   { name: 'Montravel', zone: 'dordogne', easy: false, hint: '1937 年認定，紅酒 Montravel Rouge 到 2001 年才取得，高原土壤有 boulbène 與燧石' },
   { name: 'Rosette', zone: 'dordogne', easy: false, hint: '1946 年的 AOC，約 40 公頃，半甜白酒，1960 年代復興' },
   { name: 'Côtes de Duras', zone: 'dordogne', easy: false, hint: '1937 年的 AOC，位於 Lot-et-Garonne，在波爾多與 Bergerac 交界' },
@@ -117,7 +117,7 @@ const RATIO_ITEMS = [
   { stem: 'Cahors 規定 Malbec 最低須占多少比例？', ans: '70%', wrong: ['40%', '50%', '90%'], explain: 'Wine With Seth：Malbec 至少 70%，Merlot 與 Tannat 各可至 30%。' },
   { stem: 'Madiran 規定 Tannat 至少占每個酒莊葡萄園的多少？', ans: '60%', wrong: ['30%', '75%', '90%'], explain: 'Wine With Seth、Wikipedia：Tannat 至少 60%。' },
   { stem: 'Monbazillac 的 Sélection de Grains Nobles 殘糖至少多少？', ans: '85 g/L', wrong: ['35 g/L', '45 g/L', '120 g/L'], explain: 'Wine With Seth：經典款至少 45 g/L，SGN 至少 85 g/L。' },
-  { stem: 'Gaillac Doux 的殘糖至少是多少？', ans: '70 g/L', wrong: ['4 g/L', '35 g/L', '120 g/L'], explain: 'Wine With Seth：至少 70 g/L；舊稱 Liquoreux 與 Moelleux 已不再允許。' },
+  { stem: 'Gaillac Doux 的殘糖至少是多少？', ans: '45 g/L', wrong: ['4 g/L', '12 g/L', '100 g/L'], explain: 'INAO 規格書：至少 45 g/L；舊稱 Liquoreux 與 Moelleux 已不再允許（Wine With Seth）。' },
   { stem: 'Jurançon Sec 的殘糖上限是多少？', ans: '4 g/L', wrong: ['1 g/L', '12 g/L', '35 g/L'], explain: 'Wine With Seth：Jurançon Sec 最多 4 g/L；甜酒至少 40 g/L，Vendanges Tardives 至少 55 g/L。' }
 ]
 const GRAPE_BY_NAME = Object.fromEntries(GRAPES.map(g => [g.name, g]))

@@ -16,7 +16,7 @@ export const lessonContent = [
     highlights: [
       { id: 1, icon: "🏰", title: "河谷與酒型", content: "Dordogne：Bergerac 1936、Monbazillac 1936、Pécharmant 1946；Lot：Cahors 1971、Marcillac 1990；Garonne：Buzet 1973" },
       { id: 2, icon: "🥃", title: "Gascogne 與比利牛斯", content: "Madiran 1948（Tannat ≥60%）、Saint-Mont／Tursan 2011、Jurançon 甜 1936 與 Sec 1975、Béarn 1975、Irouléguy 1970" },
-      { id: 3, icon: "🍯", title: "糖度門檻", content: "Monbazillac 45／85 g/L、Gaillac Doux 70 g/L、Jurançon Sec 4／甜 40／VT 55 g/L、Pacherenc 乾 3／甜 35 g/L" }
+      { id: 3, icon: "🍯", title: "糖度門檻", content: "Monbazillac 45／85 g/L、Gaillac Doux 45 g/L、Jurançon Sec 4／甜 40／VT 55 g/L、Pacherenc 乾 4／甜 45 g/L" }
     ],
     content: "<div class=\"content-overview\"><p class=\"lead-text\">面積與部分來源不一致的數字，不列入測驗。</p></div>"
   },
@@ -66,9 +66,9 @@ export const lessonContent = [
           {
             type: 'single',
             question: "Gaillac Doux 的殘糖至少多少？",
-            options: ["A. 12 g/L","B. 35 g/L","C. 70 g/L","D. 120 g/L"],
+            options: ["A. 4 g/L","B. 12 g/L","C. 45 g/L","D. 100 g/L"],
             correct: 2,
-            explanation: "至少 70 g/L。"
+            explanation: "至少 45 g/L（INAO 規格書）。"
           },
           {
             type: 'single',

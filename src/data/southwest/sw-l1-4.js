@@ -25,7 +25,7 @@ export const lessonContent = [
     highlights: [
       { id: 1, icon: "🔴", title: "Cahors 與 Madiran", content: "Cahors：Malbec 至少 70%，只產紅酒；Madiran：Tannat 至少占每個酒莊葡萄園的 60%，只產紅酒（Wine With Seth、Wikipedia）" },
       { id: 2, icon: "🍯", title: "Jurançon 糖度門檻", content: "Jurançon Sec 殘糖最多 4 g/L；甜酒至少 40 g/L；Vendanges Tardives 至少 55 g/L（Wine With Seth）" },
-      { id: 3, icon: "🥂", title: "Gaillac 的酒型", content: "Gaillac Doux 殘糖至少 70 g/L；Primeur 為純 Gamay，11 月第三個星期四上市；Méthode Gaillacoise 僅用 Mauzac（Wine With Seth）" }
+      { id: 3, icon: "🥂", title: "Gaillac 的酒型", content: "Gaillac Doux 殘糖至少 45 g/L（INAO 規格書）；Primeur 紅酒用 Gamay 與 Duras，11 月第三個星期四上市；Méthode Gaillacoise（規格書稱 méthode ancestrale）僅用 Mauzac（Wine With Seth、INAO 規格書）" }
     ],
     content: "<div class=\"content-overview\"><p class=\"lead-text\">單一 AOC 內就可能包含乾、甜、氣泡等多種酒型。</p></div>"
   },
@@ -86,7 +86,7 @@ export const lessonContent = [
           {
             type: 'single',
             question: "Gaillac Primeur 使用什麼品種、何時上市？",
-            options: ["A. 純 Gamay，11 月第三個星期四","B. 純 Syrah，9 月初","C. Malbec，12 月","D. Tannat，4 月"],
+            options: ["A. Gamay 與 Duras，11 月第三個星期四","B. 純 Syrah，9 月初","C. Malbec，12 月","D. Tannat，4 月"],
             correct: 0,
             explanation: "Wine With Seth。"
           },

@@ -33,8 +33,8 @@ export const lessonContent = [
     title: "Gaillac 的酒型",
     highlights: [
       { id: 1, icon: "🫧", title: "Méthode Gaillacoise", content: "僅用 Mauzac，單次發酵在瓶中完成、不加糖，也稱 Méthode Ancestrale（Wine With Seth）" },
-      { id: 2, icon: "🍬", title: "Gaillac Doux", content: "殘糖至少 70 g/L，可用晚收、貴腐或風乾；舊稱 Liquoreux 與 Moelleux 已不再允許（Wine With Seth）" },
-      { id: 3, icon: "🍓", title: "Primeur", content: "純 Gamay 紅酒，11 月第三個星期四上市；每年約 110,000–150,000 hL 紅酒（Wine With Seth）" }
+      { id: 2, icon: "🍬", title: "Gaillac Doux", content: "殘糖至少 45 g/L（INAO 規格書）；可用晚收、貴腐或風乾；舊稱 Liquoreux 與 Moelleux 已不再允許（Wine With Seth）" },
+      { id: 3, icon: "🍓", title: "Primeur", content: "紅酒以 Gamay 與 Duras 釀造（INAO 規格書），11 月第三個星期四上市；每年約 110,000–150,000 hL 紅酒（Wine With Seth）" }
     ],
     content: "<div class=\"content-overview\"><p class=\"lead-text\">Gaillac 的優勢在於「什麼都能做」。</p></div>"
   },
@@ -79,14 +79,14 @@ export const lessonContent = [
           {
             type: 'single',
             question: "Gaillac Doux 的殘糖至少多少？",
-            options: ["A. 12 g/L","B. 35 g/L","C. 70 g/L","D. 120 g/L"],
+            options: ["A. 4 g/L","B. 12 g/L","C. 45 g/L","D. 100 g/L"],
             correct: 2,
-            explanation: "至少 70 g/L。"
+            explanation: "至少 45 g/L（INAO 規格書）；Vendanges Tardives 另規定至少 100 g/L。"
           },
           {
             type: 'single',
             question: "Gaillac Primeur 使用什麼品種？",
-            options: ["A. 純 Gamay","B. 純 Syrah","C. Malbec","D. Tannat"],
+            options: ["A. Gamay 與 Duras","B. 純 Syrah","C. Malbec","D. Tannat"],
             correct: 0,
             explanation: "11 月第三個星期四上市。"
           },

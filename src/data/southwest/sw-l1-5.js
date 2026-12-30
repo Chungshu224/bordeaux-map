@@ -108,7 +108,7 @@ export const lessonContent = [
           {
             type: 'single',
             question: "Gaillac Primeur 使用什麼品種？",
-            options: ["A. 純 Gamay","B. 純 Syrah","C. Malbec","D. Tannat"],
+            options: ["A. Gamay 與 Duras","B. 純 Syrah","C. Malbec","D. Tannat"],
             correct: 0,
             explanation: "11 月第三個星期四上市。"
           }

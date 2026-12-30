@@ -17,7 +17,7 @@ export const POINT_REF = [
   // ── Dordogne（Bergerac 一帶）──
   P('BERGERAC', 'Bergerac', 'aoc', 'dordogne', [0.3985, 44.796], {
     parent: 'Dordogne', styles: ['紅酒', '白酒', '粉紅酒'], grapes: ['Merlot', 'Cabernet Sauvignon', 'Cabernet Franc', 'Sémillon', 'Sauvignon Blanc'],
-    notes: 'Bergerac AOC 1936 年、Côtes de Bergerac 1995 年；紅酒以 Cabernet Sauvignon、Merlot、Cabernet Franc 混調，白酒用 Sauvignon Blanc、Sémillon、Muscadelle（Dordogne 旅遊局、Cellar Tours）。面積說法不一，不列入。', sameAs: 'Côtes de Bergerac' }),
+    notes: 'Bergerac 與 Côtes de Bergerac 的 AOC 皆源自 1936 年 9 月 11 日政令（INAO 規格書）；紅酒以 Cabernet Sauvignon、Merlot、Cabernet Franc 混調，白酒用 Sauvignon Blanc、Sémillon、Muscadelle（Dordogne 旅遊局、Cellar Tours）。面積說法不一，不列入。', sameAs: 'Côtes de Bergerac' }),
   P('PECHARMANT', 'Pécharmant', 'aoc', 'dordogne', [0.5784, 44.8659], {
     parent: 'Bergerac', styles: ['紅酒'], grapes: ['Merlot', 'Cabernet Sauvignon', 'Cabernet Franc', 'Malbec'],
     notes: 'AOC 1946 年；約 450 公頃、約 45 位生產者；強勁耐存的紅酒（Dordogne 旅遊局）。' }),
@@ -26,7 +26,7 @@ export const POINT_REF = [
     notes: 'AOC 1936 年；Sémillon 占逾 70%；所有果實都須受貴腐菌影響、禁止機械採收；殘糖至少 45 g/L，Sélection de Grains Nobles 至少 85 g/L（Wine With Seth）。面積說法不一，不列入。' }),
   P('SAUSSIGNAC', 'Saussignac', 'aoc', 'dordogne', [0.3212, 44.7872], {
     parent: 'Bergerac', styles: ['甜酒'], grapes: ['Sémillon', 'Sauvignon Blanc', 'Muscadelle', 'Chenin Blanc'],
-    notes: 'AOC 2005 年；約 20 公頃；蜂蜜與蜜漬杏桃香，約 12 個月培養（Dordogne 旅遊局）。' }),
+    notes: 'AOC 1982 年（INAO 規格書）；約 20 公頃；蜂蜜與蜜漬杏桃香，約 12 個月培養（Dordogne 旅遊局）。' }),
   P('MONTRAVEL', 'Montravel', 'aoc', 'dordogne', [0.1918, 44.8772], {
     parent: 'Bergerac', styles: ['白酒', '紅酒', '甜酒'],
     notes: 'Haut-Montravel、Montravel 乾白、Côtes de Montravel 於 1937 年認定，紅酒 Montravel Rouge 到 2001 年；高原土壤為 boulbène、燧石與鐵質硬磐（Dordogne 旅遊局）。' }),
@@ -37,7 +37,7 @@ export const POINT_REF = [
     parent: 'Lot-et-Garonne', styles: ['白酒', '紅酒', '甜酒'],
     notes: 'AOC 1937 年；約 1,250 公頃；位於 Lot-et-Garonne，在波爾多與 Bergerac 交界；可用 Chenin 與 Mauzac 做甜白（Dordogne 旅遊局）。' }),
   P('COTESBERGERAC', 'Côtes de Bergerac', 'aoc', 'dordogne', [0.3985, 44.796], {
-    notes: 'Bergerac AOC 1936 年、Côtes de Bergerac 1995 年；後者規定較嚴，酒體較有結構（Dordogne 旅遊局）。', sameAs: 'Bergerac' }),
+    notes: 'Bergerac 與 Côtes de Bergerac 的 AOC 皆源自 1936 年 9 月 11 日政令（INAO 規格書）；後者規定較嚴，酒體較有結構（Dordogne 旅遊局）。', sameAs: 'Bergerac' }),
   P('COTESMONTRAVEL', 'Côtes de Montravel', 'aoc', 'dordogne', [0.154, 44.8821], {
     notes: 'Haut-Montravel、Montravel 乾白、Côtes de Montravel 於 1937 年認定（Dordogne 旅遊局）。' }),
   P('HAUTMONTRAVEL', 'Haut-Montravel', 'aoc', 'dordogne', [0.1918, 44.8772], {
@@ -57,7 +57,7 @@ export const POINT_REF = [
     notes: '1990 年自 VDQS 升為 AOC；位於 Entre-Deux-Mers 東南、Garonne 沿岸；品種多達 12 種，含 Abouriou 與 Fer（Wikipedia）。' }),
   P('GAILLAC', 'Gaillac', 'aoc', 'valleys', [1.8575, 43.93], {
     parent: 'Tarn', styles: ['白酒', '紅酒', '氣泡酒', '甜酒'], grapes: ['Mauzac', 'Len de l\'El', 'Duras', 'Fer Servadou', 'Syrah'],
-    notes: '白酒 1938 年 3 月 21 日、紅酒 1970 年 10 月 23 日取得 AOC；Méthode Gaillacoise 僅用 Mauzac，單次發酵在瓶中完成；Gaillac Doux 殘糖至少 70 g/L；Primeur 為純 Gamay（Wine With Seth）。' }),
+    notes: '白酒 1938 年 3 月 21 日、紅酒 1970 年 10 月 23 日取得 AOC；Méthode Gaillacoise 僅用 Mauzac，單次發酵在瓶中完成；Gaillac Doux 殘糖至少 45 g/L；Primeur 紅酒用 Gamay 與 Duras（INAO 規格書；其餘 Wine With Seth）。' }),
   P('FRONTON', 'Fronton', 'aoc', 'valleys', [1.4308, 43.7932], {
     parent: 'Haute-Garonne／Tarn-et-Garonne', styles: ['紅酒', '粉紅酒'], grapes: ['Négrette'],
     notes: '位於 Toulouse 以北約 35 公里；紅酒約占 85%、粉紅約 15%；Négrette 酸度與單寧低但色深，帶紫羅蘭、覆盆子與甘草香（Wikipedia）。Négrette 比例各來源不一，不列入。' }),
@@ -81,7 +81,7 @@ export const POINT_REF = [
     notes: '1948 年 7 月 10 日法令認定；37 個村鎮；約 1,300 公頃；只產紅酒，Tannat 至少占每個酒莊葡萄園的 60%；必須去梗；微氧化由 Patrick Ducournau 於 1991 年發明（Wine With Seth、Wikipedia）。', sameAs: 'Pacherenc du Vic-Bilh' }),
   P('PACHERENC', 'Pacherenc du Vic-Bilh', 'sub', 'gascony', [-0.049, 43.5593], {
     parent: 'Madiran', styles: ['白酒', '甜酒'], grapes: ['Petit Manseng', 'Gros Manseng', 'Courbu'],
-    notes: '與 Madiran 同區的白酒 AOC；乾白 Courbu 與 Petit Manseng 合計至少 60%、殘糖最多 3 g/L；甜白手工採收、殘糖至少 35 g/L（Wikipedia）。', sameAs: 'Madiran' }),
+    notes: '與 Madiran 同區的白酒 AOC；乾白主要品種 Petit Courbu、Petit Manseng、Gros Manseng 合計至少 60%、殘糖最多 4 g/L；其他（甜白）手工採收、殘糖至少 45 g/L（INAO 規格書，2025 年版）。', sameAs: 'Madiran' }),
   P('SAINTMONT', 'Saint-Mont', 'aoc', 'gascony', [0.2234, 43.6432], {
     parent: 'Gers', styles: ['紅酒', '白酒', '粉紅酒'], grapes: ['Tannat'],
     notes: '2011 年升為 AOC；約 1,200 公頃，在 Gers；11 世紀本篤會修道院；Plaimont 合作社生產其 98%（Decanter，資料較舊）；土壤為多色的黏土與卵石（Wine With Seth）。' }),

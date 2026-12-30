@@ -14,9 +14,9 @@ export const lessonContent = [
   {
     title: "法規年表",
     highlights: [
-      { id: 1, icon: "🕰️", title: "1909 至 1948", content: "Armagnac 產地名稱 1909 年法令；Jurançon、Monbazillac、Bergerac 1936；Duras、Montravel 1937；Gaillac 白 1938；Pécharmant、Rosette 1946；Madiran 1948" },
-      { id: 2, icon: "📈", title: "1970 至 1995", content: "Irouléguy 與 Gaillac 紅 1970；Cahors 1971；Buzet 1973；Béarn 與 Jurançon Sec 1975；Marcillac 與 Marmandais 1990；Côtes de Bergerac 1995" },
-      { id: 3, icon: "🆕", title: "2005 至 2011", content: "Saussignac 2005；IGP 命名 2009；Saint-Mont 與 Tursan 2011" }
+      { id: 1, icon: "🕰️", title: "1909 至 1948", content: "Armagnac 產地名稱 1909 年法令；Jurançon、Monbazillac、Bergerac 與 Côtes de Bergerac 1936；Duras、Montravel 1937；Gaillac 白 1938；Pécharmant、Rosette 1946；Madiran 1948" },
+      { id: 2, icon: "📈", title: "1970 至 1990", content: "Irouléguy 與 Gaillac 紅 1970；Cahors 1971；Buzet 1973；Béarn 與 Jurançon Sec 1975；Saussignac 1982；Marcillac 與 Marmandais 1990" },
+      { id: 3, icon: "🆕", title: "2009 至 2011", content: "IGP 命名 2009；Saint-Mont 與 Tursan 2011" }
     ],
     content: "<div class=\"content-overview\"><p class=\"lead-text\">升格的順序反映各產區的復興時間。</p></div>"
   },
@@ -33,7 +33,7 @@ export const lessonContent = [
     title: "規格細節的演變",
     highlights: [
       { id: 1, icon: "⚫", title: "Madiran 的 Tannat", content: "首份 1948 年法令要求 20 個月橡木桶培養（wein.plus）；今日 Tannat 至少占每個酒莊葡萄園的 60%，橡木培養非強制" },
-      { id: 2, icon: "🍯", title: "Gaillac Doux", content: "舊稱 Liquoreux 與 Moelleux 已不再允許，現統稱 Doux、殘糖至少 70 g/L（Wine With Seth）" },
+      { id: 2, icon: "🍯", title: "Gaillac Doux", content: "舊稱 Liquoreux 與 Moelleux 已不再允許，現統稱 Doux、殘糖至少 45 g/L（舊稱出處 Wine With Seth；糖度依 INAO 規格書）" },
       { id: 3, icon: "🌱", title: "Pacherenc 的 2005 年修訂", content: "2005 年修改規定：過去要求固定比例的 Arrufiac 並允許 Sémillon（Wikipedia）" }
     ],
     content: "<div class=\"content-overview\"><p class=\"lead-text\">規格會隨酒款定位而調整。</p></div>"
