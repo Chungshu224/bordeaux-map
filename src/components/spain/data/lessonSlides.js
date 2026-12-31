@@ -51,8 +51,8 @@ const S1M1L1_slides = [
   {
     type: 'quiz',
     question: '西班牙在全球葡萄酒版圖中，以下哪項排名全球第一？',
-    options: ['葡萄酒產量', '葡萄種植面積', '葡萄酒消費量', '酒莊數量'],
-    answer: 1,
+    options: ['葡萄種植面積', '葡萄酒產量', '葡萄酒消費量', '酒莊數量'],
+    answer: 0,
     explanation: '西班牙葡萄種植面積約 96 萬公頃，居全球第一，但因低產種植，產量並非第一。',
   },
   {
@@ -133,8 +133,8 @@ const S1M1L2_slides = [
   {
     type: 'quiz',
     question: '以下哪個自治區以大西洋氣候為主，是 Albariño 白酒的故鄉？',
-    options: ['安達盧西亞（Andalucía）', '加利西亞（Galicia）', '拉里奧哈（La Rioja）', '巴倫西亞（Valencia）'],
-    answer: 1,
+    options: ['安達盧西亞（Andalucía）', '拉里奧哈（La Rioja）', '加利西亞（Galicia）', '巴倫西亞（Valencia）'],
+    answer: 2,
     explanation: '加利西亞位於西班牙西北角，受大西洋影響，氣候涼爽多雨，是 Albariño 葡萄的故鄉。',
   },
   {
@@ -196,8 +196,8 @@ const S1M2L1_slides = [
   {
     type: 'quiz',
     question: '在「spain-classification」金字塔中，VP（Vino de Pago）代表的是？',
-    options: ['街區葡萄酒', '單一酒莊頂級酒（Single Estate）', '桌酒等級', '長期陳年酒款'],
-    answer: 1,
+    options: ['街區葡萄酒', '桌酒等級', '單一酒莊頂級酒（Single Estate）', '長期陳年酒款'],
+    answer: 2,
     explanation: 'Vino de Pago（VP）是針對「單一酒莊頂級葡萄園」的認證，重視圓區裡的特定地塊品質，代表酒莊如 Dominio de Valdepusa、Pago de Arínzano。與 DO/DOCa「整體產區」認證不同，VP 是「點狀頂級」認證。',
   },
   {
@@ -277,8 +277,8 @@ const S1M2L2_slides = [
   {
     type: 'quiz',
     question: '在「rioja-aging」互動詳解中，Rioja「Crianza」紅酒最短需要在橡木桶中陳年多久？',
-    options: ['6 個月', '12 個月', '18 個月', '24 個月'],
-    answer: 1,
+    options: ['6 個月', '24 個月', '18 個月', '12 個月'],
+    answer: 3,
     explanation: 'Crianza 紅酒規定：總陳年 ≥2 年，其中橡木桶（225L）陳年 ≥12 個月。與 Reserva（12 月桶陳、總 3 年）、Gran Reserva（24 月桶陳、總 5 年）完整區隔。西班牙全國通則的桶陳要求較短（Crianza 6／Reserva 12／Gran Reserva 18 個月），Rioja 與 Ribera del Duero 對紅酒採更嚴格的標準。這是你在超市選酒時最實用的「多長時間關鍵」。',
   },
   {
@@ -333,8 +333,8 @@ const S1M3L1_slides = [
   {
     type: 'quiz',
     question: '在「spain-grape-profile」品種檔案中，Mencía 主要種植在哪個產區並成為該區類似 Pinot Noir 風格的代表品種？',
-    options: ['Ribera del Duero', 'Bierzo 與 Ribeira Sacra', 'Jumilla', 'Penedès'],
-    answer: 1,
+    options: ['Bierzo 與 Ribeira Sacra', 'Ribera del Duero', 'Jumilla', 'Penedès'],
+    answer: 0,
     explanation: 'Mencía 主要種植於 Bierzo（萊昂省）和 Ribeira Sacra（加利西亞），這些產區以板岩（Schist）梯田為典型風土，賦予 Mencía 獨特的礦石與鉛筆芯風味，以及優雅輕盈的結構，被譽為「西班牙的 Pinot Noir」。',
   },
   {
@@ -526,11 +526,11 @@ const S1M4L1_slides = [
     question: '關於 DOCa Rioja，下列哪項最為準確？',
     options: [
       '1925 年成立 DOCa，2008 年才引入 Crianza 等陳年標章制度',
-      '命名來自支流 Río Oja；1925 年成立 DO，1991 年晉升 DOCa；共 14 個法定品種（5 紅 9 白）',
       'Rioja Alavesa 氣候最炎熱，為 Garnacha 的最主要子產區',
+      '命名來自支流 Río Oja；1925 年成立 DO，1991 年晉升 DOCa；共 14 個法定品種（5 紅 9 白）',
       '屬於 DO 等級，與 Priorat 同為 DOCa，並於 2005 年同步獲認',
     ],
-    answer: 1,
+    answer: 2,
     explanation: 'Rioja 命名來自支流 Río Oja；1925 年成立 DO，1991 年升格為西班牙第一個 DOCa。全產區共 14 個法定品種（5 紅：Tempranillo、Garnacha、Graciano、Mazuelo、Maturana Tinta；9 白：Viura、Garnacha Blanca、Malvasía 等）。Rioja Oriental 才是最炎熱乾燥的子產區。',
   },
   {
@@ -608,8 +608,8 @@ const S1M1L3_slides = [
   {
     type: 'quiz',
     question: '拉里奧哈（La Rioja）主要屬於哪種氣候類型？',
-    options: ['大西洋氣候', '大陸型氣候（有部分大西洋影響）', '純地中海氣候', '半乾旱火山氣候'],
-    answer: 1,
+    options: ['大西洋氣候', '半乾旱火山氣候', '純地中海氣候', '大陸型氣候（有部分大西洋影響）'],
+    answer: 3,
     explanation: 'Rioja 位於埃布羅河谷，主要受大陸型氣候影響（冬冷夏熱），但埃布羅河谷特殊地形讓部分地區也受大西洋氣候調節，形成獨特的過渡帶微氣候。',
   },
   {
@@ -834,11 +834,11 @@ const S1M1L5_slides = [
     question: '為什麼西班牙絕大多數的葡萄樹都嫁接在美洲砧木上？',
     options: [
       '美洲砧木能讓葡萄樹提早結果',
-      '為了抵抗 19 世紀傳入、摧毀歐洲葡萄園的根瘤蚜蟲害',
       '美洲砧木能讓葡萄酒風味更濃郁',
+      '為了抵抗 19 世紀傳入、摧毀歐洲葡萄園的根瘤蚜蟲害',
       '西班牙法律規定所有葡萄樹都必須嫁接',
     ],
-    answer: 1,
+    answer: 2,
     explanation: '根瘤蚜（Phylloxera）是 19 世紀從北美傳入歐洲的蚜蟲，會啃食葡萄根部且無藥可醫，幾乎摧毀了整個歐洲的葡萄園。解方是將歐洲釀酒品種嫁接在天生抗蟲的美洲葡萄砧木上，這個做法至今仍是全球主流。少數如西班牙的砂質土壤或加那利群島因地理或土質阻隔了蟲害，因此保留了珍貴的自根老藤。',
   },
   {
@@ -945,12 +945,12 @@ const S1M2L3_slides = [
     type: 'quiz',
     question: '看到一瓶西班牙紅酒標上寫著「Cosecha 2018」，這代表什麼？',
     options: [
-      '這是 2018 年裝瓶的酒',
       '這是 2018 年葡萄採收年份',
+      '這是 2018 年裝瓶的酒',
       '這是陳年了 2018 個月的酒',
       '這是第 2018 號限量版',
     ],
-    answer: 1,
+    answer: 0,
     explanation: '「Cosecha」在西班牙語中意為「收成、採收」，因此「Cosecha 2018」即代表 2018 年的葡萄採收年份（Vintage）。',
   },
   {
@@ -1204,11 +1204,11 @@ const S1M3L2_slides = [
     question: 'Rías Baixas 最著名的白葡萄品種是哪個？它在葡萄牙有什麼不同名稱？',
     options: [
       'Verdejo，在葡萄牙稱 Loureiro',
-      'Albariño，在葡萄牙稱 Alvarinho',
-      'Macabeo，在葡萄牙稱 Siria',
       'Xarel·lo，在葡萄牙無種植',
+      'Macabeo，在葡萄牙稱 Siria',
+      'Albariño，在葡萄牙稱 Alvarinho',
     ],
-    answer: 1,
+    answer: 3,
     explanation: 'Rías Baixas（加利西亞）最著名的品種是 Albariño，在葡萄牙被稱為 Alvarinho，是 Vinho Verde 的重要品種之一。兩地均以清爽高酸、桃子橘皮風味著稱。',
   },
   {
@@ -1500,12 +1500,12 @@ const S1M4L2_slides = [
     type: 'quiz',
     question: '關於 DOCa Rioja 的陳年分類，下列哪項最正確？',
     options: [
-      'Reserva 紅酒總陳年需 5 年，其中橡木桶 2 年；Gran Reserva 需 7 年',
       'Crianza 紅酒總陳年需 2 年，橡木桶至少 12 個月；Reserva 需 3 年，桶陳 12 個月+瓶陳 6 個月',
+      'Reserva 紅酒總陳年需 5 年，其中橡木桶 2 年；Gran Reserva 需 7 年',
       'Gran Reserva 白酒需在橡木桶中熟成至少 2 年',
       'Genérico 等級必須在橡木桶中熟成至少 6 個月才能上市',
     ],
-    answer: 1,
+    answer: 0,
     explanation: 'Crianza 紅酒：總陳年 ≥2 年，橡木桶（225L）≥12 個月。Reserva 紅酒：總陳年 ≥3 年，橡木桶 ≥12 個月，瓶中 ≥6 個月。Gran Reserva：總陳年 ≥5 年，橡木桶 ≥24 個月，瓶中 ≥24 個月。Genérico 無最低陳年要求。Gran Reserva 白酒是總陳年 4 年，桶陳 ≥6 個月。',
   },
   {
@@ -1566,8 +1566,8 @@ const S1FinalExam_slides = [
   {
     type: 'quiz',
     question: '【白品種】以下哪個品種是 Rías Baixas 的代表品種，以桃子鹽漬礦石風味著稱？',
-    options: ['Verdejo', 'Albariño', 'Macabeo', 'Palomino'],
-    answer: 1,
+    options: ['Albariño', 'Verdejo', 'Macabeo', 'Palomino'],
+    answer: 0,
     explanation: 'Albariño 是 Rías Baixas（加利西亞）的代表品種，在大西洋涼爽氣候下展現桃子、杏仁、鹽漬礦石的清爽特質，是全球最受推崇的白葡萄酒之一。',
   },
   {
@@ -1575,11 +1575,11 @@ const S1FinalExam_slides = [
     question: '【土壤】Priorat 的標誌性土壤「Llicorella」是什麼類型的土壤？它對葡萄酒有什麼影響？',
     options: [
       '白堊土，保水力強，釀出輕盈白酒',
-      '板岩（黑色片岩），排水好，蓄熱強，造就濃縮礦石感紅酒',
-      '火山浮石，賦予獨特煙燻礦石感',
       '紅粘土，保水力強，釀出豐滿圓潤紅酒',
+      '火山浮石，賦予獨特煙燻礦石感',
+      '板岩（黑色片岩），排水好，蓄熱強，造就濃縮礦石感紅酒',
     ],
-    answer: 1,
+    answer: 3,
     explanation: 'Priorat 的 Llicorella 由黑色板岩和石英組成，排水性極佳讓葡萄低產濃縮，日間吸熱夜間緩慢釋放讓葡萄緩慢成熟，是 Priorat 高濃縮礦石感的關鍵。',
   },
   {
@@ -1840,11 +1840,11 @@ const S2M1L2_slides = [
     question: 'DO Rueda 的標誌性土壤「Cascajosos」，哪項最準確描述其特性？',
     options: [
       '白堊土、保水力極佳，適合老藤蓄根',
-      '礫石地、富含鈣鎂、排水通風極佳，根瘤蚜難以存活',
       '第三紀紅壤，保水力強，適合 Garnacha',
+      '礫石地、富含鈣鎂、排水通風極佳，根瘤蚜難以存活',
       '第三紀熔岩石，日間蓄熱夜間散熱，適合濃縮紅酒',
     ],
-    answer: 1,
+    answer: 2,
     explanation: 'Cascajosos 是魯埃達暗灰褐色礫石土，富含鈣鎂、有機質低、排水通風極佳，根瘤蚜無法在礫石中存活因此保存了大量自根老藤 Verdejo。',
   },
 
@@ -2098,11 +2098,11 @@ const S2M1L4_slides = [
     question: '關於 Navarra DO 下列何者正確？',
     options: [
       'Navarra 年日照僅 1,200 小時，是西班牙最陰濕的產區之一',
-      'Viura 是 Navarra 最主要白葡萄品種，帶有哈密瓜・青檸皮・榛果，可陳年 10 年以上',
-      'Navarra 完全不受大西洋氣候影響，屬純粹地中海型產區',
       'EVENA 研發中心對 Navarra 產業轉型沒有幫助',
+      'Navarra 完全不受大西洋氣候影響，屬純粹地中海型產區',
+      'Viura 是 Navarra 最主要白葡萄品種，帶有哈密瓜・青檸皮・榛果，可陳年 10 年以上',
     ],
-    answer: 1,
+    answer: 3,
     explanation: 'Viura 是 Navarra 最主要白葡萄品種，帶有哈密瓜・青檸皮・榛果・檸檬馬鞭草香氣，極乾・可陳年 10 年以上。Navarra 年日照高達 2,700h；三大氣候交匯；EVENA（位於 Olite）是 1980 年代產業轉型的關鍵推手。',
   },
   {
@@ -2381,12 +2381,12 @@ const S2M1L6_slides = [
     type: 'quiz',
     question: '關於 Arribes DO 的 Juan García 葡萄，下列何者正確？',
     options: [
-      'Juan García 是國際品種，廣泛種植於法國和義大利',
       'Juan García 主要在 Fermoselle 附近以灌木藤蔓種植，酒色鮮艷紫紅，風格輕至中等濃郁',
+      'Juan García 是國際品種，廣泛種植於法國和義大利',
       'Juan García 是高酸高單寧品種，需陳年 20 年以上才適合飲用',
       'Juan García 只能釀製甜酒，不適合釀製乾型紅酒',
     ],
-    answer: 1,
+    answer: 0,
     explanation: 'Juan García 是 Arribes DO 最核心的本土原生品種，主要在 Fermoselle 附近以灌木藤蔓（Bush Vines）種植。酒色鮮艷紫紅，帶有豐富果香，風格介於輕盈至中等濃郁之間，適合搭配鷹嘴豆菠菜、碎牛肉等食物。',
   },
   {
@@ -2514,11 +2514,11 @@ const S2M1L7_slides = [
     question: '關於 Cigales DO 的 Garnacha Gris，下列何者正確？',
     options: [
       'Garnacha Gris 是黑加納希的深色突變，帶有黑醋栗與黑莓香氣，風格類似 Cabernet Sauvignon',
-      'Garnacha Gris 是紅加納希的粉灰色變種，帶有杏桃・核果香氣，口感油質飽滿，風格類似 Viognier',
       'Garnacha Gris 是 Cigales 最普遍的白葡萄品種，佔全產區種植面積 60%',
+      'Garnacha Gris 是紅加納希的粉灰色變種，帶有杏桃・核果香氣，口感油質飽滿，風格類似 Viognier',
       'Garnacha Gris 需要在冷涼氣候下種植，不適合 Cigales 的乾熱環境',
     ],
-    answer: 1,
+    answer: 2,
     explanation: 'Garnacha Gris 是紅加納希（Garnacha）的粉灰色突變變種，生命力強、耐旱，偏好 Cigales 的溫暖乾燥環境。風味以杏桃、核果為主，口感飽滿帶油質感，風格與 Viognier 相似。目前在 Cigales 仍有少量種植，多用於混釀。',
   },
   {
@@ -2654,11 +2654,11 @@ const S2M1L8_slides = [
     question: 'Prieto Picudo 名稱中「Picudo」的含義是什麼？此品種最主要的生長特性為何？',
     options: [
       '「Picudo」意為「圓潤的」，品種喜好濕潤涼爽的大西洋氣候',
-      '「Picudo」意為「尖銳的」，描述形狀如尖峰或松子；品種偏好艱難地形與乾熱環境，耐旱性極高',
-      '「Picudo」意為「芳香的」，指其獨特的玫瑰花香氣特徵',
       '「Picudo」意為「深色的」，與「Prieto」一樣都是描述深色特徵',
+      '「Picudo」意為「芳香的」，指其獨特的玫瑰花香氣特徵',
+      '「Picudo」意為「尖銳的」，描述形狀如尖峰或松子；品種偏好艱難地形與乾熱環境，耐旱性極高',
     ],
-    answer: 1,
+    answer: 3,
     explanation: 'Prieto Picudo 的名稱中，「Prieto」意為「深色/緊湊」，描述緊密的果串；「Picudo」意為「尖銳的」，描述形狀如尖峰或松子。品種偏好艱難地形與乾熱環境，耐旱性極高，非常適應 Tierra de León 的大陸型極端氣候。',
   },
   {
@@ -2921,11 +2921,11 @@ const S2M1L10_slides = [
     question: '關於 Toro DO 的 Tinta de Toro，以下哪項描述最準確？',
     options: [
       '是 Garnacha 的本地別名，以花香清爽著稱，酒精 11–12%',
-      'Tempranillo 的本地變種，帶有成熟櫻桃、無花果乾與蒔蘿香氣；中高單寧、酒精 13.5–15%；Gran Reserva 陳年達 20 年',
       '與 Ribera del Duero 完全相同的品種，風格上無差異',
+      'Tempranillo 的本地變種，帶有成熟櫻桃、無花果乾與蒔蘿香氣；中高單寧、酒精 13.5–15%；Gran Reserva 陳年達 20 年',
       '主要用來釀造氣泡酒，不適合長期陳年',
     ],
-    answer: 1,
+    answer: 2,
     explanation: 'Tinta de Toro 是 Tempranillo 在薩莫拉省的本地變種，皮更厚、糖分更高，釀出酒體強勁的乾型紅酒，帶有成熟櫻桃、無花果乾、雪松、菸草與蒔蘿的標誌性香氣，酒精 13.5–15%，中高單寧與酸度。Gran Reserva 等級陳年潛力達 20 年。',
   },
   {
@@ -3030,12 +3030,12 @@ const S2M1L11_slides = [
     type: 'quiz',
     question: '以下哪項最準確描述 Sierra de Salamanca VC 的 Rufete 品種特點？',
     options: [
-      '清爽白葡萄品種，帶有草本與柑橘香氣，不適合陳年',
       '深色皮晚熟紅品種，帶有李子・鹹鮮大地香氣；未熟時出現薄荷；單寧充足，具長年陳年潛力',
+      '清爽白葡萄品種，帶有草本與柑橘香氣，不適合陳年',
       '與 Tempranillo 完全相同，僅為方言別名，釀造風格無差異',
       '以氣泡酒聞名，採傳統法釀造，帶有烤麵包與蜂蜜香',
     ],
-    answer: 1,
+    answer: 0,
     explanation: 'Rufete（Tinta Pinheira）是 Sierra de Salamanca 的核心原生紅品種，深色皮、晚熟，釀出酒體飽滿、帶有李子與鹹鮮大地香氣的複雜紅酒。其充足單寧與良好酸度賦予卓越陳年能力；若果實未完全成熟，則會出現薄荷清涼香氣。',
   },
   {
@@ -3392,12 +3392,12 @@ const S2M2L1_slides = [
     type: 'quiz',
     question: 'Rías Baixas 的 Albariño 使用「Pergola（棚架式）」種植系統的主要原因是什麼？',
     options: [
-      '棚架可增加葡萄的日照時間，提高糖分',
       '棚架讓葡萄懸空，在多雨潮濕環境中增加通風、減少黴菌',
+      '棚架可增加葡萄的日照時間，提高糖分',
       '棚架可降低葡萄樹的產量，提升果實濃度',
       '棚架是加利西亞文化傳統，純粹因歷史原因保存',
     ],
-    answer: 1,
+    answer: 0,
     explanation: '加利西亞年雨量高達 1500mm，非常潮濕。Pergola 棚架式將葡萄懸吊高空，增加通風、防止積水，大幅降低黴菌（如灰黴病 Botrytis）的感染風險。',
   },
 
@@ -3708,11 +3708,11 @@ const S2M2L3_slides = [
     question: '與西班牙其他產區相比，加利西亞的大西洋氣候對 Albariño 白酒最主要的貢獻是？',
     options: [
       '帶來極高的糖分，讓 Albariño 有高酒精度',
-      '涼爽多雲天氣讓葡萄緩慢成熟，保留高酸度和豐富花果香氣',
-      '強烈的日照讓 Albariño 產生深金色並帶有氧化陳年感',
       '乾燥的大西洋風讓葡萄高度集中，釀成濃縮甜酒',
+      '強烈的日照讓 Albariño 產生深金色並帶有氧化陳年感',
+      '涼爽多雲天氣讓葡萄緩慢成熟，保留高酸度和豐富花果香氣',
     ],
-    answer: 1,
+    answer: 3,
     explanation: '加利西亞涼爽多雲的大西洋氣候使葡萄緩慢成熟，天然高酸度被完整保留，同時長時間低溫積累大量花果香氣物質（橙花、桃子）。這是 Albariño 高酸清爽特質的核心原因。',
   },
 
@@ -3964,23 +3964,23 @@ const S2M3L1_slides = [
     question: '關於 Priorat 的土壤特性，以下哪項描述最為準確？',
     options: [
       '深厚肥沃的紅色黏土，保水性強，葡萄藤不需深根',
-      '淺薄的板岩土壤（通常只有單一層次），葡萄藤必須深鑽地底才能獲取養分與水分',
       '白堊石灰岩土壤，排水極好，賦予葡萄酒礦物鹹鮮感',
+      '淺薄的板岩土壤（通常只有單一層次），葡萄藤必須深鑽地底才能獲取養分與水分',
       '火山浮石與砂礫混合，類似加那利群島的火山風土',
     ],
-    answer: 1,
+    answer: 2,
     explanation: 'Priorat 的土壤極淺（通常只有單一層次），主要由黑色板岩（片岩）和石英組成的 Llicorella。土壤淺薄意味著葡萄藤必須鑽入地底深處尋找養分與水分，這種生存壓力造就了驚人的低產量和極度濃縮的果實品質，是 Priorat 強勁深邃紅酒的根源。',
   },
   {
     type: 'quiz',
     question: 'Priorat 在加泰隆尼亞的分級地位是什麼？',
     options: [
-      '是加泰隆尼亞 10 個 DO 之一，與其他產區平等',
       '是加泰隆尼亞唯一的 DOCa（加泰語：DOQ），西班牙最高品質認證，全國僅 Rioja 與 Priorat 擁有',
+      '是加泰隆尼亞 10 個 DO 之一，與其他產區平等',
       '是加泰隆尼亞兩個 DOCa 之一，另一個是 Penedès',
       '不屬於 Catalunya DO，是完全獨立的自治產區',
     ],
-    answer: 1,
+    answer: 0,
     explanation: 'Priorat 是加泰隆尼亞唯一的 DOCa（Denominación de Origen Calificada），加泰隆尼亞語稱 DOQ（Denominació d\'Origen Qualificada），於 2009 年取得。西班牙僅有 Rioja 和 Priorat 兩個 DOCa，是全國最高的葡萄酒品質認證等級。',
   },
   {
@@ -4042,8 +4042,8 @@ const S2M3L2_slides = [
   {
     type: 'quiz',
     question: '以下哪個加泰羅尼亞產區以「Garnacha Blanca（白 Garnacha）」白酒著稱，位於強風吹拂的高原上？',
-    options: ['Montsant', 'Terra Alta', 'Empordà', 'Penedès'],
-    answer: 1,
+    options: ['Montsant', 'Penedès', 'Empordà', 'Terra Alta'],
+    answer: 3,
     explanation: 'Terra Alta 位於加泰羅尼亞最南部的內陸高原，以頻繁的強風和 Garnacha Blanca（白 Garnacha）白酒著稱，釀出的酒帶有豐滿口感、蜂蜜和白花特質。',
   },
 
@@ -4150,12 +4150,12 @@ const S2M3L3_slides = [
     type: 'quiz',
     question: 'Penedès 在西班牙葡萄酒史上有哪兩項「第一」？',
     options: [
-      '第一個使用 Flor 酵母，以及第一個採用索雷拉動態陳年系統',
       '第一個使用不鏽鋼發酵槽與低溫發酵；第一個嘗試原生品種與法國國際品種混釀',
+      '第一個使用 Flor 酵母，以及第一個採用索雷拉動態陳年系統',
       '第一個取得 DOCa 認證，以及第一個種植 Tempranillo 的產區',
       '第一個採用生物動力農法，以及第一個生產氣泡酒的西班牙產區',
     ],
-    answer: 1,
+    answer: 0,
     explanation: 'Penedès 是西班牙最早現代化的產區，創下兩項第一：①西班牙第一個採用不鏽鋼發酵槽與低溫發酵技術的產區（Torres 家族引領），②西班牙第一個嘗試將原生品種（Parellada、Xarel·lo 等）與法國國際品種（Chardonnay、Riesling 等）進行混釀的地區。',
   },
   {
@@ -4264,11 +4264,11 @@ const S2M3L4_slides = [
     question: '關於 Alella DO，以下哪項描述最為準確？',
     options: [
       '以板岩土壤著稱，Garnacha 老藤為核心，產區橫跨多省',
-      '緊鄰巴塞隆那海岸，花崗岩土壤，Pansà Blanca（即 Xarel·lo）為核心白品種；白酒以芳香、有表現力、帶花香且清脆著稱',
       '以 Monastrell 紅酒聞名，也生產部分 Cava 氣泡酒',
+      '緊鄰巴塞隆那海岸，花崗岩土壤，Pansà Blanca（即 Xarel·lo）為核心白品種；白酒以芳香、有表現力、帶花香且清脆著稱',
       '屬於 DOCa 等級，是加泰羅尼亞繼 Priorat 之後的第二個 DOCa',
     ],
-    answer: 1,
+    answer: 2,
     explanation: 'Alella DO 緊鄰巴塞隆那海岸，以花崗岩土壤和 Pansà Blanca（在 Cava 稱 Xarel·lo）白酒著稱。地中海溫暖海風提供溫和氣候，海拔高度是定義酒款風格的關鍵因素。白酒以芳香、有表現力、帶花香且口感清脆的風格在市場上極具特色。',
   },
   {
@@ -4394,11 +4394,11 @@ const S2M3L5_slides = [
     question: '在加泰羅尼亞，以下哪兩個因素被認為是理解當地葡萄酒風格及釀造方式的「核心要素」？',
     options: [
       '土壤類型（板岩 vs 花崗岩）與年降雨量',
-      '海拔高度（elevation）與距海遠近（proximity to the sea）',
-      '橡木桶種類（美國 vs 法國）與陳年時間',
       '葡萄品種選擇（紅 vs 白）與採收時間',
+      '橡木桶種類（美國 vs 法國）與陳年時間',
+      '海拔高度（elevation）與距海遠近（proximity to the sea）',
     ],
-    answer: 1,
+    answer: 3,
     explanation: '在加泰羅尼亞，海拔高度（elevation）與和海洋的距離（proximity to the sea）是理解該地葡萄酒風格特質及釀造方式的核心要素。海拔決定溫差與酸度保留，距海遠近決定氣候溫和程度。兩者組合構成了從清爽精緻（近海低海拔 Alella）到濃縮有力（遠海高海拔 Priorat）的廣大風格譜系。',
   },
   {
@@ -4661,11 +4661,11 @@ const S2M3L7_slides = [
     question: 'Costers del Segre DO 最標誌性的釀造哲學是什麼？',
     options: [
       '全面採用自然派釀造，只使用本地原生品種，拒絕引進外來品種',
-      '將本地葡萄品種與法國葡萄品種進行混釀，融合傳統與創新',
       '專門生產 Cava 氣泡酒基酒，葡萄品種限定 Macabeo、Xarel·lo、Parellada 三種',
+      '將本地葡萄品種與法國葡萄品種進行混釀，融合傳統與創新',
       '僅生產加強酒與甜酒，風格小眾精實，僅供當地消費',
     ],
-    answer: 1,
+    answer: 2,
     explanation: 'Costers del Segre DO 最大的特色是將本地葡萄品種（如 Garnacha、Ull de Llebre、Trepat）與法國引進品種（如 Cabernet Sauvignon、Chardonnay、Pinot Noir）進行混釀，展現傳統與創新的對話。產區沿塞格雷河兩岸延伸，內陸大陸性氣候加上日夜溫差，為多樣風格的葡萄產區提供良好生長基礎。',
   },
   {
@@ -4789,12 +4789,12 @@ const S2M3L8_slides = [
     type: 'quiz',
     question: '關於 Empordà DO，以下哪一項描述最為準確？',
     options: [
-      '可釀造 Cava 氣泡酒，以 Llicorella 板岩土壤百年老藤聞名，屬 DOCa 等級',
       '傳統上以加烈甜酒聞名，目前已轉向現代紅葡萄酒；沙質土壤，暴露於地中海海風；Garnacha Blanca 白酒豐潤具質',
+      '可釀造 Cava 氣泡酒，以 Llicorella 板岩土壤百年老藤聞名，屬 DOCa 等級',
       '受山脈屏障與海洋隔絕，主要生產 Cava 基酒，Trepat 是獨特原生種',
       '屬於 Costers del Segre 的小區塊，沿塞格雷河延伸，本地與法國品種混釀',
     ],
-    answer: 1,
+    answer: 0,
     explanation: 'Empordà DO 傳統上以加烈甜酒（如 Garnatxa d\'Empordà）聞名，現已轉型專注現代紅葡萄酒。產區土壤主要為沙質土壤，暴露於地中海海風。白酒方面以 Garnacha Blanca 釀造的口感豐潤、具質感的白酒最有特色。海拔高度與距海遠近是理解加泰羅尼亞各產區風格的核心要素。',
   },
   {
@@ -4901,11 +4901,11 @@ const S2M3L9_slides = [
     question: '關於 Montsant DO，以下哪一項描述最為準確？',
     options: [
       '2009 年取得 DOCa 認證，以 Llicorella 板岩土壤和百年老藤 Garnacha 聞名',
-      '2002 年從 Tarragona DO 獨立，環繞 Priorat 周圍，以 Garnacha 主導的地中海風格著稱；也釀造豐富具質感的 Garnacha Blanca 白酒',
-      '以山脈遮蔽隔絕海洋，大比例產量供應 Cava 基酒，本地特色品種為 Trepat',
       '沿塞格雷河兩岸延伸，以本地品種與法國品種混釀著稱，含 Pinot Noir 和 Syrah',
+      '以山脈遮蔽隔絕海洋，大比例產量供應 Cava 基酒，本地特色品種為 Trepat',
+      '2002 年從 Tarragona DO 獨立，環繞 Priorat 周圍，以 Garnacha 主導的地中海風格著稱；也釀造豐富具質感的 Garnacha Blanca 白酒',
     ],
-    answer: 1,
+    answer: 3,
     explanation: 'Montsant DO 於 2002 年從 Tarragona DO 獨立，以馬蹄形環繞 Priorat。Garnacha Tinta 為紅酒主幹，加上 Carignan 的結構，釀出濃郁地中海風格。白酒方面，Garnacha Blanca 同樣釀出豐富具質感的白酒，與 Empordà、Priorat 形成加泰羅尼亞 Garnacha Blanca 白酒三角。',
   },
   {
@@ -5107,12 +5107,12 @@ const S2M3L11_slides = [
     type: 'quiz',
     question: 'Tarragona DO 在加泰羅尼亞的特殊地位是什麼？',
     options: [
-      '是加泰羅尼亞唯一的 DOCa 產區，等級高於一般 DO',
       '是加泰羅尼亞面積最大的葡萄酒 DO，本地與國際品種並存',
+      '是加泰羅尼亞唯一的 DOCa 產區，等級高於一般 DO',
       '專門生產 Cava 氣泡酒，限定三種本地白品種',
       '無本地品種，全面使用法國引進品種釀造',
     ],
-    answer: 1,
+    answer: 0,
     explanation: 'Tarragona 是加泰羅尼亞面積最大的 DO 產區，包含白品種 Macabeo、Parellada、Xarel·lo、Chardonnay、Moscatel 與紅品種 Ull de Llebre、Cariñena、Garnatxa Negra、Cabernet Sauvignon、Merlot、Syrah。Montsant DO 於 2002 年從此分離獨立。',
   },
   {
@@ -5203,11 +5203,11 @@ const S2M3L12_slides = [
     question: 'Terra Alta DO 與加泰羅尼亞哪兩個產區共同釀造豐潤質感的 Garnacha Blanca 白酒？',
     options: [
       'Penedès 與 Alella',
-      'Priorat 與 Montsant',
       'Catalunya 與 Empordà',
+      'Priorat 與 Montsant',
       'Conca de Barberá 與 Costers del Segre',
     ],
-    answer: 1,
+    answer: 2,
     explanation: 'Terra Alta、Priorat、Montsant 三個產區均利用 Garnacha Blanca 釀造豐潤且具質感的白葡萄酒，構成加泰羅尼亞 Garnacha Blanca 白酒三角。Terra Alta 紅酒則以地中海式紅葡萄酒而聞名。',
   },
   {
@@ -5288,11 +5288,11 @@ const S2M4L1_slides = [
     question: '在 Sherry 釀造中，為什麼 Fino 的基酒酒精只加到 15%，而 Oloroso 要加到 17% 以上？',
     options: [
       '15% 酒精可促進更快的氧化熟成，17% 才能保護酒液',
-      '15% 環境允許 Flor 酵母存活，17% 會殺死 Flor，讓 Oloroso 走氧化路線',
-      '15% 是法規規定的 Fino 酒精下限，17% 是 Oloroso 的法規上限',
       '酒精濃度高低只影響甜度，與 Flor 無關',
+      '15% 是法規規定的 Fino 酒精下限，17% 是 Oloroso 的法規上限',
+      '15% 環境允許 Flor 酵母存活，17% 會殺死 Flor，讓 Oloroso 走氧化路線',
     ],
-    answer: 1,
+    answer: 3,
     explanation: 'Flor 酵母在 15-15.5% 酒精中可以存活並保護酒液。一旦酒精超過 17%，Flor 就會死亡。因此 Fino 保持 15% 讓 Flor 活著（生物熟成），Oloroso 加到 17%+ 殺死 Flor 後走氧化熟成之路，兩種完全不同的風格由此誕生。',
   },
 
@@ -5547,12 +5547,12 @@ const S2M4L4_slides = [
     type: 'quiz',
     question: '加那利群島的 Lanzarote 島使用「Zoco 坑洞種植法」，主要是為了解決什麼問題？',
     options: [
-      '防止土壤侵蝕，保護表土不被雨水沖走',
       '阻擋強烈的 Alisios 信風，並在乾旱環境中幫助收集露水',
+      '防止土壤侵蝕，保護表土不被雨水沖走',
       '讓葡萄更靠近地表，吸收地熱能量',
       '防止過多陽光直射，保留葡萄的天然酸度',
     ],
-    answer: 1,
+    answer: 0,
     explanation: 'Lanzarote 飽受強勁的 Alisios 信風侵襲，每棵葡萄樹種在半圓形石牆保護的坑洞中。坑洞阻擋風沙，黑色 Picon 火山砂礫收集海洋露水，解決了年雨量僅 150mm 的嚴重乾旱問題。',
   },
 
@@ -5878,12 +5878,12 @@ const S2M4L7_slides = [
     type: 'quiz',
     question: '關於 Cariñena DO，以下哪項最為準確？',
     options: [
-      '是阿拉貢第二大產區，1980 年獲得 DO；主要甜型 Moscatel 甜酒',
       '1932 年劃定 DO，阿拉貢最古老也是面積最大的 DO；Cariñena 葡萄品種即源自此鎮，但目前 Garnacha 是主導品種',
+      '是阿拉貢第二大產區，1980 年獲得 DO；主要甜型 Moscatel 甜酒',
       '被稱為「格納希帝國」，老藤藤齡超過 50 年為主要特色',
       '僅產紅酒和粉紅酒，不適合釀造白酒或氣泡酒',
     ],
-    answer: 1,
+    answer: 0,
     explanation: 'Cariñena DO 於 1932 年劃定，是阿拉貢最古老也是面積最大的 DO（超過 14,000 公頃）。Cariñena 葡萄品種即源自此鎮（即法國 Carignan），但目前 Garnacha 已取代成為主導品種。Cierzo 強冷北風調節氣候。產區也可生產符合 Cava DO 標準的氣泡酒。',
   },
   {
@@ -5998,11 +5998,11 @@ const S2M4L8_slides = [
     question: '關於 Somontano DO，以下哪項描述最為準確？',
     options: [
       '位於薩拉戈薩省，海拔極低，以 Garnacha 老藤為主，1932 年獲 DO 認定',
-      '1984 年獲 DO 認定，位於韋斯卡省庇里牛斯山麓；同時種植約 15 種品種，包含 Gewürztraminer 與 Alcañón 等珍稀品種',
       '與 Campo de Borja 同屬薩拉戈薩省，以 Cariñena 及 Garnacha 為主要品種',
+      '1984 年獲 DO 認定，位於韋斯卡省庇里牛斯山麓；同時種植約 15 種品種，包含 Gewürztraminer 與 Alcañón 等珍稀品種',
       '主要以 Tempranillo 單一品種釀造，風格類似 Rioja Crianza',
     ],
-    answer: 1,
+    answer: 2,
     explanation: 'Somontano DO 於 1984 年獲得認定，位於韋斯卡省，阿拉貢庇里牛斯山脈山腳下，海拔 350–1,000 公尺。產區特色是同時種植約 15 種本地與國際品種（罕見的 Gewürztraminer、Alcañón、Parraleta），以清新輕盈、細膩度著稱，是西班牙創新精神的代表性 DO。',
   },
   {
@@ -6055,11 +6055,11 @@ const S2FinalExam_slides = [
     question: '【Rías Baixas】加利西亞的 Albariño 使用「Pergola 棚架式」種植的主要原因是？',
     options: [
       '提高日照量，增加葡萄糖分',
-      '在多雨環境中增加通風，防止黴菌',
       '讓機械採收更方便、降低人工成本',
+      '在多雨環境中增加通風，防止黴菌',
       '傳統農業文化，無實際功能原因',
     ],
-    answer: 1,
+    answer: 2,
     explanation: '加利西亞年雨量達 1500mm，高棚架讓葡萄懸空，大幅增加通風，減少黴菌（灰黴病）的風險，是應對潮濕大西洋氣候的必要農業技術。',
   },
   {
@@ -6074,11 +6074,11 @@ const S2FinalExam_slides = [
     question: '【Priorat】Priorat 在 2009 年取得 DOCa 認證，其標誌性土壤「Llicorella」主要由什麼組成？',
     options: [
       '白堊土和石灰岩',
-      '黑色板岩（片岩）和石英',
-      '紅色黏土和砂礫',
       '火山浮石和玄武岩',
+      '紅色黏土和砂礫',
+      '黑色板岩（片岩）和石英',
     ],
-    answer: 1,
+    answer: 3,
     explanation: 'Priorat 的 Llicorella 由黑色板岩（片岩）和石英組成，排水極好、蓄熱強，讓老藤 Garnacha 和 Carignan 低產濃縮，是 Priorat 礦石黑果風格的根源。',
   },
   {
@@ -6097,12 +6097,12 @@ const S2FinalExam_slides = [
     type: 'quiz',
     question: '【Sherry】Fino 和 Oloroso 的根本差異在於什麼？',
     options: [
-      'Fino 是甜型，Oloroso 是干型',
       'Fino 有 Flor 保護（生物熟成），Oloroso 無 Flor（純氧化熟成）',
+      'Fino 是甜型，Oloroso 是干型',
       'Fino 只在 Sanlúcar 生產，Oloroso 只在 Jerez 生產',
       'Fino 使用 Pedro Ximénez 品種，Oloroso 使用 Palomino',
     ],
-    answer: 1,
+    answer: 0,
     explanation: 'Fino 加酒精至 15%，Flor 酵母在酒面存活，保護酒液不氧化（生物熟成）。Oloroso 加酒精至 17%+，殺死 Flor，酒液直接與氧氣接觸（純氧化熟成）。這是兩者風格如此不同的根本原因。',
   },
   {
@@ -6110,11 +6110,11 @@ const S2FinalExam_slides = [
     question: '【Jumilla】Jumilla 的 Monastrell 老藤為何能以「自根生長」存活，未嫁接到抗根瘤蚜砧木上？',
     options: [
       'Monastrell 天生對根瘤蚜免疫',
-      '砂質土壤讓根瘤蚜難以移動和存活',
       'Jumilla 地處偏遠，根瘤蚜從未傳播到那裡',
+      '砂質土壤讓根瘤蚜難以移動和存活',
       '酒農定期噴灑農藥保護葡萄樹',
     ],
-    answer: 1,
+    answer: 2,
     explanation: '根瘤蚜在結構鬆散的砂質土壤中難以移動，砂粒阻礙了蟲卵遷移途徑。Jumilla 部分砂質土壤保存了百年以上自根老藤，是最珍貴的釀酒資源。',
   },
   {
@@ -6122,11 +6122,11 @@ const S2FinalExam_slides = [
     question: '【Canarias】加那利群島的 Lanzarote 使用「Zoco 坑洞種植法」，主要解決的是什麼問題？',
     options: [
       '防止土壤侵蝕和表土流失',
-      '阻擋強烈 Alisios 信風，並在乾旱環境中收集露水',
-      '防止過多陽光曝曬，保留葡萄酸度',
       '隔離根瘤蚜，保護自根老藤',
+      '防止過多陽光曝曬，保留葡萄酸度',
+      '阻擋強烈 Alisios 信風，並在乾旱環境中收集露水',
     ],
-    answer: 1,
+    answer: 3,
     explanation: 'Lanzarote 飽受 Alisios 信風侵襲，年雨量僅 150mm。Zoco 坑洞用半圓形石牆擋風，黑色 Picon 火山砂礫收集海洋露水，完美解決了強風和乾旱兩大種植難題。',
   },
   {
@@ -6292,11 +6292,11 @@ const S3M1L2_slides = [
     question: '以下哪個描述正確反映「傳統 Rioja」風格的特徵？',
     options: [
       '以法國新橡木桶短期陳年，保留深濃紫黑果味，高酒精豐滿',
-      '以美國橡木長期陳年（6-9年），顏色磚橙，椰子香草，輕盈絲滑',
       '以大型 French Foudre 桶釀造，不接觸橡木，最大化保留鮮果風格',
+      '以美國橡木長期陳年（6-9年），顏色磚橙，椰子香草，輕盈絲滑',
       '完全不使用橡木，以直接壓榨工藝釀造清爽早飲型紅酒',
     ],
-    answer: 1,
+    answer: 2,
     explanation: '傳統 Rioja 使用美國橡木桶長期陳年，時間可長達 6-9 年（Gran Reserva 等級更長）。氧化熟成讓酒色變磚橙、香氣演化出椰子、香草、皮革，口感輕盈絲絨。這是 López de Heredia 等傳統酒莊的核心哲學。',
   },
 
@@ -6366,12 +6366,12 @@ const S3M1L3_slides = [
     type: 'quiz',
     question: '微氧化（MOX）技術的主要目的是什麼？',
     options: [
-      '增加白酒的甜度，讓殘糖更豐富',
       '在不鏽鋼桶中模擬橡木桶的緩慢透氧，柔化單寧並穩定顏色',
+      '增加白酒的甜度，讓殘糖更豐富',
       '加速酒精發酵，縮短釀造周期',
       '增加酒中二氧化硫含量，延長保存壽命',
     ],
-    answer: 1,
+    answer: 0,
     explanation: '微氧化（MOX）以精確控制的微量氧氣溶入酒液，模擬橡木桶的自然透氧效果，目的是柔化生澀單寧、穩定顏色（花青素-單寧聚合）、消除還原氣味，縮短達到成熟口感所需的時間。',
   },
 
@@ -6435,11 +6435,11 @@ const S3M1L4_slides = [
     question: '關於「生物動力農法（Biodynamic）」，以下哪個描述是正確的？',
     options: [
       '僅禁止合成農藥，允許化學肥料，重點是降低農藥殘留',
-      '在有機農法基礎上，依月相星象時程作業，使用特殊製劑，Demeter 認證最嚴格',
-      '等同於「自然酒」，沒有官方認證，是行銷名詞',
       '只能在法國使用，西班牙沒有生物動力法認證酒莊',
+      '等同於「自然酒」，沒有官方認證，是行銷名詞',
+      '在有機農法基礎上，依月相星象時程作業，使用特殊製劑，Demeter 認證最嚴格',
     ],
-    answer: 1,
+    answer: 3,
     explanation: '生物動力農法（Biodynamic）由 Rudolf Steiner 1924 年創立，在有機農法基礎上加入宇宙/月相時程作業哲學，使用特殊配方製劑（如牛角糞肥 500 號）。Demeter 是最具代表性的認證機構，認證標準比一般有機更嚴格。',
   },
 
@@ -6559,12 +6559,12 @@ const S3M2L2_slides = [
     type: 'quiz',
     question: 'Xarel·lo 在 Cava 混調中扮演什麼角色？它的原產地限於哪個自治區？',
     options: [
-      'Xarel·lo 提供清新蘋果花香，原產自拉里奧哈（Rioja）',
       'Xarel·lo 提供豐腴結構和草本辛香，原產自加泰羅尼亞，是獨有品種',
+      'Xarel·lo 提供清新蘋果花香，原產自拉里奧哈（Rioja）',
       'Xarel·lo 提供高糖分和低酸度，幫助酒精發酵，廣泛種植於全西班牙',
       'Xarel·lo 僅用於甜型氣泡酒，干型 Cava 禁止使用',
     ],
-    answer: 1,
+    answer: 0,
     explanation: 'Xarel·lo 是加泰羅尼亞獨有的本土品種，在 Cava 混調中負責提供豐腴質地、草本辛香和天然高酸，是 Cava 結構和陳年潛力的支柱。近年也有精品酒莊釀造單一品種 Xarel·lo Cava。',
   },
 
@@ -6715,11 +6715,11 @@ const S3M2L4_slides = [
     question: 'Corpinnat 脫離 Cava DO 的主要原因是什麼？',
     options: [
       'Cava 的法規要求過嚴，導致生產成本過高',
-      '不滿 Cava 允許全西班牙量產，稀釋 Penedès 精品形象，Corpinnat 要求有機農法和本土品種',
-      'Corpinnat 的年份標示規定更寬鬆，讓酒莊有更多自由',
       'Corpinnat 允許使用更多人工酵母以確保風味穩定',
+      'Corpinnat 的年份標示規定更寬鬆，讓酒莊有更多自由',
+      '不滿 Cava 允許全西班牙量產，稀釋 Penedès 精品形象，Corpinnat 要求有機農法和本土品種',
     ],
-    answer: 1,
+    answer: 3,
     explanation: 'Cava DO 允許全西班牙各地生產，Penedès 的頂級精品酒莊認為這稀釋了它們的形象。Corpinnat 要求 100% 有機農法、只用加泰羅尼亞本土品種、手工採收，目的是建立一個真正代表 Penedès 精品氣泡酒的新品牌形象。',
   },
 
@@ -6890,11 +6890,11 @@ const S3M3L3_slides = [
     question: '「Palo Cortado」被稱為 Sherry 中最神秘的風格，它是怎麼形成的？',
     options: [
       '用特別品種 Palo Cortado 葡萄釀製，與 Palomino 不同',
-      '原本走 Fino 路線（有 Flor），但 Flor 突然意外消失，改走氧化熟成，結合兩種方式的特徵',
       '在 PX 甜型酒中加入 Fino 調配，創造半甜中間風格',
+      '原本走 Fino 路線（有 Flor），但 Flor 突然意外消失，改走氧化熟成，結合兩種方式的特徵',
       '在陳年 20 年以上的超老 Oloroso 中出現的自然氧化產物',
     ],
-    answer: 1,
+    answer: 2,
     explanation: 'Palo Cortado 是 Sherry 世界中最難複製的「意外」：原本以 Fino 路線開始培育（有 Flor 保護），但因未知原因 Flor 突然消失，釀酒師改讓它走氧化熟成路線。結果擁有 Amontillado 的精緻鼻香 + Oloroso 的豐滿口感，是極為稀少的珍品。',
   },
 
@@ -6944,12 +6944,12 @@ const S3M3L4_slides = [
     type: 'quiz',
     question: '以下哪個搭配是 Fino Sherry 最經典的食物組合？',
     options: [
-      '陳年 Manchego 起司（Añejo）+ 核桃 + 16°C 飲用',
       '炸小魚 + 醋漬鯷魚 + 伊比利火腿 + 8-10°C 冰涼飲用',
+      '陳年 Manchego 起司（Añejo）+ 核桃 + 16°C 飲用',
       '黑巧克力甜點 + 香草冰淇淋 + 淋 Fino 後享用',
       '紅肉牛尾燉 + 藍起司 + Fino 室溫飲用',
     ],
-    answer: 1,
+    answer: 0,
     explanation: 'Fino（及 Manzanilla）最經典西班牙搭配：炸小魚（Pescaíto Frito）、醋漬鯷魚（Boquerones en Vinagre）、伊比利火腿，再搭配橄欖和杏仁。飲用溫度 8-10°C，像飲用清爽白酒一樣冰涼，在安達盧西亞的大排檔是最日常不過的風景。',
   },
 
@@ -7033,11 +7033,11 @@ const S3M4L1_slides = [
     question: 'Montilla-Moriles 的 Fino 風格為何「不需要添加酒精」做加強？',
     options: [
       '法規禁止 Montilla-Moriles 使用加強工藝',
-      '科爾多瓦的酷熱氣候讓 PX 葡萄天然含糖極高，自然發酵就能達到 15% 酒精',
-      'Montilla-Moriles 的 Flor 酵母比 Jerez 的更耐高酒精，能在 18% 下存活',
       '當地的 Albariza 土壤特殊礦物質催化了更高效率的酒精發酵',
+      'Montilla-Moriles 的 Flor 酵母比 Jerez 的更耐高酒精，能在 18% 下存活',
+      '科爾多瓦的酷熱氣候讓 PX 葡萄天然含糖極高，自然發酵就能達到 15% 酒精',
     ],
-    answer: 1,
+    answer: 3,
     explanation: '科爾多瓦省的夏季極端高溫（45°C）讓 PX 葡萄在採收時含糖量極高，通常自然發酵就能達到 15% 酒精，因此 Montilla-Moriles 的 Fino 類型酒款不需要像 Jerez 一樣添加中性烈酒強化，是天然高糖造就的奇蹟。',
   },
 
@@ -7175,12 +7175,12 @@ const S3M4L3_slides = [
     type: 'quiz',
     question: '加那利群島的 Malvasía（Malmsey）甜酒在哪個歷史時期最享有盛名，並出現在哪位著名作家的作品中？',
     options: [
-      '20 世紀初，出現在海明威的小說中',
       '15-17 世紀大航海時代，出現在莎士比亞的作品中',
+      '20 世紀初，出現在海明威的小說中',
       '18 世紀工業革命，出現在狄更斯小說中',
       '古羅馬時期，出現在維吉爾的詩作中',
     ],
-    answer: 1,
+    answer: 0,
     explanation: '加那利 Malvasía（英文稱 Malmsey）在 15-17 世紀大航海時代是橫掃歐洲貴族宮廷的頂級甜酒。莎士比亞在《亨利四世》等作品中多次提及 Malmsey，是彼時文化地位的最好證明。加那利群島是歐洲前往新大陸的中繼站，這讓 Malvasía 得以廣泛流通。',
   },
 
@@ -7214,11 +7214,11 @@ const S3FinalExam_slides = [
     question: '【橡木桶】傳統 Rioja 的標誌性「椰子香草」香氣，主要來自哪種橡木中的哪個化合物？',
     options: [
       '法國橡木中的丁香酚（Eugenol）',
-      '美國橡木中的乳內酯（Oak Lactones）+ 香草醛（Vanillin）',
       '法國橡木中的糠醛（Furfural）',
+      '美國橡木中的乳內酯（Oak Lactones）+ 香草醛（Vanillin）',
       '美國橡木中的鞣酸（Ellagitannins）',
     ],
-    answer: 1,
+    answer: 2,
     explanation: '美國橡木（Quercus alba）含有大量乳內酯（椰子、奶油）和香草醛（香草），是傳統 Rioja 長期美國橡木桶陳年後最具標誌性的香氣化合物。',
   },
   {
@@ -7226,11 +7226,11 @@ const S3FinalExam_slides = [
     question: '【Rioja 風格】以下哪個描述符合「現代派 Rioja」的風格特徵？',
     options: [
       '美國橡木桶 6-9 年陳年，磚橙色，輕盈椰子香草絲滑口感',
-      '法國新橡木桶 12-18 個月，深紫濃縮，咖啡烤土司，豐滿高酒精',
-      '大型 Foudre 桶中不接觸橡木，保留原汁鮮果風格',
       '完全不用橡木，不鏽鋼桶釀造，保留 Tempranillo 原始果香',
+      '大型 Foudre 桶中不接觸橡木，保留原汁鮮果風格',
+      '法國新橡木桶 12-18 個月，深紫濃縮，咖啡烤土司，豐滿高酒精',
     ],
-    answer: 1,
+    answer: 3,
     explanation: '現代派 Rioja（以 Artadi、Roda 為代表）使用法國新橡木桶短期（12-18 個月）陳年，保留深濃紫黑色澤，帶來咖啡、深烤土司、烏梅果醬，口感豐滿高酒精，風格受國際葡萄酒評家青睞。',
   },
   {
@@ -7250,23 +7250,23 @@ const S3FinalExam_slides = [
     question: '【Cava 品種】Xarel·lo 在 Cava 混調中扮演什麼核心角色？',
     options: [
       '提供清新蘋果梨子香氣，是混調的主力品種（40-60%）',
-      '提供豐腴質地和草本辛香，是 Cava 結構和陳年骨架的支柱',
       '提供精緻低酒精的花香，增添混調的輕盈感',
+      '提供豐腴質地和草本辛香，是 Cava 結構和陳年骨架的支柱',
       '提供紅色果香，是 Cava Rosado 的主要原料',
     ],
-    answer: 1,
+    answer: 2,
     explanation: 'Xarel·lo 是加泰羅尼亞獨有品種，其豐腴質地和草本辛香（茴香、蜂蠟）為 Cava 提供結構骨架和陳年潛力。近年精品酒莊也釀造單一品種 Xarel·lo Cava，展現其複雜個性。（主力品種 Macabeo 才是 40-60% 的骨幹）',
   },
   {
     type: 'quiz',
     question: '【Corpinnat】Corpinnat 協會成立的主要原因是什麼？',
     options: [
-      '法規限制太嚴格，Corpinnat 提供更寬鬆的產區規範',
       '不滿 Cava 全國量產稀釋形象，Corpinnat 要求有機農法、本土品種、Penedès 核心產地',
+      '法規限制太嚴格，Corpinnat 提供更寬鬆的產區規範',
       'Corpinnat 允許添加更多 Chardonnay，迎合國際口味',
       '為了讓生產者免稅，降低精品氣泡酒的市場售價',
     ],
-    answer: 1,
+    answer: 0,
     explanation: '2019 年，Gramona 等 8 家頂級酒莊自願退出 Cava DO，成立 Corpinnat 協會。目的是與「全國量產 Cava」做出明確區隔，要求 100% 有機認證農法、只用加泰羅尼亞本土品種、手工採收、最低 18 個月酒泥陳年。',
   },
   {
@@ -7274,11 +7274,11 @@ const S3FinalExam_slides = [
     question: '【Flor 酵母】Flor 酵母在 Sherry 熟成過程中的主要作用是什麼？',
     options: [
       'Flor 消耗酒中的酒精，將 Fino 從 15% 降低到 12%',
-      'Flor 在酒面形成保護薄膜，消耗氧氣和甘油，防止氧化，並代謝產生鹹杏仁青蘋果特質',
-      'Flor 將干型 Palomino 轉化為甜型，增加殘糖含量',
       'Flor 是橡木桶內壁的特殊黴菌，賦予 Fino 的木質香氣',
+      'Flor 將干型 Palomino 轉化為甜型，增加殘糖含量',
+      'Flor 在酒面形成保護薄膜，消耗氧氣和甘油，防止氧化，並代謝產生鹹杏仁青蘋果特質',
     ],
-    answer: 1,
+    answer: 3,
     explanation: 'Flor 是 Saccharomyces cerevisiae 特殊菌株，在 Palomino 酒液表面形成白色薄膜，消耗殘留甘油和氧氣，完全保護酒液不被氧化（生物熟成）。其代謝產物乙醛賦予 Fino 標誌性的鹹杏仁、青蘋果香氣。',
   },
   {
@@ -7297,12 +7297,12 @@ const S3FinalExam_slides = [
     type: 'quiz',
     question: '【Montilla-Moriles】Montilla-Moriles 的 Fino 類型酒款為何不需要添加酒精強化？',
     options: [
-      '法規禁止 Montilla-Moriles 使用任何加強工藝',
       '科爾多瓦的極端酷熱讓 PX 葡萄天然含糖極高，自然發酵就能達到 15% 酒精',
+      '法規禁止 Montilla-Moriles 使用任何加強工藝',
       '當地 Albariza 土壤的礦物質直接催化更高效的酵母發酵',
       'Montilla-Moriles 使用比 Palomino 更耐高糖的特殊酵母品系',
     ],
-    answer: 1,
+    answer: 0,
     explanation: 'Montilla-Moriles 位於科爾多瓦省，夏季可達 45°C，是西班牙最熱的葡萄酒產區之一。主要品種 PX 在如此高溫下天然積累極高糖分，自然發酵即可達到 Flor 存活所需的 15% 酒精，無需添加烈酒強化。',
   },
   {
@@ -7310,11 +7310,11 @@ const S3FinalExam_slides = [
     question: '【Málaga 甜酒】Sierras de Málaga DO（2001 年設立）與傳統 Málaga DO 的主要差異是什麼？',
     options: [
       'Sierras de Málaga 是甜型加強酒，Málaga 是干型碳酸飲料',
-      'Sierras de Málaga 在高海拔山地釀造干型葡萄酒，Málaga 主要指加強甜型酒',
       'Sierras de Málaga 只允許 Cabernet Sauvignon，Málaga 只允許 Moscatel',
+      'Sierras de Málaga 在高海拔山地釀造干型葡萄酒，Málaga 主要指加強甜型酒',
       '兩者完全相同產品，只是行政區劃的名稱變更',
     ],
-    answer: 1,
+    answer: 2,
     explanation: 'Sierras de Málaga DO（2001）在馬拉加省高海拔山地（500-1000 公尺）生產干型白、紅、玫瑰葡萄酒，代表馬拉加葡萄酒的現代精品面向。傳統 Málaga DO 主要指加強甜型酒（PX、Moscatel 為基礎）。兩個 DO 互補，各有定位。',
   },
   {
@@ -7389,11 +7389,11 @@ const S3M3L2_slides = [
     question: '關於索雷拉（Solera）系統，以下哪個描述是正確的？',
     options: [
       '每批酒都是同一年份的純釀',
-      '從 Solera 裝瓶時，每次最多可取出全部存量的 1/3',
+      '新酒直接加入 Solera 最底層',
       '索雷拉系統只用於製作 Fino',
-      '新酒直接加入 Solera 最底層'
+      '從 Solera 裝瓶時，每次最多可取出全部存量的 1/3'
     ],
-    answer: 1,
+    answer: 3,
     explanation: '為了保持風格一致性，每次從 Solera（最底層）抽取裝瓶的量通常不超過該層存量的 1/3，讓足夠的老酒留存以維持複雜度。',
   },
 
@@ -7573,8 +7573,8 @@ const S4M1L2_slides = [
   {
     type: 'quiz',
     question: '盲品一杯紅酒，觀察到「顏色較淡、覆盆子草莓香氣、白胡椒甘草、高酒精（14.5%）、低酸」，最可能的品種是？',
-    options: ['Tempranillo', 'Garnacha', 'Monastrell', 'Mencía'],
-    answer: 1,
+    options: ['Tempranillo', 'Monastrell', 'Garnacha', 'Mencía'],
+    answer: 2,
     explanation: 'Garnacha 的主要盲品線索：① 顏色較淡（色素低）② 草莓覆盆子 + 白胡椒甘草的特徵香氣 ③ 高酒精（14-16%）④ 低酸、圓潤口感。這四個線索組合高度指向 Garnacha，尤其是來自 Priorat、Navarra 或 Campo de Borja 的老藤款。',
   },
   {
@@ -7920,12 +7920,12 @@ const S4M2L2_slides = [
     type: 'quiz',
     question: '西班牙葡萄酒產業應對氣候變遷的主要策略之一是什麼？',
     options: [
-      '停止種植所有紅品種，全面轉向白品種種植',
       '向高海拔地區遷移葡萄園，並重新重視耐熱耐旱的本土品種',
+      '停止種植所有紅品種，全面轉向白品種種植',
       '全面採用基因改造葡萄樹抵抗高溫',
       '增加橡木桶使用量以掩蓋氣候變遷帶來的風格影響',
     ],
-    answer: 1,
+    answer: 0,
     explanation: '西班牙應對氣候變遷的核心策略是：① 向更高海拔遷移葡萄園（每 100 公尺降溫 0.6°C）② 重新重視本土耐熱耐旱品種（Bobal、Monastrell、Listán Negro），這些品種已在西班牙酷熱環境中適應千年，是天然的氣候緩衝。',
   },
   {
@@ -7988,11 +7988,11 @@ const S4M2L3_slides = [
     question: '一瓶 2010 年 Rioja Gran Reserva（頂級年份），2025 年的現在距釀造已 15 年，以下哪個建議最為正確？',
     options: [
       '應立即飲用，Gran Reserva 已全面進入適飲期，再放只會退步',
-      '仍可繼續窖藏，2010 是 Rioja 21 世紀最偉大年份，頂級款預計 2030-2040 年才達到完整巔峰',
       '2010 Gran Reserva 已完全過了適飲期，應該已經退步',
+      '仍可繼續窖藏，2010 是 Rioja 21 世紀最偉大年份，頂級款預計 2030-2040 年才達到完整巔峰',
       'Gran Reserva 沒有陳年潛力，應在上市時立即飲用',
     ],
-    answer: 1,
+    answer: 2,
     explanation: '2010 Rioja 是 21 世紀最受稱頌的年份，頂級酒莊如 Muga Prado Enea、Marqués de Murrieta Castillo Ygay 等的 2010 Gran Reserva，業界普遍預測仍處於發展期，最佳適飲窗口在 2028-2045 年。窖藏良好的情況下，仍可耐心等待。',
   },
   {
@@ -8091,8 +8091,8 @@ const S4M3L1_slides = [
   {
     type: 'quiz',
     question: 'Vega Sicilia Único 的旗艦紅酒混調中，除了 Tinto Fino（Tempranillo）之外，主要的輔助品種是什麼？',
-    options: ['Garnacha', 'Cabernet Sauvignon', 'Monastrell', 'Mencía'],
-    answer: 1,
+    options: ['Garnacha', 'Mencía', 'Monastrell', 'Cabernet Sauvignon'],
+    answer: 3,
     explanation: 'Vega Sicilia Único 以 Tinto Fino（Tempranillo 在 Ribera del Duero 的稱呼）為主（80-90%），搭配 Cabernet Sauvignon（10-20%）增添波爾多式結構和色素穩定性，這種「西班牙本土品種 + 法國品種」的哲學是 Vega Sicilia 自 1864 年以來的傳統。',
   },
 
@@ -8245,11 +8245,11 @@ const S4M3L3_slides = [
     question: '以下哪個描述符合 López de Heredia 酒莊的特色？',
     options: [
       '採用 100% 法國新橡木桶短期陳年，以深濃果味著稱',
-      '所有酒款長期美國/法國桶陳，白酒也陳年 10-15 年，顏色深金琥珀',
       '生物動力農法，低介入釀造，不使用任何橡木桶',
+      '所有酒款長期美國/法國桶陳，白酒也陳年 10-15 年，顏色深金琥珀',
       '1990 年代創立，是引領 Rioja 現代化的新生代酒莊',
     ],
-    answer: 1,
+    answer: 2,
     explanation: 'López de Heredia（1877 年創立）是世界上最堅守傳統的酒莊之一，其 Viña Tondonia Blanco（白酒）在美國和法國橡木桶中陳年長達 10-15 年，呈現深金琥珀色，帶有蜂蜜、核果、香料的複雜氧化陳年特質，是 Rioja 傳統主義的最純粹象徵。',
   },
 
@@ -8342,12 +8342,12 @@ const S4M3L4_slides = [
     type: 'quiz',
     question: '「Guitián Godello 桶陳款（Sobre Lías）」被認為對加利西亞葡萄酒界有什麼重要意義？',
     options: [
-      '它是第一個使用 Pergola 棚架種植系統的加利西亞酒莊',
       '它的桶陳 Godello 讓全球葡萄酒界認識了 Godello 的陳年複雜度潛力，是推廣 Valdeorras 的先驅',
+      '它是第一個使用 Pergola 棚架種植系統的加利西亞酒莊',
       '它是第一個通過 EU 有機認證的加利西亞葡萄酒莊',
       '它首創了將 Mencía 和 Albariño 混釀的獨特風格',
     ],
-    answer: 1,
+    answer: 0,
     explanation: 'Guitián 的 Godello 桶陳款（Sobre Lías）是推動 Valdeorras 和整個加利西亞 Godello 走向精品市場的先驅作品，豐滿的礦石蜂蜜奶油風格讓業界開始認真對待 Godello 的陳年潛力，並將其與 Burgundy Chardonnay 相提並論。',
   },
 
@@ -8421,11 +8421,11 @@ const S4M4L1_slides = [
     question: '為一桌客人服務一瓶 20 年的 Rioja Gran Reserva，以下哪個建議最正確？',
     options: [
       '至少提前 3 小時將酒放入大醒酒瓶讓其充分氧化',
-      '使用老酒醒酒瓶輕柔慢倒，避免過多氧化，服務溫度 17-18°C',
-      '直接從酒瓶倒出，不需要任何特殊處理',
       '放入冰桶降溫至 10°C 以保持新鮮感',
+      '直接從酒瓶倒出，不需要任何特殊處理',
+      '使用老酒醒酒瓶輕柔慢倒，避免過多氧化，服務溫度 17-18°C',
     ],
-    answer: 1,
+    answer: 3,
     explanation: '20 年以上的 Rioja Gran Reserva 屬於老酒，細緻的香氣在太多氧氣中會快速消散。正確做法是使用老酒醒酒瓶輕柔慢倒（過濾老沉澱），避免長時間大曝氧，服務溫度 17-18°C，讓客人在最好的狀態下享用。',
   },
   {
@@ -8519,8 +8519,8 @@ const S4FinalExam_slides = [
   {
     type: 'quiz',
     question: '【盲品·紅酒】盲品特徵：顏色較淡、草莓果醬、白胡椒甘草、高酒精（14.5%）、低酸。最可能的品種是？',
-    options: ['Tempranillo', 'Garnacha', 'Monastrell', 'Mencía'],
-    answer: 1,
+    options: ['Garnacha', 'Tempranillo', 'Monastrell', 'Mencía'],
+    answer: 0,
     explanation: 'Garnacha 盲品識別點：① 顏色淡（低色素）② 草莓/覆盆子 + 白胡椒 + 甘草 ③ 高酒精（14-16%）④ 低酸圓潤。這四個線索高度指向 Garnacha，特別是來自 Priorat、Navarra 或年輕 Rioja Garnacha 款。',
   },
   {
@@ -8540,11 +8540,11 @@ const S4FinalExam_slides = [
     question: '【盲品·氧化風格】盲品一杯淡檸檬色的葡萄酒：鹹杏仁、乾麥草、青蘋果、酵母感、高酒精感（15%）、干型。最可能是什麼？',
     options: [
       '年輕 Albariño（Rías Baixas）',
-      'Fino Sherry（Jerez，Flor 生物熟成）',
-      'Verdejo（Rueda，草本清爽）',
       'Cava Brut（傳統法氣泡，有細緻氣泡感）',
+      'Verdejo（Rueda，草本清爽）',
+      'Fino Sherry（Jerez，Flor 生物熟成）',
     ],
-    answer: 1,
+    answer: 3,
     explanation: 'Fino Sherry 盲品線索：① 淡檸檬色（Flor 保護，不氧化）② 鹹杏仁（乙醛特徵）③ 乾麥草＋酵母感 ④ 高酒精（15%）⑤ 干型。這個組合幾乎確定是 Fino。如果顏色是深琥珀才是 Oloroso/Amontillado。',
   },
   {
@@ -8559,18 +8559,18 @@ const S4FinalExam_slides = [
     question: '【氣候變遷】西班牙葡萄酒業應對氣候變遷的哪項策略被普遍實施？',
     options: [
       '將所有葡萄園遷移至沿海地帶，利用海洋降溫',
-      '向高海拔遷移葡萄園，並重新重視耐熱耐旱的本土品種（Bobal、Monastrell）',
       '大量引進澳洲和東非的抗旱葡萄品種',
+      '向高海拔遷移葡萄園，並重新重視耐熱耐旱的本土品種（Bobal、Monastrell）',
       '減少葡萄酒生產，將農地轉為橄欖園',
     ],
-    answer: 1,
+    answer: 2,
     explanation: '西班牙的核心應對策略：① 向高海拔遷移（每 100 公尺降溫 0.6°C）② 重新重視耐熱耐旱本土品種（Bobal、Monastrell、Listán Negro）③ 採取夜間採收和分批採收等農業技術。高海拔+本土品種是最具成本效益的長期解決方案。',
   },
   {
     type: 'quiz',
     question: '【頂級酒莊】Vega Sicilia Único 的旗艦紅酒混調，除了主要的 Tinto Fino（Tempranillo）外，還使用哪個輔助品種？',
-    options: ['Garnacha', 'Cabernet Sauvignon', 'Monastrell', 'Mencía'],
-    answer: 1,
+    options: ['Cabernet Sauvignon', 'Garnacha', 'Monastrell', 'Mencía'],
+    answer: 0,
     explanation: 'Vega Sicilia Único 融合了「西班牙本土品種 + 法國品種」的獨特哲學，以 Tinto Fino（Tempranillo，80-90%）為主，輔以 Cabernet Sauvignon（10-20%）增添波爾多式架構和色素穩定性，是 1864 年創立以來的傳統配方。',
   },
   {
@@ -8578,11 +8578,11 @@ const S4FinalExam_slides = [
     question: '【頂級酒莊】López de Heredia 的 Viña Tondonia Blanco 最著名的獨特之處是什麼？',
     options: [
       '使用 100% 不鏽鋼桶釀造，是西班牙最清爽的白酒',
-      '白酒在橡木桶中陳年長達 10-15 年，呈深金琥珀色，是全球最獨特的老白酒之一',
-      '每年只用最冷夜間採收的葡萄釀造，香氣極為精緻',
       '使用 Palomino 品種，採用 Sherry 索雷拉系統陳年',
+      '每年只用最冷夜間採收的葡萄釀造，香氣極為精緻',
+      '白酒在橡木桶中陳年長達 10-15 年，呈深金琥珀色，是全球最獨特的老白酒之一',
     ],
-    answer: 1,
+    answer: 3,
     explanation: 'López de Heredia 的 Viña Tondonia Blanco 是西班牙乃至全球最特別的白酒之一：在美國和法國橡木桶（加上後來的瓶陳）中總計陳年 10-15 年，深金琥珀色，帶有蜂蜜、核果、辛香料的複雜氧化陳年特質，是傳統 Rioja 白酒哲學的最純粹極致表達。',
   },
   {
@@ -8601,19 +8601,19 @@ const S4FinalExam_slides = [
     type: 'quiz',
     question: '【收藏策略】哪個西班牙酒款被認為是「性價比最被低估」的頂級窖藏標的，其品質在盲品中屢屢媲美數倍價格的波爾多名莊？',
     options: [
-      'Vega Sicilia Único（300-500€/瓶）',
       'López de Heredia Viña Tondonia Gran Reserva（50-100€/瓶）',
+      'Vega Sicilia Único（300-500€/瓶）',
       'Pingus（800-1500€/瓶）',
       'L\'Ermita by Álvaro Palacios（600-1000€/瓶）',
     ],
-    answer: 1,
+    answer: 0,
     explanation: 'López de Heredia Viña Tondonia Gran Reserva 在業界許多盲品測試中表現出媲美 3-5 倍價格的 Bordeaux 頂級名莊的複雜度和陳年潛力，但因「西班牙傳統風格」定位而長期被市場低估，50-100 歐元的價格是西班牙收藏界最大的性價比秘密。',
   },
   {
     type: 'quiz',
     question: '【Priorat 復興】1989 年 Priorat 現代復興中，「Clos Mogador」酒莊的創立者是誰？',
-    options: ['Álvaro Palacios', 'René Barbier', 'Daphne Glorian', 'Peter Sisseck'],
-    answer: 1,
+    options: ['Álvaro Palacios', 'Daphne Glorian', 'René Barbier', 'Peter Sisseck'],
+    answer: 2,
     explanation: 'René Barbier（法國人）是 1989 年 Priorat 復興最早的推動者，他聯合其他四位釀酒師（Álvaro Palacios、Carlos Pastrana、Daphne Glorian 等）在廢棄板岩梯田上重新種植葡萄。René Barbier 最終創立了 Clos Mogador。Álvaro Palacios 創立了 L\'Ermita。',
   },
   {
@@ -8775,11 +8775,11 @@ const S2M0L1_slides = [
     question: 'Rioja Alavesa 與 Rioja Alta 最關鍵的土壤差異是什麼？',
     options: [
       'Alavesa 以沖積土為主，Alta 以板岩為主',
-      'Alavesa 95% 為石灰質黏土，Alta 則混合石灰質黏土、含鐵黏土與沖積土三種類型',
-      'Alavesa 以含鐵紅土為主，Alta 以火山土為主',
       '兩者土壤組成完全相同，差異只在氣候',
+      'Alavesa 以含鐵紅土為主，Alta 以火山土為主',
+      'Alavesa 95% 為石灰質黏土，Alta 則混合石灰質黏土、含鐵黏土與沖積土三種類型',
     ],
-    answer: 1,
+    answer: 3,
     explanation: 'Rioja Alavesa 高達 95% 的土壤為石灰質黏土（calcareous clay），土壤組成高度統一，賦予酒款一致的礦石骨架。Rioja Alta 則同時擁有三種土壤：石灰質黏土（最優質 Tempranillo）、含鐵黏土（均衡紅酒）和沖積土（輕盈果香），形成更多元的風格。',
   },
   {
@@ -9063,11 +9063,11 @@ const S2M0L3_slides = [
     question: '關於 López de Heredia Viña Tondonia Blanco，以下哪項最能描述其獨特之處？',
     options: [
       '使用 Chardonnay 釀造，在不鏽鋼桶中保留清新果香',
-      '採用 Viura（Macabeo）長期橡木桶氧化熟成（10-30 年），呈現蜂蠟榛子礦石的世界獨特風格',
       '採用 Sauvignon Blanc，以現代冷發酵技術釀造，清新草本特色',
+      '採用 Viura（Macabeo）長期橡木桶氧化熟成（10-30 年），呈現蜂蠟榛子礦石的世界獨特風格',
       '為 100% Garnacha Blanca，不使用橡木，在地中海陽光下日曬熟成',
     ],
-    answer: 1,
+    answer: 2,
     explanation: 'López de Heredia Viña Tondonia Blanco 使用 Viura（Macabeo）為主，在老美國橡木桶中緩慢氧化熟成長達 10-30 年。成品呈深金琥珀色，散發蜂蠟、烤榛子、梅子乾、海水礦石等複雜香氣，是全球最獨特的白葡萄酒風格之一，也是 Rioja 白酒的極致代表。',
   },
   {
