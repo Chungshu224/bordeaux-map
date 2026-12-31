@@ -17,7 +17,7 @@ const S1M1L1_slides = [
     subtitle: 'Level 1 · 第一課',
     points: [
       { icon: '🌍', label: '全球最大種植面積', text: '超過 96 萬公頃，全球第一' },
-      { icon: '🍷', label: '超過百個 DO 產區', text: '從乾熱的安達盧西亞到清涼的加利西亞' },
+      { icon: '🍷', label: '逾百個法定產區（DOP）', text: '從乾熱的安達盧西亞到清涼的加利西亞' },
       { icon: '📜', label: '獨特陳年制度', text: 'Crianza · Reserva · Gran Reserva 嚴格規範' },
     ],
   },
@@ -31,7 +31,7 @@ const S1M1L1_slides = [
       <ul>
         <li><strong>種植面積</strong>：全球第 1（約 96 萬公頃）</li>
         <li><strong>葡萄酒出口量</strong>：全球第 1（以體積計）</li>
-        <li><strong>DO 法定產區數量</strong>：超過 96 個，居全球前列</li>
+        <li><strong>葡萄酒法定產區（DOP）數量</strong>：106 個（西班牙農業部 2024/25 統計：DOCa 2、DO 70、VP 27、VC 7）</li>
       </ul>
       <h4>🌡️ 多元氣候造就豐富風格</h4>
       <p>從西北角加利西亞的大西洋涼爽氣候，到中部梅塞塔高原的大陸型極端氣候，再到南部安達盧西亞的地中海炎熱乾燥，西班牙幾乎涵蓋了所有葡萄酒風格。</p>
@@ -60,7 +60,7 @@ const S1M1L1_slides = [
     message: '恭喜完成第一課！您已了解西班牙葡萄酒的全球地位與五大核心特色。',
     keyPoints: [
       '西班牙葡萄種植面積全球第一（約 96 萬公頃）',
-      '超過 96 個 DO 法定產區，覆蓋多種氣候類型',
+      '106 個葡萄酒法定產區（DOCa 2、DO 70、VP 27、VC 7；農業部 2024/25 統計），覆蓋多種氣候類型',
       '核心特色：Tempranillo 紅酒、Albariño 白酒、Cava 氣泡酒、Sherry 加強酒',
     ],
   },
@@ -75,7 +75,7 @@ const S1M1L2_slides = [
     subtitle: 'Level 1 · 西班牙地理概覽',
     points: [
       { icon: '🗺️', label: '17 個自治區', text: '各有獨特地理、氣候與葡萄酒特色' },
-      { icon: '🍷', label: '96+ DO 產區', text: '跨越 15 個自治區（加那利 + 巴利亞利含括其中）' },
+      { icon: '🍷', label: '106 個 DOP 產區', text: '跨越 15 個自治區（加那利 + 巴利亞利含括其中）' },
       { icon: '⛰️', label: '多樣地形', text: '山脈、高原、海岸、火山島，地形極度多樣' },
     ],
   },
@@ -184,7 +184,7 @@ const S1M2L1_slides = [
   {
     type: 'spain-classification',
     title: '🏛️ 西班牙分級金字塔互動詳解',
-    description: '點選金字塔任一階查看詳細規範：DOCa 僅有 Rioja 與 Priorat、DO 有 96+ 個、VP 是單一酒莊頂級認證、VC/IGP/Vino de Mesa 等級順序。含每級代表產區、限制條件與價格範圍。'
+    description: '點選金字塔任一階查看詳細規範：DOCa 僅有 Rioja 與 Priorat、DO 約 70 個（農業部 2024/25 統計）、VP 是單一酒莊頂級認證、VC/IGP/Vino de Mesa 等級順序。含每級代表產區、限制條件與價格範圍。'
   },
   {
     type: 'quiz',
@@ -205,7 +205,7 @@ const S1M2L1_slides = [
     message: '西班牙分級制度學習完成！',
     keyPoints: [
       'DOCa 是西班牙最高等級，僅有 Rioja 和 Priorat 兩個產區',
-      'DO 是最普遍的法定產區認證，超過 96 個',
+      'DO 是最普遍的法定產區認證，約 70 個（農業部 2024/25 統計）',
       'Vino de Pago（VP）是頂級單一酒莊認證',
       '由高到低：DOCa → DO → VC → IGP → Vino de Mesa',
     ],
