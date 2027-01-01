@@ -34,9 +34,9 @@ export const LEVEL2_CONTENT = {
           ['Côte des Bar', '位於南方，含 64 個村莊（2022）']
         ]
       ),
-      info('村莊分級', '17 個 Grand Cru 已有二手來源確認；Premier Cru 的數目（常見說法 42）⚠ 未能查證，不要背。Côte de Sézanne 是否列為獨立產區 ⚠ 亦未查證。'),
+      info('村莊分級', '319 個 cru 中，17 個為 Grand Cru、42 個為 Premier Cru（Union des Maisons de Champagne 官方說明頁，2027-01 查證）。Côte de Sézanne 是否列為獨立產區 ⚠ 亦未查證。'),
       info('② 釀法與陳年', '傳統法。最低陳年：<b>NV 至少 15 個月、Vintage 至少 36 個月</b>（Comité Champagne 官方說明）。酒渣陳年中的「12 個月」這個子數字官方頁面沒有列出 ⚠。'),
-      info('③ 法規：產量', '香檳每年由 Comité 訂定可銷售產量：2023 年 11,400、2024 年 10,000、2025 年 9,000 kg/ha；歐盟層級上限為 15,500 kg/ha。注意這個數字<b>每年變</b>，考試與報告都要標年份。'),
+      info('③ 法規：產量', '香檳每年由 Comité 訂定可銷售產量：2023 年 11,400、2024 年 10,000、2025 年 9,000、2026 年 8,800 kg/ha（2026 數字：Comité 2026-07-22 聲明，經 The Drinks Business 2026-07-23 報導）；歐盟層級上限為 15,500 kg/ha。注意這個數字<b>每年變</b>，考試與報告都要標年份。'),
       expand('⚠ 未能查證的細節', '• 壓榨規定「4,000 公斤葡萄取 2,550 公升汁（2,050 ＋ 500）」⚠<br>• 採收一律手採、整串壓榨等常見說法，本輪未取得官方原文 ⚠<br>• 瓶內壓力（常見說法約 5–6 atm）：只有 Franciacorta 有官方佐證，香檳 ⚠'),
       info('④ 風格與價位', '香檳是全球氣泡酒的價格標竿，傳統法加上較長的酒渣陳年成本，使價位整體高於多數產區。風格與生產者結構見下一課。')
     ],
@@ -110,7 +110,7 @@ export const LEVEL2_CONTENT = {
       compare(
         ['Crémant', '品種', '陳年與其他', '查證狀態'],
         [
-          ['Alsace', 'Auxerrois、Chardonnay、Pinot Blanc、Pinot Gris、Pinot Noir、Riesling；Rosé 僅 Pinot Noir', '酒渣至少 9 個月；手採；每 150 kg 葡萄取 100 L 汁', '✅ 但來源為 2025 修訂草案，可能再改'],
+          ['Alsace', 'Auxerrois、Chardonnay、Pinot Blanc、Pinot Gris、Pinot Noir、Riesling；Rosé 僅 Pinot Noir', '酒渣至少 9 個月；自 tirage 起至少 12 個月才可供應消費者；手採；每 150 kg 葡萄取 100 L 汁', '✅ 但來源為 2025 修訂草案，可能再改'],
           ['Bourgogne', 'Pinot Noir、Chardonnay、Pinot Gris、Pinot Blanc 合計至少 30%；另可用 Gamay、Aligoté、Melon、Sacy', '酒渣至少 9 個月；自 tirage 起至少 12 個月才可上市；瓶內壓力至少 4 bar', '⚠ 2021 修訂稿；Gamay 上限 20% 或 30% 兩說並存，須取得現行版本'],
           ['Loire', 'Chenin、Chardonnay、Orbois；紅品種含 Cabernet Franc 等', '自 tirage 起至少 12 個月；最大產量 74 hl/ha', '✅ eAmbrosia 規格；⚠ 未見 Chenin 為最低比例，措辭待確認'],
           ['Limoux（Crémant）', 'Chardonnay 40–70%、Chenin 20–40%、Mauzac 至多 20%、Pinot Noir 至多 10%', '酒渣至少 12 個月', '✅（二手）']
